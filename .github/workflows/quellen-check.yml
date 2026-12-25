@@ -136,7 +136,7 @@ jobs:
 
           kandidaten = [
               eintrag for eintrag in fundstellen
-              if not eintrag.get("detail_checked")
+              if not eintrag.get("detail_checked", False)
               and urlparse(
                   eintrag.get("url", "")
               ).netloc in (
@@ -158,8 +158,13 @@ jobs:
 
           for eintrag in kandidaten:
               try:
+                  url = eintrag.get("url", "")
+
+                  if not url:
+                      raise ValueError("URL fehlt")
+
                   request = urllib.request.Request(
-                      eintrag["url"],
+                      url,
                       headers={
                           "User-Agent": "GewinnPilot/1.0"
                       }
@@ -180,8 +185,8 @@ jobs:
 
                   for element in soup.find_all(True):
                       kennung = " ".join(
-                          element.get("class", [])
-                      ) + " " + str(element.get("id", ""))
+                          element.get("class") or []
+                      ) + " " + str(element.get("id") or "")
 
                       if re.search(
                           r"sidebar|related|recommend|similar|"
@@ -201,7 +206,7 @@ jobs:
 
                   titel = (
                       soup.title.get_text(" ", strip=True)
-                      if soup.title else eintrag["title"]
+                      if soup.title else eintrag.get("title", "")
                   )
 
                   text = hauptbereich.get_text(
@@ -209,7 +214,6 @@ jobs:
                   )
 
                   text = re.sub(r"\s+", " ", text)
-
                   text_klein = text.lower()
 
                   werbe_pflicht = any(
@@ -251,7 +255,7 @@ jobs:
 
                   print(
                       "Untersucht:",
-                      eintrag["title"],
+                      eintrag.get("title", ""),
                       "| Werbeeinwilligung:",
                       werbe_status,
                       "| Prüfung:",
@@ -263,10 +267,12 @@ jobs:
               except Exception as error:
                   print(
                       "Fehler bei:",
-                      eintrag.get("title"),
+                      eintrag.get("title", ""),
                       str(error)
                   )
                   traceback.print_exc()
+                  eintrag["detail_checked"] = False
+                  eintrag["review_status"] = "manuell_pruefen"
 
           with open("fundstellen.json", "w", encoding="utf-8") as f:
               json.dump(
