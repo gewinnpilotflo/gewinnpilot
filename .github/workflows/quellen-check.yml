@@ -61,6 +61,9 @@ jobs:
                   feed = feedparser.parse(response.read())
 
               print(name, "Einträge:", len(feed.entries))
+          if feed.entries:
+    print("Erster RSS-Eintrag:", feed.entries[0])
+    print("Verfügbare Felder:", list(feed.entries[0].keys()))
 
               for eintrag in feed.entries:
                   titel = eintrag.get("title", "").strip()
