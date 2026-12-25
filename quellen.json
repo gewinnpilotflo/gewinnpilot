@@ -1,0 +1,23 @@
+
+{
+  "quellen": [
+    {
+      "name": "GewinnArena",
+      "url": "https://www.gewinnarena.de/",
+      "typ": "offizielle Gewinnspielplattform",
+      "status": "recherchequelle"
+    },
+    {
+      "name": "pro aurum",
+      "url": "https://www.proaurum.de/gewinnspiel/",
+      "typ": "Veranstalter",
+      "status": "recherchequelle"
+    },
+    {
+      "name": "WDR 2",
+      "url": "https://www1.wdr.de/radio/wdr2/teilnahmebedingungen-gewinnspiele-100.html",
+      "typ": "Teilnahmebedingungen",
+      "status": "recherchequelle"
+    }
+  ]
+}
