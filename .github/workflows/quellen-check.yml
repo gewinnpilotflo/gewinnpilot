@@ -23,12 +23,14 @@ jobs:
           import json
           import urllib.request
           import xml.etree.ElementTree as ET
+          from html import unescape
 
           with open("quellen.json", encoding="utf-8") as f:
               data = json.load(f)
 
           for quelle in data["quellen"]:
               url = quelle["url"]
+
               request = urllib.request.Request(
                   url,
                   headers={"User-Agent": "GewinnPilot/1.0"}
@@ -39,21 +41,39 @@ jobs:
                       request, timeout=30
                   ) as response:
                       content = response.read()
-                      print(quelle["name"], "Erreichbar:", response.status)
+                      print(
+                          quelle["name"],
+                          "Erreichbar:",
+                          response.status
+                      )
 
                   if quelle["typ"] == "RSS-Feed":
-                      from html import unescape
+                      xml_text = content.decode(
+                          "utf-8",
+                          errors="replace"
+                      )
 
-xml_text = content.decode("utf-8", errors="replace")
-xml_text = unescape(xml_text)
-root = ET.fromstring(xml_text)
+                      xml_text = unescape(xml_text)
+
+                      root = ET.fromstring(xml_text)
+
                       items = [
-                          element for element in root.iter()
-                          if element.tag.split("}")[-1].lower() == "item"
+                          element
+                          for element in root.iter()
+                          if element.tag.split("}")[-1].lower()
+                          == "item"
                       ]
-                      print("RSS-Einträge gefunden:", len(items))
+
+                      print(
+                          "RSS-Einträge gefunden:",
+                          len(items)
+                      )
 
               except Exception as error:
-                  print(quelle["name"], "Fehler:", str(error))
+                  print(
+                      quelle["name"],
+                      "Fehler:",
+                      str(error)
+                  )
                   raise
           PY
