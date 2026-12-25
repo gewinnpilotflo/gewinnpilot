@@ -17,13 +17,15 @@ jobs:
       - name: Repository laden
         uses: actions/checkout@v4
 
+      - name: RSS-Parser installieren
+        run: python -m pip install feedparser
+
       - name: Quellen und RSS prüfen
         run: |
           python - <<'PY'
           import json
           import urllib.request
-          import xml.etree.ElementTree as ET
-          from html import unescape
+          import feedparser
 
           with open("quellen.json", encoding="utf-8") as f:
               data = json.load(f)
@@ -47,27 +49,18 @@ jobs:
                           response.status
                       )
 
-                  if quelle["typ"] == "RSS-Feed":
-                      xml_text = content.decode(
-                          "utf-8",
-                          errors="replace"
-                      )
-
-                      xml_text = unescape(xml_text)
-
-                      root = ET.fromstring(xml_text)
-
-                      items = [
-                          element
-                          for element in root.iter()
-                          if element.tag.split("}")[-1].lower()
-                          == "item"
-                      ]
+                  if "RSS" in quelle["name"]:
+                      feed = feedparser.parse(content)
 
                       print(
-                          "RSS-Einträge gefunden:",
-                          len(items)
+                          "RSS-Einträge erkannt:",
+                          len(feed.entries)
                       )
+
+                      if feed.bozo:
+                          print(
+                              "Hinweis: Feed enthält Formatbesonderheiten."
+                          )
 
               except Exception as error:
                   print(
