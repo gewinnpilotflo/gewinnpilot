@@ -96,7 +96,8 @@ jobs:
                           "title": titel,
                           "url": link,
                           "source": name,
-                          "status": "ungeprueft"
+                          "status": "ungeprueft",
+                          "detail_checked": False
                       })
 
                       bekannte_links.add(link)
@@ -150,28 +151,31 @@ jobs:
           pflicht_muster = [
               r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
               r"nur\s+mit\s+werbeeinwilligung",
-              r"einwilligung.{0,300}(?:werbliche\s+ansprache|werbung|werbeanrufe|werbe-e-mails).{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht|ohne\s+sie.{0,100}nicht\s+möglich)",
-              r"werbliche\s+ansprache.{0,300}(?:verpflichtend|erforderlich|notwendig|pflicht)",
-              r"werbeanrufe.{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht)",
-              r"werbe-e-mails?.{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht)",
-              r"ohne\s+(?:diese\s+)?einwilligung.{0,150}(?:keine\s+teilnahme|nicht\s+teilnehmen|nicht\s+möglich)",
-              r"teilnahme.{0,150}nur\s+mit.{0,100}(?:werbung|werbeeinwilligung)"
+              r"einwilligung\s+in\s+die\s+werbliche\s+ansprache",
+              r"werbliche\s+ansprache.{0,80}erforderlich",
+              r"werbeeinwilligung.{0,80}erforderlich",
+              r"einwilligung.{0,80}werbung.{0,80}pflicht",
+              r"werbliche\s+nutzung\s+der\s+daten\s+ist\s+pflicht"
           ]
 
           betrag_muster = (
-              r"(\d[\d.]*(?:,\d{1,2})?)\s*(?:€|EUR|Euro)"
+              r"\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?"
+              r"|\d+(?:,\d{1,2})?"
           )
 
-          def euro_wert(betrag):
-              betrag = betrag.replace(".", "").replace(",", ".")
-              try:
-                  return float(betrag)
-              except ValueError:
-                  return None
+          stopp_marker = [
+              r"Weitere Chancen",
+              r"Ähnliche Gewinnspiele",
+              r"Mehr von [A-Za-zÄÖÜäöüß0-9 &.-]+",
+              r"Teilgenommene\s*&\s*uninteressante ausblenden"
+          ]
 
           for eintrag in kandidaten:
               try:
                   url = eintrag.get("url", "")
+
+                  if not url:
+                      raise ValueError("URL fehlt")
 
                   request = urllib.request.Request(
                       url,
@@ -193,12 +197,11 @@ jobs:
                   ):
                       element.decompose()
 
-                  for element in list(soup.find_all(True)):
+                  for element in soup.find_all(True):
                       if not getattr(element, "attrs", None):
                           continue
 
                       klassen = element.get("class") or []
-
                       if isinstance(klassen, str):
                           klassen = [klassen]
 
@@ -232,24 +235,24 @@ jobs:
 
                   text = re.sub(r"\s+", " ", text)
 
-                  # Ähnliche Gewinnspiele und Empfehlungen abschneiden.
+                  # Ab dem Beginn ähnlicher Gewinnspiele abschneiden.
+                  # So werden fremde Preise und Fristen nicht übernommen.
+                  stopp_regex = (
+                      r"\b(?:" + "|".join(stopp_marker) + r")\b"
+                  )
+
                   text = re.split(
-                      r"\b(?:Weitere Chancen|Ähnliche Gewinnspiele|"
-                      r"Weitere Gewinnspiele|Mehr von BurdaDirect)\b",
+                      stopp_regex,
                       text,
                       maxsplit=1,
                       flags=re.IGNORECASE
                   )[0]
 
+                  text = text.strip()
                   text_klein = text.lower()
 
-                  # Verpflichtende Werbeeinwilligung erkennen.
                   werbe_pflicht = any(
-                      re.search(
-                          muster,
-                          text_klein,
-                          flags=re.IGNORECASE
-                      )
+                      re.search(muster, text_klein)
                       for muster in pflicht_muster
                   )
 
@@ -260,14 +263,24 @@ jobs:
                       werbe_status = "unklar"
                       pruef_status = "manuell_pruefen"
 
-                  # Hauptgewinnwert ermitteln.
-                  wert = None
+                  # Geldbeträge nur aus dem begrenzten Textbereich.
+                  betraege = re.findall(
+                      betrag_muster + r"\s*(?:€|EUR|Euro)",
+                      text,
+                      flags=re.IGNORECASE
+                  )
 
+                  betraege = list(dict.fromkeys(betraege))[:30]
+
+                  # Hauptgewinn bevorzugt aus dem Beschreibungstext ermitteln.
                   prioritaet = [
                       r"Gewinnwert\s*:?\s*" + betrag_muster,
                       r"im Wert von\s+" + betrag_muster,
-                      r"Hauptgewinn.{0,250}?" + betrag_muster
+                      r"Hauptgewinn.{0,250}?" + betrag_muster,
+                      r"geschätzten Wert von\s+" + betrag_muster
                   ]
+
+                  hauptwert = None
 
                   for muster in prioritaet:
                       treffer = re.search(
@@ -275,51 +288,46 @@ jobs:
                           text,
                           flags=re.IGNORECASE
                       )
+
                       if treffer:
-                          wert = treffer.group(1)
-                          break
+                          hauptwert = re.search(
+                              betrag_muster,
+                              treffer.group(0)
+                          )
 
-                  if wert is None:
-                      treffer = re.search(
-                          betrag_muster,
-                          text,
-                          flags=re.IGNORECASE
-                      )
-                      if treffer:
-                          wert = treffer.group(1)
+                          if hauptwert:
+                              hauptwert = hauptwert.group(0)
+                              break
 
-                  betraege = re.findall(
-                      betrag_muster,
-                      text,
-                      flags=re.IGNORECASE
-                  )
+                  if not hauptwert and betraege:
+                      hauptwert = betraege[0]
 
+                  wert_euro = None
+
+                  if hauptwert:
+                      try:
+                          wert_euro = float(
+                              hauptwert.replace(".", "").replace(",", ".")
+                          )
+                      except ValueError:
+                          wert_euro = None
+
+                  # Fristen nur innerhalb des aktuellen Gewinnspieltexts.
                   fristen = re.findall(
                       r"(?:Teilnahmeschluss|Einsendeschluss|"
-                      r"Teilnahme bis).{0,100}",
+                      r"Teilnahme bis).{0,80}",
                       text,
                       flags=re.IGNORECASE
                   )
 
+                  fristen = list(dict.fromkeys(fristen))[:10]
+
                   eintrag["detail_title"] = titel
-                  eintrag["detail_text"] = text[:5000]
-
-                  eintrag["money_mentions"] = list(
-                      dict.fromkeys(betraege)
-                  )[:20]
-
-                  eintrag["primary_prize_value"] = (
-                      wert if wert is not None else None
-                  )
-
-                  eintrag["prize_value_euro"] = (
-                      euro_wert(wert) if wert is not None else None
-                  )
-
-                  eintrag["deadline_mentions"] = list(
-                      dict.fromkeys(fristen)
-                  )[:10]
-
+                  eintrag["detail_text"] = text[:7000]
+                  eintrag["money_mentions"] = betraege
+                  eintrag["primary_prize_value"] = hauptwert
+                  eintrag["prize_value_euro"] = wert_euro
+                  eintrag["deadline_mentions"] = fristen
                   eintrag["werbeeinwilligung"] = werbe_status
                   eintrag["review_status"] = pruef_status
                   eintrag["detail_checked"] = True
@@ -327,8 +335,8 @@ jobs:
                   print(
                       "Untersucht:",
                       eintrag.get("title", ""),
-                      "| Gewinnwert:",
-                      eintrag["primary_prize_value"],
+                      "| Hauptwert:",
+                      wert_euro,
                       "| Werbeeinwilligung:",
                       werbe_status,
                       "| Prüfung:",
@@ -344,7 +352,6 @@ jobs:
                       str(error)
                   )
                   traceback.print_exc()
-
                   eintrag["detail_checked"] = False
                   eintrag["review_status"] = "manuell_pruefen"
 
@@ -370,6 +377,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Verbessere Gewinnspielprüfung"
+            git commit -m "Prüfe Gewinnspielbedingungen"
             git push
           fi
