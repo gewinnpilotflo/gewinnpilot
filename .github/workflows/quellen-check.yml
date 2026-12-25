@@ -42,7 +42,11 @@ jobs:
                       print(quelle["name"], "Erreichbar:", response.status)
 
                   if quelle["typ"] == "RSS-Feed":
-                      root = ET.fromstring(content)
+                      from html import unescape
+
+xml_text = content.decode("utf-8", errors="replace")
+xml_text = unescape(xml_text)
+root = ET.fromstring(xml_text)
                       items = [
                           element for element in root.iter()
                           if element.tag.split("}")[-1].lower() == "item"
