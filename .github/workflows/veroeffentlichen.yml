@@ -1,5 +1,5 @@
 
-name: Gewinnspiele sicher veröffentlichen
+name: GewinnPilot sicher veröffentlichen
 
 on:
   workflow_dispatch:
@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - "fundstellen.json"
+      - "freigaben.json"
       - ".github/workflows/veroeffentlichen.yml"
 
 permissions:
@@ -21,63 +22,77 @@ jobs:
       - name: Repository laden
         uses: actions/checkout@v4
 
-      - name: Freigegebene Gewinnspiele übertragen
+      - name: Freigegebene Gewinnspiele veröffentlichen
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
 
-          source = Path("fundstellen.json")
-          target = Path("gewinnspiele.json")
+          def read_json(path, default):
+              p = Path(path)
+              if not p.exists():
+                  return default
+              return json.loads(p.read_text(encoding="utf-8"))
 
-          if not source.exists():
-              raise SystemExit("fundstellen.json fehlt.")
+          def get_entries(data):
+              if isinstance(data, list):
+                  return data
+              if isinstance(data, dict):
+                  for key in ("fundstellen", "entries", "gewinnspiele"):
+                      if isinstance(data.get(key), list):
+                          return data[key]
+              return []
 
-          data = json.loads(source.read_text(encoding="utf-8"))
+          found = get_entries(read_json("fundstellen.json", {}))
+          approvals = read_json("freigaben.json", {})
+          approvals = approvals.get("freigaben", []) if isinstance(approvals, dict) else []
 
-          if isinstance(data, list):
-              entries = data
-          elif isinstance(data, dict):
-              entries = data.get("fundstellen", data.get("entries", []))
-          else:
-              entries = []
+          by_url = {
+              item.get("url"): item
+              for item in found
+              if isinstance(item, dict) and item.get("url")
+          }
 
-          approved = []
+          published = []
 
-          for item in entries:
-              if not isinstance(item, dict):
+          for approval in approvals:
+              if not isinstance(approval, dict):
                   continue
 
-              value = item.get("prize_value_euro")
+              url = approval.get("url", "")
+              item = by_url.get(url)
+
+              if not item:
+                  continue
+
               try:
-                  value = float(value)
+                  value = float(item.get("prize_value_euro"))
               except (TypeError, ValueError):
                   continue
 
-              deadline = item.get("deadline")
-              url = item.get("organizer_url")
-
               checks = (
-                  item.get("review_status") == "geprüft"
+                  approval.get("freigegeben") is True
+                  and approval.get("bedingungenGeprueft") is True
+                  and approval.get("veranstalterGeprueft") is True
+                  and approval.get("keineWerbeeinwilligung") is True
+                  and approval.get("keinNewsletter") is True
+                  and approval.get("keineVerstecktenKosten") is True
+                  and approval.get("keinAbonnement") is True
+                  and approval.get("deutschland") is True
+                  and value >= 50
                   and item.get("organizer_link_status") == "verifiziert"
                   and item.get("werbeeinwilligung") == "keine_pflicht"
-                  and item.get("conditionsVerified") is True
-                  and item.get("noNewsletter") is True
-                  and item.get("noHiddenCosts") is True
-                  and item.get("noSubscription") is True
-                  and item.get("germany") is True
-                  and value >= 50
-                  and bool(deadline)
-                  and bool(url)
-                  and url.startswith("https://")
+                  and item.get("deadline")
+                  and item.get("organizer_url", "").startswith("https://")
+                  and item.get("organizer_url") == approval.get("veranstalterUrl")
               )
 
               if not checks:
                   continue
 
-              approved.append({
+              published.append({
                   "title": item.get("title", ""),
-                  "url": url,
+                  "url": item["organizer_url"],
                   "status": "geprüft",
                   "value": value,
                   "category": item.get("category", "Sonstiges"),
@@ -87,19 +102,19 @@ jobs:
                   "noSubscription": True,
                   "conditionsVerified": True,
                   "organizerVerified": True,
-                  "deadline": deadline
+                  "deadline": item["deadline"]
               })
 
-          target.write_text(
+          Path("gewinnspiele.json").write_text(
               json.dumps(
-                  {"gewinnspiele": approved},
+                  {"gewinnspiele": published},
                   ensure_ascii=False,
                   indent=2
               ) + "\n",
               encoding="utf-8"
           )
 
-          print(f"{len(approved)} freigegebene Gewinnspiele veröffentlicht.")
+          print(f"{len(published)} Gewinnspiele sicher veröffentlicht.")
           PY
 
       - name: Änderungen speichern
@@ -110,6 +125,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Geprüfte Gewinnspiele veröffentlichen"
+            git commit -m "Freigegebene Gewinnspiele veröffentlichen"
             git push
           fi
