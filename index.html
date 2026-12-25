@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>GewinnPilot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:#fff;font-family:Arial,sans-serif}
+header{padding:28px 20px;background:#17243a}
+h1{margin:0;font-size:30px}
+header p{color:#b9c7dc}
+main{max-width:650px;margin:auto;padding:20px}
+.panel{background:#1b2b43;padding:18px;border-radius:16px;margin-bottom:16px}
+h2{font-size:19px;margin-top:0}
+select,input{width:100%;padding:13px;border-radius:9px;border:1px solid #52647e;background:#101827;color:white;margin:7px 0 14px}
+label{display:block;color:#d4deed}
+button{width:100%;padding:14px;border:0;border-radius:10px;background:#60d6a5;color:#10251d;font-weight:bold;font-size:16px}
+.muted{color:#aabbd1;font-size:13px;line-height:1.5}
+.tag{display:inline-block;background:#29445b;color:#b8f5d9;padding:6px 9px;border-radius:20px;font-size:12px;margin:3px}
+footer{text-align:center;color:#8da0ba;padding:25px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>✈️ GewinnPilot</h1>
+  <p>Finde interessante Gewinnchancen.</p>
+</header>
+<main>
+  <section class="panel">
+    <h2>Deine Gewinnspiel-Filter</h2>
+    <label for="category">Kategorie</label>
+    <select id="category">
+      <option value="alle">Alle Kategorien</option>
+      <option>Geld</option>
+      <option>Autos</option>
+      <option>Technik</option>
+      <option>Reisen</option>
+      <option>Gutscheine</option>
+      <option>Haushalt</option>
+      <option>Sonstiges</option>
+    </select>
+    <label for="minimum">Mindestgewinnwert in Euro</label>
+    <input id="minimum" type="number" value="50" min="0">
+    <span class="tag">✓ Keine Newsletter</span>
+    <span class="tag">✓ Keine versteckten Kosten</span>
+    <span class="tag">✓ Deutschland</span>
+    <p class="muted">Diese Filter sind deine Suchvorgaben. Echte Gewinnspiele werden erst angezeigt, wenn eine geprüfte Quelle angebunden ist.</p>
+    <button onclick="showStatus()">Filter übernehmen</button>
+    <p id="status" class="muted"></p>
+  </section>
+  <section class="panel">
+    <h2>Deine Gewinnspielübersicht</h2>
+    <p>Hier erscheinen später gefundene und geprüfte Gewinnspiele.</p>
+    <p class="muted">Noch sind keine echten Gewinnspiele verbunden. Wir zeigen bewusst keine erfundenen Angebote.</p>
+  </section>
+  <section class="panel">
+    <h2>Dein Schutz</h2>
+    <p class="muted">Deine persönlichen Daten werden hier noch nicht abgefragt. Vor einer Teilnahme sollst du die Angaben prüfen und selbst bestätigen.</p>
+  </section>
+</main>
+<footer>GewinnPilot · Deine Gewinnchancen im Blick</footer>
+<script>
+function showStatus(){
+  const min=document.getElementById("minimum").value;
+  const cat=document.getElementById("category").value;
+  document.getElementById("status").textContent=
+    "Einstellungen übernommen: mindestens "+min+" € · Kategorie: "+cat+".";
+}
+</script>
+</body>
+</html>
