@@ -8,12 +8,14 @@
       "detail_title": "VW Tiguan oder 50.000 € gewinnen | 12Gewinn",
       "detail_text": "Das können Sie gewinnen Hauptgewinn Auto 1x neuer VW Tiguan oder wahlweise 50.000 € Bargeld Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BurdaDirect. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: nur einmal pro Person Teilnahme nur mit Werbeeinwilligung möglich.",
       "money_mentions": [
-        "50.000 €"
+        "50.000"
       ],
       "deadline_mentions": [],
-      "detail_checked": false,
+      "detail_checked": true,
       "review_status": "ausgeschlossen_werbung",
-      "werbeeinwilligung": "pflicht"
+      "werbeeinwilligung": "pflicht",
+      "primary_prize_value": "50.000",
+      "prize_value_euro": 50000.0
     },
     {
       "title": "20.000 € Bargeld gewinnen",
@@ -22,11 +24,15 @@
       "status": "ungeprueft",
       "detail_title": "20.000 € Bargeld gewinnen | 12Gewinn",
       "detail_text": "Das können Sie gewinnen Hauptgewinn Bargeld 1 x 20.000 EUR Bargeld Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BurdaDirect. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person Teilnahme nur mit Werbeeinwilligung möglich.",
-      "money_mentions": [],
+      "money_mentions": [
+        "20.000"
+      ],
       "deadline_mentions": [],
-      "detail_checked": false,
+      "detail_checked": true,
       "review_status": "ausgeschlossen_werbung",
-      "werbeeinwilligung": "pflicht"
+      "werbeeinwilligung": "pflicht",
+      "primary_prize_value": "20.000",
+      "prize_value_euro": 20000.0
     },
     {
       "title": "Samsung Galaxy S25 gewinnen",
@@ -2207,109 +2213,347 @@
       "title": "Rot-Weiss Essen Adventskalender: Spirituosen-Paket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69885-rot-weiss-essen-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Gewinnspiel beendet: Rot-Weiss Essen Adventskalender… | 12Gewinn",
+      "detail_text": "Adventskalender Rot-Weiss Essen Adventskalender: Spirituosen-Paket gewinnen Gewinnspiel von Rot-Weiss Essen Der Rot-Weiss Essen e.V. veranstaltet vom 1. Dezember bis zum 24. Dezember 2026 einen digitalen Adventskalender mit 24 Türchen, hinter denen jeweils ein eigenes Gewinnspiel mit einem täglichen Preis läuft; das letzte Türchen endet am 25.12.2026 um 11:59 Uhr. Aktuell verlost der Verein am 6. Dezember 2026 einen Fanshop-Gutschein im Wert von 50 Euro. Zur Teilnahme beantworten die Besucher die Tagesfrage auf rot-weiss-essen.de/adventskalender und senden das Formular mit Name, E-Mail-Adresse und Geburtsdatum ab; die Teilnahme ist kostenlos und erfordert weder Kauf noch Newsletter-Abo oder Social-Media-Konto. Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland, pro Person ist höchstens eine Teilnahme je Tag möglich; Mitarbeiter von Rot-Weiss Essen und der Partner-Unternehmen sind ausgeschlossen. Die Gewinner werden zufällig unter allen Teilnehmern mit richtiger Antwort ermittelt und per E-Mail bis zum 09.01.2027 benachrichtigt, für die Gewinnabholung ist ein amtlicher Lichtbildausweis vorzulegen. Adventskalender Dieses Gewinnspiel ist beendet. Der Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Spirituosen-Paket 1x Überraschungs-Spirituosen-Paket mit 6 hochwertigen Flaschen 1.12.: täglich VIP-Karten und weitere Gewinne (ca. 450 €) 1x Räderwechsel in der MOHAG-Filiale Essen-Rellinghausen (Türchen 3, 03.12.2026; Wert bis zu 99 €) Teil der Adventskalender-Gewinnspiele 2026 →",
+      "money_mentions": [
+        "50",
+        "450",
+        "99"
+      ],
+      "primary_prize_value": "50",
+      "prize_value_euro": 50.0,
+      "deadline_mentions": [
+        "Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Spirituosen-Pa"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "AIDA Adventskalender 2026: Reisegutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71124-aida-cruises-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "AIDA Adventskalender 2026: Reisegutscheine gewinnen | 12Gewinn",
+      "detail_text": "Reise · Adventskalender AIDA Adventskalender 2026: Reisegutscheine gewinnen Gewinnspiel von AIDA Cruises AIDA verlost im Online-Adventskalender 2026 zum Jubiläum „30 Jahre AIDA“ insgesamt 34 Reisegutscheine im Wert von je 1.000 Euro, verteilt auf 30 Türchen. Wer an allen 30 Türchen teilnimmt, hat zusätzlich die Chance auf einen Reisegutschein über 3.000 Euro aus der Zusatzverlosung, an der man automatisch teilnimmt. Pro Tag wird die Gewinnspielfrage des Türchens beantwortet und das Kontaktformular ausgefüllt; die Teilnahme ist kostenlos und erfordert kein Nutzerkonto, keinen Kauf und kein Newsletter-Abo. Teilnehmen können natürliche Personen ab 18 Jahren, pro Person ist je Türchen genau eine Teilnahme möglich; Gewinne werden per E-Mail benachrichtigt und sind drei Jahre gültig. Teilnahme vom 01.12.2026 bis zum 30.12.2026. Zum Gewinnspiel ↗ Reise · Adventskalender Das können Sie gewinnen Hauptgewinn Reisegutschein 34x AIDA Reisegutschein über 1.000 Euro (Türchen-Gewinn) 1x AIDA Reisegutschein über 3.000 Euro (Zusatzverlosung bei Teilnahme an allen 30 Türchen) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von AIDA Cruises. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person pro Türchen, Teilnahme an allen 30 Türchen möglich",
+      "money_mentions": [
+        "1.000",
+        "3.000"
+      ],
+      "primary_prize_value": "1.000",
+      "prize_value_euro": 1000.0,
+      "deadline_mentions": [],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs und Wellness gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71979-salzburgerland-via-culinaria-gewinnspiel-gourmetmenus-und-wellness-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs… | 12Gewinn",
+      "detail_text": "Reise SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs und Wellness gewinnen Gewinnspiel von SalzburgerLand Beim Via-Culinaria-Gewinnspiel von SalzburgerLand verlost der Veranstalter neben dem kostenlos zugeschickten Via-Culinaria-Guide kulinarische Preise, darunter ein Day-Spa-Gutschein für zwei Personen im Hotel Königgut, Gourmetmenüs im Fuchsbau und im Elixhauser Wirt, ein Garum-Package der Riederalm, GustaF-Plätze am Meat.Table, fünf Genuss-Kisterl à 50 €, 20 Eisgutscheine à 5 € sowie je zwei SalzburgerLand Cards. Zur Teilnahme füllt man einfach das Formular auf der Aktionsseite aus, damit wird der Guide kostenlos per Post zugesandt und man nimmt automatisch an der Verlosung teil. Mitmachen ist ab 18 Jahren mit korrekter Name-und-Anschrift-Angabe möglich; Mitarbeiter der teilnehmenden Betriebe sind ausgeschlossen, der Rechtsweg ist ausgeschlossen und eine Barablöse der Gewinne nicht vorgesehen. Die Gewinne können nach Verfügbarkeit von Jänner bis Dezember 2027 eingelöst werden, die Benachrichtigung der Gewinner erfolgt schriftlich bis 19. Jänner 2027. Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Wellness-Gutschein 2x 3-Gänge-Menü im Restaurant Fuchsbau, Wals-Siezenheim mit geschätztem Wert von 80,00€ 1x 5-Gang-Romantik-Menü für 2 Personen im Elixhauser Wirt mit geschätztem Wert von 150,00€ 1x 2 Plätze am GustaF Meat.Table, Faistenau mit geschätztem Wert von 100,00€ 1x Garum-Package vom Restaurant Dahoam auf der Riederalm, Leogang mit geschätztem Wert von 100,00€ 1x Day-Spa-Gutschein für 2 Personen im Hotel Königgut, Wals-Siezenheim mit geschätztem Wert von 240,00€ 5x Genuss-Kisterl von Salzburg schmeckt im Wert von 50 € 1x Produkt-Paket vom Mandlberggut mit geschätztem Wert von 60,00€ 20x 5-€-Gutschein von Misssi Alpeneis 3x 2 SalzburgerLand Cards (je 2 Karten für 2 Personen) mit geschätztem Wert von 206,00€ 1x Paket mit verschiedenen SalzburgerLand Produkten mit geschätztem Wert von 60,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von SalzburgerLand. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
+      "money_mentions": [
+        "50",
+        "5",
+        "80,00",
+        "150,00",
+        "100,00",
+        "240,00",
+        "60,00",
+        "206,00"
+      ],
+      "primary_prize_value": "50",
+      "prize_value_euro": 50.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Wellness-Gutschein "
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im Weihnachtsgewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72476-beyond-pixels-verlost-grosses-yu-gi-oh-paket-im-weihnachtsgewinnspiel",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im… | 12Gewinn",
+      "detail_text": "Gewinnspiel Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im Weihnachtsgewinnspiel Gewinnspiel von Beyond Pixels Beyond Pixels verlost zum Weihnachts-Gewinnspiel ein großes Yu-Gi-Oh!-TCG-Paket, das als Kooperation mit KONAMI entstand. Enthalten sind fünf Beyond-the-Brave-Booster-Packungen, zwei Magnificent-Maestros-Packungen, fünf Glorious-Victors-Booster-Packungen, eine Jaden-&-Yubel-Spielmatte in Veranstaltungsgröße sowie 50 turniertaugliche Hüllen im THE-CHRONICLES-Design. Zur Teilnahme füllt man das Gewinnspielformular mit Name, E-Mail-Adresse und Anschrift aus und akzeptiert die AGB; ein Facebook-Like ist ausdrücklich freiwillig. Mitarbeiter von BeyondPixels.at sind ausgeschlossen, ein Barausgleich, ein Versand an eine abweichende Adresse und ein Rechtsanspruch entfallen. Einsendeschluss ist der 03.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Yu-Gi-Oh!-Paket 1x Großes Yu-Gi-Oh!-TCG-Paket (5 Beyond-the-Brave-Booster, 2 Magnificent Maestros, 5 Glorious-Victors-Booster, Jaden-&-Yubel-Spielmatte, 50 Card Sleeves) mit geschätztem Wert von 95,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Beyond Pixels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.",
+      "money_mentions": [
+        "95,00"
+      ],
+      "primary_prize_value": "95,00",
+      "prize_value_euro": 95.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 03.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Yu-Gi-Oh!-Pak"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "TV Movie verlost Aufenthalt im Europa-Park für 4 Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72847-tv-movie-verlost-aufenthalt-im-europa-park-fur-4-personen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "TV Movie verlost Aufenthalt im Europa-Park für 4 Personen | 12Gewinn",
+      "detail_text": "Reise TV Movie verlost Aufenthalt im Europa-Park für 4 Personen Gewinnspiel von TV Movie TV Movie verlost einen Aufenthalt im Europa-Park Erlebnis-Resort in Rust: zwei Nächte in einem Erlebnishotel, zwei Tage Eintritt in den Europa-Park und ein Tageseintritt für die Wasserwelt Rulantica, insgesamt für 4 Personen im Wert von 1.650 Euro. Zur Teilnahme wird das Gewinnspielformular auf der Artikelseite ausgefüllt und eine E-Mail-Adresse angegeben, dazu die Bestätigung von Teilnahmebedingungen und Datenschutz. Das Newsletter-Abo von tvmovie.de ist freiwillig. Teilnehmen können Personen ab 18 Jahren mit Wohnsitz in Deutschland; Mitarbeitende der Bauer Media Group und involvierter Kooperationspartner sowie deren Angehörige und Gewinnspielagenturen sind ausgeschlossen. Die Reise wird direkt mit dem Preissponsor abgewickelt, An- und Abreise sind nicht enthalten, Umtausch und Barauszahlung entfallen. Einsendeschluss ist der 04.02.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Reise 1x 2 Nächte in einem Erlebnishotel des Europa-Park Erlebnis-Resorts mit 2 Tagen Europa-Park-Eintritt und 1 Tageseintritt Wasserwelt Rulantica für 4 Personen im Wert von 1650,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von TV Movie. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
+      "money_mentions": [
+        "1.650",
+        "1650,00"
+      ],
+      "primary_prize_value": "1.650",
+      "prize_value_euro": 1650.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 04.02.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Reise 1x 2 Nächte i"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Spielbanken Bayern Adventskalender 2026: GoPro-Zubehör und Dinner gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69795-spielbanken-bayern-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Gewinnspiel beendet: Spielbanken Bayern Adventskalender… | 12Gewinn",
+      "detail_text": "Adventskalender Spielbanken Bayern Adventskalender 2026: GoPro-Zubehör und Dinner gewinnen Gewinnspiel von Spielbanken Bayern Der Adventskalender 2026 der Staatlichen Lotterie- und Spielbankverwaltung (Spielbanken Bayern) verlost an einzelnen Dezembertagen unterschiedliche Tagesgewinne. Belegt sind ein GoPro HERO13 Black Zubehörpaket, ein Winner Dinner für zwei Personen in der Spielbank Bad Kissingen sowie zwei Konzerttickets der Kategorie 1 für Rea Garvey am 12. Dezember 2026 in der Olympiahalle München. Teilgenommen wird über das jeweilige Online-Formular auf der Webseite der Spielbanken Bayern mit Anrede, Name, Adresse, Geburtsdatum, Telefonnummer und E-Mail-Adresse; Teilnahmebedingungen und Datenschutzerklärung müssen akzeptiert werden. Voraussetzung sind ein Wohnsitz in Bayern und das vollendete 21. Lebensjahr, Mitarbeiter der SLSV sowie an der Umsetzung Beteiligte und deren Angehörige sind ausgeschlossen. Die Teilnahme ist kostenlos, je Tagesaktion ist jede Person nur einmal gewinnberechtigt, die Gewinner werden unter allen gültigen Teilnahmen per Zufall ausgelost und per E-Mail benachrichtigt. Adventskalender Dieses Gewinnspiel ist beendet. Der Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Kamera-Zubehör 1x GoPro HERO13 Black Zubehörpaket (schwimmender Handgriff, 2 Enduro-Akkus, 2 gebogene Klebehalterungen, 64-GB-SanDisk-microSD-Karte, Tragetasche) 1x Winner-Dinner für 2 Personen in der Spielbank Bad Kissingen (kulinarischer Abend) 1x 2 Konzerttickets der Kategorie 1 für Rea Garvey am 12. Dezember 2026 in der Olympiahalle München (Tagespreis 3. Dezember) Teil der Adventskalender-Gewinnspiele 2026 →",
+      "money_mentions": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "deadline_mentions": [
+        "Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Kamera-Zubehör"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe Wien",
       "url": "https://www.12gewinn.de/gewinnspiel/72702-weinviertel-verlost-10-ticket-paare-fur-die-ferien-messe-wien",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe… | 12Gewinn",
+      "detail_text": "Reise Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe Wien Gewinnspiel von Weinviertel Die Weinviertel Tourismus GmbH verlost 10 × 2 Tickets für die Ferien-Messe Wien, die von 14. bis 17. Jänner 2027 stattfindet. Die Teilnahme ist kostenlos und erfolgt über ein vollständig ausgefülltes Online-Formular mit Namen, E-Mail-Adresse und Anschrift; eine Kaufverpflichtung besteht nicht. Mit dem Absenden werden die Teilnahmebedingungen akzeptiert, die Newsletter-Anmeldung ist freiwillig; die übermittelten Daten werden für Werbezwecke der Weinviertel Tourismus GmbH verwendet. Der Gewinn kann nicht in bar abgelöst werden, die Gewinner:innen werden schriftlich verständigt. Einsendeschluss ist der 10.01.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Messe-Tickets 10x 2 Tickets für die Ferien-Messe Wien (Do 14. bis So 17. Jänner 2027) mit geschätztem Wert von 24,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Weinviertel. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme nur mit Werbeeinwilligung möglich.",
+      "money_mentions": [
+        "24,00"
+      ],
+      "primary_prize_value": "24,00",
+      "prize_value_euro": 24.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 10.01.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Messe-Tickets 10x 2"
+      ],
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "detail_checked": true
     },
     {
       "title": "Bosch-Gewinnspiel Live & Blau: Schlaghammer und Akku-Werkzeuge gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72354-bosch-gewinnspiel-live-blau-schlaghammer-und-akku-werkzeuge-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Bosch-Gewinnspiel Live & Blau: Schlaghammer und… | 12Gewinn",
+      "detail_text": "Gewinnspiel Bosch-Gewinnspiel Live & Blau: Schlaghammer und Akku-Werkzeuge gewinnen Gewinnspiel von Bosch Beim Gewinnspiel „Live & Blau“ von Bosch Professional werden ein Schlaghammer PRO GSH 11 EV, ein Akku-Bohrschrauber PRO GSR 18V-65 mit EXPERT Akku sowie ein EXPERT-Akku EXBA 18V-40 verlost. Zur Teilnahme registriert man sich über das Formular auf der zum YouTube-Kanal Bosch Professional verlinkten Gewinnspielseite. Ein Kauf ist nicht erforderlich; teilnehmen können Personen ab 18 Jahren mit Wohnsitz in Deutschland, Österreich oder der Schweiz. Die Gewinner werden per Zufall ausgewählt, im nächsten Live-Stream bekannt gegeben und zusätzlich per E-Mail benachrichtigt. Teilnahme vom 10.12.2026 bis zum 31.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Schlaghammer 1x Bosch Professional PRO GSH 11 EV Schlaghammer mit geschätztem Wert von 700,00€ 1x Bosch Professional PRO GSR 18V-65 Akku-Bohrschrauber mit EXPERT Akku mit geschätztem Wert von 200,00€ 1x Bosch Professional EXPERT EXBA 18V-40 Akku mit geschätztem Wert von 80,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Bosch. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person",
+      "money_mentions": [
+        "700,00",
+        "200,00",
+        "80,00"
+      ],
+      "primary_prize_value": "700,00",
+      "prize_value_euro": 700.0,
+      "deadline_mentions": [],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72511-astrowoche-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete | 12Gewinn",
+      "detail_text": "Gewinnspiel Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen Gewinnspiel von Bauer Xcel Media Beim Gewinnspiel von Astrowoche im Netzwerk der Bauer Media Group werden vier medisana Wärme-Wohlfühlpakete verlost. Jedes Paket enthält den Fußwärmer FW 120 mit sechs Temperaturstufen, Fleece-Innenfutter und Timer sowie ein Heizkissen der Serie HP 515/516/517/518 mit vier Temperaturstufen und Coral-Fleece-Oberfläche. Zur Teilnahme wird das Gewinnspielformular im Artikel inklusive E-Mail-Adresse ausgefüllt, die Ermittlung erfolgt per computergeneriertem Ziehungs-Tool. Teilnehmen können Personen über 18 Jahren mit Wohnsitz in Deutschland, Mitarbeiter der Bauer Media Group und beteiligter Kooperationspartner sowie Gewinnspielagenturen sind ausgeschlossen; Gewinner müssen ihre Annahme fristgerecht über ein verlinktes Formular bestätigen. Einsendeschluss ist der 14.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Wärmepaket 4x medisana Wärme-Wohlfühlpaket mit Fußwärmer FW 120 und Heizkissen HP 515/516/517/518 im Wert von 64,90€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Bauer Xcel Media. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
+      "money_mentions": [
+        "64,90"
+      ],
+      "primary_prize_value": "64,90",
+      "prize_value_euro": 64.9,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 14.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Wärmepaket 4x"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner Mineralwasser gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72926-finkbeiner-gewinnspiel-kofferraumladung-dietenbronner-mineralwasser-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner… | 12Gewinn",
+      "detail_text": "Lebensmittel Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner Mineralwasser gewinnen Gewinnspiel von Finkbeiner Finkbeiner verlost gemeinsam mit Dietenbronner drei Kofferraumladungen Dietenbronner Mineralwasser. Die Teilnahme erfolgt über ein Online-Formular auf der Aktionsseite mit Angaben zu Anrede, Name, E-Mail, Telefonnummer und Anschrift. Mit dem Absenden erklären Teilnehmende ihre Einwilligung zur Verarbeitung der Daten für das Gewinnspiel; nach den Teilnahmebedingungen sind Personen ab 18 Jahren mit Wohnsitz in Deutschland teilnahmeberechtigt. Pro Person ist nur eine Teilnahme gestattet, die Gewinner werden per Zufall ermittelt. Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Lebensmittel Das können Sie gewinnen Hauptgewinn Mineralwasser 3x Eine Kofferraumladung Dietenbronner Mineralwasser mit geschätztem Wert von 100,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Finkbeiner. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person",
+      "money_mentions": [
+        "100,00"
+      ],
+      "primary_prize_value": "100,00",
+      "prize_value_euro": 100.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Lebensmittel Das können Sie gewinnen Hauptgewinn Mineralwasse"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71729-weilimdorfer-reiseburo-gewinnspiel-agyptenreise-und-reisegutschein-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und… | 12Gewinn",
+      "detail_text": "Reise Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und Reisegutschein gewinnen Gewinnspiel von Weilimdorfer Reisebüro Beim Weilimdorfer Reisebüro läuft ein Gewinnspiel, bei dem es einen Hotelaufenthalt im Sentido Naga Bay ***** in Hurghada (Ägypten) für zwei Erwachsene mit sieben Nächten im Doppelzimmer und All Inclusive zu gewinnen gibt. Als zweiter Preis wird ein Reisegutschein von AIDA im Wert von 250 Euro verlost. Zur Teilnahme werden im Formular die Kontaktdaten angegeben, eine Spam-Schutz-Rechenaufgabe gelöst und die Datenschutzerklärung akzeptiert; ein Kauf oder eine Buchung ist nicht erforderlich. Teilnehmen kann jeder ab 18 Jahren, Mitarbeitende der Reisebüros im DTPS-Partnerverbund sowie der teilnehmenden Veranstalter sind ausgeschlossen. Einsendeschluss ist der 28.12.2026. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Reise 1x Hotelaufenthalt Sentido Naga Bay *****, Hurghada (Ägypten), 7 Nächte, Doppelzimmer, All Inclusive für 2 Erwachsene mit geschätztem Wert von 1500,00€ 1x AIDA Reisegutschein im Wert von 250 Euro Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Weilimdorfer Reisebüro. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
+      "money_mentions": [
+        "250",
+        "1500,00"
+      ],
+      "primary_prize_value": "250",
+      "prize_value_euro": 250.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 28.12.2026. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Reise 1x Hotelaufen"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71636-vr-bank-ellwangen-adventskalender-ipad-air-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen | 12Gewinn",
+      "detail_text": "Smartphone VR-Bank Ellwangen Adventskalender: iPad Air gewinnen Gewinnspiel von VR-Bank Ellwangen Die VR-Bank Ellwangen verlost unter den Teilnehmern ihres Online-Adventskalenders ein Apple iPad Air. Während der Adventszeit wird auf der Website täglich ein neuer Buchstabe veröffentlicht, aus dem sich das Lösungswort zusammensetzt. Dieses Lösungswort wird direkt auf der Aktionsseite eingereicht; dafür sind vollständige und wahrheitsgemäße personenbezogene Angaben nötig. Teilnehmen können Personen ab 14 Jahren mit Wohnsitz in Deutschland, je Person ist nur eine Teilnahme möglich; ein Kauf ist nicht erforderlich. Teilnahme vom 01.12.2026 bis zum 10.01.2027. Zum Gewinnspiel ↗ Smartphone Das können Sie gewinnen Hauptgewinn Tablet 1x Apple iPad Air (Tablet) mit geschätztem Wert von 699,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von VR-Bank Ellwangen. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 14 Jahren. Teilnahme: einmal je Person",
+      "money_mentions": [
+        "699,00"
+      ],
+      "primary_prize_value": "699,00",
+      "prize_value_euro": 699.0,
+      "deadline_mentions": [],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71357-wiha-gewinnspiel-wochentlich-werkzeug-sets-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen | 12Gewinn",
+      "detail_text": "Gewinnspiel Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen Gewinnspiel von Wiha Wiha verlost bei der Weihnachtsaktion \"Ho, ho, hol dir dein Werkzeug-Glück\" vier verschiedene Werkzeug-Sets: Starter Set mit Beintasche, Service Set mit Beintasche, PV Set mit Beintasche sowie ein Set Elektriker. Jede Woche steht ein anderes Set im Mittelpunkt, und der Gewinner ergänzt es, indem er per Drag & Drop fünf aus acht angebotenen Werkzeugen auswählt. Die Teilnahme erfolgt über das kostenlose Teilnahmeformular der Aktionsseite, bei dem Vorname, Nachname und E-Mail-Adresse angegeben werden; pro Person ist nur eine Anmeldung erlaubt. Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz in Europa, ein Kauf ist nicht erforderlich. Die Gewinner werden nach Teilnahmeschluss am 4. Januar 2027 per Zufallsverlosung ermittelt und per E-Mail benachrichtigt. Teilnahme vom 29.11.2026 bis zum 30.12.2026. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Werkzeug-Set 1x Wiha Starter Set mit Beintasche plus fünf wählbare Zusatzwerkzeuge im Wert von 250,00€ 1x Wiha Service Set mit Beintasche plus fünf wählbare Zusatzwerkzeuge im Wert von 250,00€ 1x Wiha PV Set mit Beintasche plus fünf wählbare Zusatzwerkzeuge im Wert von 250,00€ 1x Wiha Set Elektriker plus fünf wählbare Zusatzwerkzeuge im Wert von 250,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Wiha. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person im Aktionszeitraum Zeitaufwand: ca. 3 Minuten.",
+      "money_mentions": [
+        "250,00"
+      ],
+      "primary_prize_value": "250,00",
+      "prize_value_euro": 250.0,
+      "deadline_mentions": [
+        "Teilnahmeschluss am 4. Januar 2027 per Zufallsverlosung ermittelt und per E-Mail benachrichtigt. Teilnahme vom 29.11"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "SpieleVZ.de Adventskalender 2026 – täglich Gaming-Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70360-spielevz-de-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Gewinnspiel beendet: SpieleVZ.de Adventskalender 2026… | 12Gewinn",
+      "detail_text": "Adventskalender SpieleVZ.de Adventskalender 2026 – täglich Gaming-Gewinne gewinnen Gewinnspiel von SpieleVZ.de SpieleVZ.de öffnet beim MYSTERY Gaming Adventskalender 2026 täglich ein Türchen und verlost dort jeweils mehrere verschiedene Preise. Nach Veranstalterangaben kommen Steam Keys, Gutscheine, Gaming-Peripherie wie Maus, Tastatur oder Headset sowie Nerdgadgets wie Tassen und T-Shirts in Frage; welcher Preis genau hinter einem Türchen steckt, bleibt bis zur Benachrichtigung geheim. Für die Teilnahme genügt ein Kommentar im Formular des jeweiligen Tagesbeitrags mit Name und E-Mail-Adresse, ein Kauf, ein Nutzerkonto oder ein Newsletter-Abo sind nicht erforderlich. Die Gewinnbenachrichtigung erfolgt per E-Mail spätestens 24 Stunden nach Ende des jeweiligen Türchens. Teilnahme vom 01.12.2026 bis zum 25.12.2026. Adventskalender Dieses Gewinnspiel ist beendet. Der Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Gaming-Zubehör Steam-Keys, Gutscheine, Gaming-Peripherie wie Maus, Tastatur und Headset sowie Nerd-Gadgets; Tagespreise bis zur Benachrichtigung geheim Teil der Adventskalender-Gewinnspiele 2026 →",
+      "money_mentions": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "deadline_mentions": [
+        "Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Gaming-Zubehör"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops und Spielzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69112-seriesly-awesome-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops… | 12Gewinn",
+      "detail_text": "Adventskalender seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops und Spielzeugpaket gewinnen Gewinnspiel von Seriesly Awesome Der Serienblog seriesly AWESOME veranstaltet vom 1. bis 24. Dezember 2026 seinen Serien-Adventskalender sAWEntskalender mit 24 Türchen. Zu gewinnen sind zwei Taschenbuch-Comics „The Mandalorian – Das ist der Weg“ von Panini Comics, drei Hardcover-Comics „Berlinoir – City of Blood“ von Carlsen Comics, das „Avatar – Der Herr der Elemente: Das offizielle Zeichenbuch“ von Cross Cult, drei „Dandadan“-Funko-Pop-Figurensets sowie ein Disney-Paket mit sechs Artikeln. Die Lösung des jeweiligen Türchens wird über das Formular im dazugehörigen Beitrag eingereicht, das Name, E-Mail-Adresse und Lösungsfeld enthält; jede richtige Antwort zählt als Los. Für alle Einsendungen ist dieselbe E-Mail-Adresse zu verwenden, Teilnahmeschluss ist der 31. Dezember 2026. Die ersten drei Teilnehmenden, die alle 24 Lösungen einsenden, dürfen sich ihre Preise aus dem Pool aussuchen, die übrigen Gewinne werden verlost; versandt wird nur an Adressen in Deutschland, Österreich und der Schweiz. Zum Gewinnspiel ↗ Adventskalender Das können Sie gewinnen Hauptgewinn Spielzeugpaket 2x „The Mandalorian – Das ist der Weg\" (Panini Comics, Taschenbuch) 3x „Berlinoir – City of Blood\" (Carlsen Comics, Hardcover) 1x „Avatar – Der Herr der Elemente: Das offizielle Zeichenbuch\" (Cross Cult) 3x Funko-Pop-Figurenset „Dandadan\" mit Okarun, Momo Ayase, Seiko Ayase und Turbo Granny 1x Disney-Magie-Paket mit 6 Artikeln (singende Anna-Puppe Die Eiskönigin/Mattel, interaktives Stitch-Plüschtier/Just Play, Cars Piston Cup Stunt-Speedway-Set/Mattel, Toy Story 5 Plüschfigur Buzz Lightyear/Simba, Pop! Jumbo Spider-Man Brand New Day/Funko, Star Wars AERO Trinkflasche und Brotzeitdose/Scoolii) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Seriesly Awesome. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich je Person, pro Türchen eine Einsendung",
+      "money_mentions": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "deadline_mentions": [
+        "Teilnahmeschluss ist der 31. Dezember 2026. Die ersten drei Teilnehmenden, die alle 24 Lösungen einsenden, dürfen si"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72924-lecker-gewinnspiel-100-euro-tchibo-gutschein-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen | 12Gewinn",
+      "detail_text": "Gutschein Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen Gewinnspiel von Lecker Bei Lecker läuft das Gewinnspiel „Stay Cosy, Stay Happy – mit Tchibo\", bei dem ein Tchibo-Gutschein im Wert von 100 Euro für die sortimentsbegleitende Loungewear und Wäsche verlost wird. Die Teilnahme erfolgt über das Teilnahmeformular im Artikel durch Ausfüllen und Angabe der E-Mail-Adresse; der Gewinner wird per computergeneriertem Ziehungs-Tool ermittelt und per E-Mail benachrichtigt. Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland, ausgeschlossen sind Mitarbeiter der Bauer Media Group und der Kooperationspartner sowie die Teilnahme über Gewinnspielagenturen. Eine Gewinnabtretung, Barauszahlung oder ein Tausch ist ausgeschlossen, der Rechtsweg ist ausgeschlossen. Einsendeschluss ist der 04.01.2027. Zum Gewinnspiel ↗ Gutschein Das können Sie gewinnen Hauptgewinn Gutschein 1x Tchibo-Gutschein im Wert von 100 Euro Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Lecker. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
+      "money_mentions": [
+        "100"
+      ],
+      "primary_prize_value": "100",
+      "prize_value_euro": 100.0,
+      "deadline_mentions": [
+        "Einsendeschluss ist der 04.01.2027. Zum Gewinnspiel ↗ Gutschein Das können Sie gewinnen Hauptgewinn Gutschein 1x Tc"
+      ],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/72103-aida-gewinnspiel-vip-tickets-fur-die-handball-wm-2027",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027 | 12Gewinn",
+      "detail_text": "Gewinnspiel AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027 Gewinnspiel von AIDA AIDA verlost anlässlich der IHF Handball-WM 2027 Ticketpakete für einzelne Spieltage der Vor- und Hauptrunde in München, Stuttgart, Kiel, Magdeburg, Köln und Hannover: pro Spieltag und Austragungsort gibt es ein Paket mit vier VIP-Tickets sowie ein Paket mit vier Tickets der Kategorie 1. Für die Teilnahme wählt man auf der Gewinnspielseite eine Wunschstadt und füllt das Formular mit Anrede, Vor- und Nachname sowie E-Mail-Adresse aus; die Zustimmung zu Datenschutzbestimmungen und Teilnahmebedingungen ist erforderlich, die Newsletter-Anmeldung freiwillig. Teilnehmen können nur volljährige Personen mit Wohnsitz in Deutschland, Österreich oder der Schweiz, die Teilnahme ist kostenlos und auf eine Bewerbung pro Person begrenzt. Pro Teilnehmer wird höchstens ein Gewinn vergeben, die Kategorie wird ausgelost und ein Tausch des Termins ist ausgeschlossen. An- und Abreise sowie Hotelübernachtungen sind nicht enthalten. Teilnahme vom 07.12.2026 bis zum 27.12.2026. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn VIP-Tickets 43x Paket mit 4 VIP-Tickets für einen Spieltag der Handball-WM 2027 (pro Spieltag und Austragungsort) mit geschätztem Wert von 2000,00€ 43x Paket mit 4 Tickets Kategorie 1 für einen Spieltag der Handball-WM 2027 (pro Spieltag und Austragungsort) mit geschätztem Wert von 400,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von AIDA. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person",
+      "money_mentions": [
+        "2000,00",
+        "400,00"
+      ],
+      "primary_prize_value": "2000,00",
+      "prize_value_euro": 2000.0,
+      "deadline_mentions": [],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Home Company Gewinnspiel: Städtereise nach Sevilla und Möbelgutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69043-home-company-gewinnspiel-stadtereise-nach-sevilla-und-mobelgutscheine-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "detail_title": "Home Company Gewinnspiel: Städtereise nach Sevilla und… | 12Gewinn",
+      "detail_text": "Reise Home Company Gewinnspiel: Städtereise nach Sevilla und Möbelgutscheine gewinnen Gewinnspiel von Home Company Beim Home Company Gewinnspiel des Europa Möbel-Verbundes werden eine Städtereise nach Sevilla für zwei Personen im Wert von 4.000 Euro, ein Möbelgutschein über 3.000 Euro, ein EDEKA-Einkaufsgutschein über 2.000 Euro, ein Aral-Tankgutschein über 1.000 Euro sowie zehn Möbelgutscheine über je 500 Euro verlost. Online wählt man auf der Gewinnspielseite zuerst eines der teilnehmenden Möbelhäuser und füllt anschließend das Formular mit Vorname, Nachname, Straße und Hausnummer, PLZ, Ort und E-Mail-Adresse aus. Alternativ ist die Teilnahme im Ladengeschäft möglich, indem man eine Teilnahmekarte oder einen Coupon ausfüllt und im Geschäft abgibt oder per Post einsendet. Teilnahmeberechtigt sind Personen ab 18 Jahren mit ständigem Wohnsitz in Deutschland, Luxemburg, Österreich, Frankreich oder der Schweiz, pro E-Mail- und Postadresse ist nur eine Teilnahme erlaubt. Die Zustimmung zu Datenschutzerklärung und Teilnahmebedingungen ist Pflicht, der Vorteils-Newsletter kann freiwillig abonniert werden; die Teilnahme ist kostenlos, unabhängig vom Einkauf und bis zum 26.03.2027, 24:00 Uhr möglich, Gewinner müssen sich innerhalb von 21 Tagen beim zuständigen Möbelhaus melden. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Städtereise 1x Städtereise nach Sevilla für 2 Personen inkl. Direktflug ab/bis München oder Frankfurt im Wert von 4000,00€ 1x Möbelgutschein im Wert von 3.000 Euro 1x EDEKA-Einkaufsgutschein im Wert von 2.000 Euro 1x Aral-Tankgutschein im Wert von 1.000 Euro 10x Möbelgutschein im Wert von 500 Euro Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Home Company. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je E-Mail- und Postadresse",
+      "money_mentions": [
+        "4.000",
+        "3.000",
+        "2.000",
+        "1.000",
+        "500",
+        "4000,00"
+      ],
+      "primary_prize_value": "4.000",
+      "prize_value_euro": 4000.0,
+      "deadline_mentions": [],
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "detail_checked": true
     },
     {
       "title": "Paulaner verlost signierten Bortoleto-Helm mit Kunstdruck",
@@ -2950,6 +3194,54 @@
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
+      "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
+      "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/70065-tante-fanny-adventskalender",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft"
+    },
+    {
+      "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft"
     }
