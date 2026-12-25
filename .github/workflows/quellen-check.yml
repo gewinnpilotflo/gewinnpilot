@@ -119,7 +119,7 @@ jobs:
               f.write("\n")
           PY
 
-      - name: Älteste 20 Fundstellen erneut untersuchen
+      - name: Älteste 20 Fundstellen untersuchen
         run: |
           python - <<'PY'
           import json
@@ -128,7 +128,7 @@ jobs:
           import traceback
           import urllib.request
           from datetime import datetime, timezone
-          from urllib.parse import urlparse
+          from urllib.parse import urlparse, urljoin
           from bs4 import BeautifulSoup
 
           with open("fundstellen.json", encoding="utf-8") as f:
@@ -136,8 +136,6 @@ jobs:
 
           fundstellen = daten.setdefault("fundstellen", [])
 
-          # Alle bekannten 12Gewinn-Seiten berücksichtigen.
-          # Die am längsten nicht geprüften kommen zuerst.
           kandidaten = [
               eintrag for eintrag in fundstellen
               if urlparse(
@@ -156,10 +154,7 @@ jobs:
 
           kandidaten = kandidaten[:20]
 
-          print(
-              "Fundstellen für diesen Lauf:",
-              len(kandidaten)
-          )
+          print("Fundstellen für diesen Lauf:", len(kandidaten))
 
           pflicht_muster = [
               r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
@@ -180,6 +175,17 @@ jobs:
               "Weitere Chancen",
               "Ähnliche Gewinnspiele",
               "Teilgenommene & uninteressante ausblenden"
+          ]
+
+          ausgeschlossene_hosts = [
+              "facebook.com",
+              "instagram.com",
+              "tiktok.com",
+              "youtube.com",
+              "pinterest.com",
+              "x.com",
+              "twitter.com",
+              "linkedin.com"
           ]
 
           for eintrag in kandidaten:
@@ -230,6 +236,110 @@ jobs:
                       ):
                           element.decompose()
 
+                  # Externe Links zum Veranstalter oder zur Teilnahme suchen.
+                  link_kandidaten = []
+                  bekannte_kandidaten = set()
+
+                  for a in soup.find_all("a", href=True):
+                      link = urljoin(url, a["href"])
+                      parsed = urlparse(link)
+                      host = (parsed.hostname or "").lower()
+
+                      if parsed.scheme != "https":
+                          continue
+
+                      if host in (
+                          "12gewinn.de",
+                          "www.12gewinn.de"
+                      ):
+                          continue
+
+                      if any(
+                          host == domain or host.endswith("." + domain)
+                          for domain in ausgeschlossene_hosts
+                      ):
+                          continue
+
+                      if link in bekannte_kandidaten:
+                          continue
+
+                      link_text = a.get_text(" ", strip=True)
+                      umfeld = a.parent.get_text(
+                          " ", strip=True
+                      ) if a.parent else ""
+
+                      link_text_klein = link_text.lower()
+                      umfeld_klein = umfeld.lower()
+
+                      punkte = 0
+
+                      starke_begriffe = [
+                          "zum gewinnspiel",
+                          "direkt zum gewinnspiel",
+                          "jetzt teilnehmen",
+                          "jetzt kostenlos teilnehmen",
+                          "veranstalter-seite",
+                          "zum veranstalter"
+                      ]
+
+                      mittlere_begriffe = [
+                          "teilnahmebedingungen",
+                          "datenschutzhinweise",
+                          "teilnehmen"
+                      ]
+
+                      if any(
+                          begriff in link_text_klein
+                          for begriff in starke_begriffe
+                      ):
+                          punkte += 5
+
+                      if any(
+                          begriff in link_text_klein
+                          for begriff in mittlere_begriffe
+                      ):
+                          punkte += 3
+
+                      if "veranstalter" in umfeld_klein:
+                          punkte += 1
+
+                      if "gewinnspiel" in umfeld_klein:
+                          punkte += 1
+
+                      if punkte < 3:
+                          continue
+
+                      bekannte_kandidaten.add(link)
+
+                      link_kandidaten.append({
+                          "url": link,
+                          "text": link_text[:200],
+                          "score": punkte
+                      })
+
+                  link_kandidaten.sort(
+                      key=lambda x: x["score"],
+                      reverse=True
+                  )
+
+                  # Kandidaten speichern, aber nicht als offiziell bestätigen.
+                  eintrag["organizer_link_candidates"] = (
+                      link_kandidaten[:10]
+                  )
+
+                  if link_kandidaten:
+                      eintrag["organizer_url"] = (
+                          link_kandidaten[0]["url"]
+                      )
+                      eintrag["organizer_link_status"] = (
+                          "kandidat_nicht_verifiziert"
+                      )
+                  else:
+                      eintrag["organizer_url"] = None
+                      eintrag["organizer_link_status"] = (
+                          "kein_link_gefunden"
+                      )
+
                   hauptbereich = (
                       soup.find(
                           attrs={"itemprop": "articleBody"}
@@ -252,9 +362,6 @@ jobs:
 
                   text = re.sub(r"\s+", " ", text)
 
-                  # Den Text am frühesten passenden Marker beenden.
-                  # So werden Empfehlungen anderer Gewinnspiele
-                  # nicht in die Auswertung übernommen.
                   positionen = []
 
                   for marker in stopp_marker:
@@ -285,7 +392,6 @@ jobs:
                       werbe_status = "unklar"
                       pruef_status = "manuell_pruefen"
 
-                  # Nur Beträge aus dem aktuellen Gewinnspieltext.
                   betraege = re.findall(
                       r"(" + betrag_muster + r")\s*(?:€|EUR|Euro)",
                       text,
@@ -296,7 +402,6 @@ jobs:
                       dict.fromkeys(betraege)
                   )[:30]
 
-                  # Hauptgewinnwert bevorzugt erkennen.
                   prioritaet = [
                       r"Gewinnwert\s*:?\s*" + betrag_muster,
                       r"im Wert von\s+" + betrag_muster,
@@ -338,7 +443,6 @@ jobs:
                       except ValueError:
                           wert_euro = None
 
-                  # Teilnahmefristen nur im begrenzten Textbereich.
                   fristen = re.findall(
                       r"(?:Teilnahmeschluss|Einsendeschluss|"
                       r"Teilnahme bis).{0,80}",
@@ -367,8 +471,10 @@ jobs:
                       wert_euro,
                       "| Werbung:",
                       werbe_status,
-                      "| Status:",
-                      pruef_status
+                      "| Veranstalter-Link:",
+                      eintrag.get("organizer_url"),
+                      "| Linkstatus:",
+                      eintrag.get("organizer_link_status")
                   )
 
               except Exception as error:
@@ -384,8 +490,6 @@ jobs:
                   eintrag["review_status"] = "manuell_pruefen"
 
               finally:
-                  # Auch fehlgeschlagene Versuche bekommen einen
-                  # Zeitstempel und werden später erneut versucht.
                   eintrag["last_checked_at"] = (
                       datetime.now(timezone.utc).isoformat()
                   )
@@ -401,14 +505,8 @@ jobs:
               )
               f.write("\n")
 
-          print(
-              "Untersuchte Fundstellen:",
-              len(kandidaten)
-          )
-          print(
-              "Fundstellen insgesamt:",
-              len(fundstellen)
-          )
+          print("Untersuchte Fundstellen:", len(kandidaten))
+          print("Fundstellen insgesamt:", len(fundstellen))
           PY
 
       - name: Änderungen speichern
@@ -421,6 +519,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Aktualisiere Gewinnspielprüfungen"
+            git commit -m "Erkennt Veranstalter-Links und aktualisiert Prüfungen"
             git push
           fi
