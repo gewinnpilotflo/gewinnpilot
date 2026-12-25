@@ -20,7 +20,7 @@ jobs:
       - name: HTML-Parser installieren
         run: python -m pip install beautifulsoup4
 
-      - name: Quellen prüfen und Gewinnspiele auslesen
+      - name: Quellen prüfen und Fundstellen sammeln
         run: |
           python - <<'PY'
           import json
@@ -64,13 +64,7 @@ jobs:
 
                   soup = BeautifulSoup(html, "html.parser")
 
-                  ueberschriften = soup.find_all("h2")
-                  print(
-                      "Überschriften gefunden:",
-                      len(ueberschriften)
-                  )
-
-                  for h2 in ueberschriften:
+                  for h2 in soup.find_all("h2"):
                       link_element = h2.find("a", href=True)
 
                       if not link_element:
@@ -108,22 +102,125 @@ jobs:
                       bekannte_links.add(link)
                       neu += 1
 
-                  print("Neue Treffer aus 12Gewinn:", neu)
-
               except Exception as error:
                   print(name, "Fehler:", str(error))
                   raise
 
+          print("Neue Fundstellen:", neu)
+
+          PY
+
+      - name: Erste 20 Detailseiten untersuchen
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          import time
+          import urllib.request
+          from urllib.parse import urlparse
+          from bs4 import BeautifulSoup
+
+          with open("fundstellen.json", encoding="utf-8") as f:
+              daten = json.load(f)
+
+          fundstellen = daten.setdefault("fundstellen", [])
+
+          kandidaten = [
+              eintrag for eintrag in fundstellen
+              if not eintrag.get("detail_checked")
+              and urlparse(
+                  eintrag.get("url", "")
+              ).netloc in (
+                  "12gewinn.de",
+                  "www.12gewinn.de"
+              )
+          ][:20]
+
+          print("Detailseiten für diesen Lauf:", len(kandidaten))
+
+          for eintrag in kandidaten:
+              try:
+                  request = urllib.request.Request(
+                      eintrag["url"],
+                      headers={
+                          "User-Agent": "GewinnPilot/1.0"
+                      }
+                  )
+
+                  with urllib.request.urlopen(
+                      request, timeout=30
+                  ) as response:
+                      html = response.read()
+
+                  soup = BeautifulSoup(html, "html.parser")
+
+                  for element in soup(
+                      ["script", "style", "noscript"]
+                  ):
+                      element.decompose()
+
+                  titel = (
+                      soup.title.get_text(" ", strip=True)
+                      if soup.title else eintrag["title"]
+                  )
+
+                  text = soup.get_text(
+                      " ", strip=True
+                  )
+
+                  text = re.sub(r"\s+", " ", text)
+
+                  betraege = re.findall(
+                      r"\d[\d.]*,\d{2}\s?€|\d[\d.]*\s?€",
+                      text
+                  )
+
+                  fristen = re.findall(
+                      r"(?:Teilnahmeschluss|Einsendeschluss|Teilnahme bis)"
+                      r".{0,100}",
+                      text,
+                      flags=re.IGNORECASE
+                  )
+
+                  eintrag["detail_title"] = titel
+                  eintrag["detail_text"] = text[:5000]
+                  eintrag["money_mentions"] = list(
+                      dict.fromkeys(betraege)
+                  )[:20]
+                  eintrag["deadline_mentions"] = list(
+                      dict.fromkeys(fristen)
+                  )[:10]
+                  eintrag["detail_checked"] = True
+                  eintrag["review_status"] = "manuell_pruefen"
+
+                  print("Untersucht:", eintrag["title"])
+
+                  time.sleep(1)
+
+              except Exception as error:
+                  print(
+                      "Fehler bei:",
+                      eintrag.get("title"),
+                      str(error)
+                  )
+
           with open("fundstellen.json", "w", encoding="utf-8") as f:
               json.dump(
-                  funddaten,
+                  daten,
                   f,
                   ensure_ascii=False,
                   indent=2
               )
               f.write("\n")
 
-          print("Neue Fundstellen gespeichert:", neu)
+          print(
+              "Erfolgreich untersuchte Detailseiten:",
+              sum(
+                  1 for e in kandidaten
+                  if e.get("detail_checked")
+              )
+          )
+
           print("Fundstellen insgesamt:", len(fundstellen))
           PY
 
@@ -136,6 +233,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Aktualisiere Gewinnspiel-Fundstellen"
+            git commit -m "Untersuche Gewinnspiel-Details"
             git push
           fi
