@@ -94,8 +94,6 @@ jobs:
               except ValueError:
                   return None
 
-          # Geldbeträge werden ausschließlich erkannt,
-          # wenn unmittelbar eine Währung angegeben ist.
           AMOUNT_PATTERN = (
               r"(?<![\w])"
               r"(\d{1,3}(?:\.\d{3})+|\d+)"
@@ -109,12 +107,9 @@ jobs:
               for match in re.finditer(
                   AMOUNT_PATTERN, text, re.IGNORECASE
               ):
-                  whole = match.group(1)
-                  decimal = match.group(2) or ""
-                  original = whole
-
-                  if decimal:
-                      original += "," + decimal
+                  original = match.group(1)
+                  if match.group(2):
+                      original += "," + match.group(2)
 
                   value = parse_german_number(original)
 
@@ -137,10 +132,7 @@ jobs:
                   re.IGNORECASE
               )
 
-              if match:
-                  return match.group(1).strip()
-
-              return ""
+              return match.group(1).strip() if match else ""
 
           def extract_prizes(text):
               section = extract_prize_section(text)
@@ -148,8 +140,6 @@ jobs:
               if not section:
                   return [], None, None, "kein_preisabschnitt"
 
-              # Jede Preisgruppe beginnt mit einer Stückzahl,
-              # beispielsweise 1x, 6x oder 1.555x.
               quantity_pattern = re.compile(
                   r"(?<!\w)(\d[\d.]*)\s*x\b",
                   re.IGNORECASE
@@ -160,12 +150,10 @@ jobs:
 
               if not starts:
                   amounts = extract_amounts(section)
-
                   if amounts:
                       return [], amounts[0]["value"], None, (
                           "keine_stueckzahlen_erkannt"
                       )
-
                   return [], None, None, "keine_preise_erkannt"
 
               complete = True
@@ -178,9 +166,7 @@ jobs:
                   )
 
                   segment = section[start.start():end]
-                  quantity_text = start.group(1)
-                  quantity = int(quantity_text.replace(".", ""))
-
+                  quantity = int(start.group(1).replace(".", ""))
                   amounts = extract_amounts(segment)
 
                   if not amounts:
@@ -200,8 +186,6 @@ jobs:
               if not items:
                   return [], None, None, "keine_preise_erkannt"
 
-              # Der erste ausdrücklich angegebene Preis im
-              # Preisabschnitt ist der Hauptgewinnwert.
               main_value = items[0]["unit_value_euro"]
 
               if complete and len(items) == len(starts):
@@ -304,7 +288,6 @@ jobs:
 
               return candidates[:5]
 
-          # Bestehende Fundstellen laden
           database = load_json(
               "fundstellen.json",
               {"fundstellen": []}
@@ -314,12 +297,8 @@ jobs:
               database["fundstellen"] = []
 
           entries = database["fundstellen"]
+          known_urls = {item.get("url") for item in entries}
 
-          known_urls = {
-              item.get("url") for item in entries
-          }
-
-          # Quellen laden und neue Gewinnspiele finden
           sources = load_json(
               "quellen.json",
               {"quellen": []}
@@ -332,16 +311,13 @@ jobs:
                   continue
 
               html = get_page(source_url)
-
               if not html:
                   continue
 
               soup = BeautifulSoup(html, "html.parser")
 
               for link in soup.find_all("a", href=True):
-                  href = urljoin(
-                      source_url, link["href"]
-                  )
+                  href = urljoin(source_url, link["href"])
 
                   if "/gewinnspiel/" not in href:
                       continue
@@ -355,7 +331,6 @@ jobs:
                       continue
 
                   title = link.get_text(" ", strip=True)
-
                   if not title:
                       title = link.get("title", "")
 
@@ -370,18 +345,37 @@ jobs:
                   known_urls.add(href)
                   print("Neue Fundstelle:", title)
 
-          # Älteste 20 Einträge erneut untersuchen
-          def sort_key(item):
-              return item.get("last_checked_at", "")
+          # Problemfälle zuerst:
+          # 1. Noch nie geprüft
+          # 2. Fehlender Preis
+          # 3. Verdächtig niedriger Hauptpreis
+          # 4. Danach älteste Prüfung
+          def priority(item):
+              value = item.get("prize_value_euro")
 
-          to_check = sorted(
-              entries,
-              key=sort_key
-          )[:20]
+              try:
+                  value = float(value)
+              except (TypeError, ValueError):
+                  value = None
+
+              if not item.get("detail_checked"):
+                  group = 0
+              elif value is None:
+                  group = 1
+              elif value < 50:
+                  group = 2
+              else:
+                  group = 3
+
+              return (
+                  group,
+                  item.get("last_checked_at", "")
+              )
+
+          to_check = sorted(entries, key=priority)[:20]
 
           for item in to_check:
               url = item.get("url")
-
               if not url:
                   continue
 
@@ -409,15 +403,11 @@ jobs:
               text = clean_text(soup)
               item["detail_text"] = text[:12000]
 
-              # Geldwerte ausschließlich mit Währung
               all_amounts = extract_amounts(text)
-
               item["money_mentions"] = [
                   amount["text"] for amount in all_amounts
               ]
 
-              # Preise getrennt nach Hauptgewinn und
-              # Gesamtwert aller eindeutig erkannten Preise
               prize_items, main_value, total_value, total_status = (
                   extract_prizes(text)
               )
@@ -436,15 +426,11 @@ jobs:
               )
 
               item["prize_value_euro"] = main_value
-
               item["total_prize_value_euro"] = total_value
               item["total_prize_value_status"] = total_status
 
               item["prize_item_count"] = (
-                  sum(
-                      prize["quantity"]
-                      for prize in prize_items
-                  )
+                  sum(p["quantity"] for p in prize_items)
                   if prize_items else None
               )
 
@@ -460,10 +446,7 @@ jobs:
               else:
                   item["review_status"] = "manuell_pruefen"
 
-              candidates = find_organizer_links(
-                  soup, url
-              )
-
+              candidates = find_organizer_links(soup, url)
               item["organizer_link_candidates"] = candidates
 
               if candidates:
@@ -490,11 +473,7 @@ jobs:
                   consent
               )
 
-          save_json(
-              "fundstellen.json",
-              {"fundstellen": entries}
-          )
-
+          save_json("fundstellen.json", {"fundstellen": entries})
           print("Prüfung abgeschlossen.")
           PY
 
