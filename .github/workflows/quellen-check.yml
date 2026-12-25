@@ -151,9 +151,13 @@ jobs:
               r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
               r"nur\s+mit\s+werbeeinwilligung",
               r"einwilligung\s+in\s+die\s+werbliche\s+ansprache",
-              r"werbliche\s+ansprache\s+.*erforderlich",
-              r"werbeeinwilligung\s+.*erforderlich",
-              r"einwilligung\s+.*werbung\s+.*pflicht"
+              r"werbliche\s+ansprache.{0,180}(?:pflicht|erforderlich|notwendig)",
+              r"werbeeinwilligung.{0,180}(?:pflicht|erforderlich|notwendig)",
+              r"einwilligung.{0,180}werbung.{0,180}(?:pflicht|erforderlich|notwendig)",
+              r"(?:werbeanrufe|werbeanrufe?n|werbeanrufe|werbe-e-mails|werbeemails|werbe-e-mail|werbe-email).{0,180}(?:verpflichtend|erforderlich|notwendig|pflicht)",
+              r"(?:verpflichtend|erforderlich|notwendig|pflicht).{0,180}(?:werbeanrufe|werbeanrufe|werbe-e-mails|werbeemails|werbe-e-mail|werbe-email)",
+              r"ohne\s+(?:diese\s+)?einwilligung.{0,100}(?:keine\s+teilnahme|nicht\s+teilnehmen)",
+              r"teilnahme.{0,100}nur\s+mit.{0,100}(?:werbung|werbeeinwilligung)"
           ]
 
           for eintrag in kandidaten:
@@ -183,11 +187,12 @@ jobs:
                   ):
                       element.decompose()
 
-                  for element in soup.find_all(True):
+                  for element in list(soup.find_all(True)):
                       if not getattr(element, "attrs", None):
                           continue
 
                       klassen = element.get("class") or []
+
                       if isinstance(klassen, str):
                           klassen = [klassen]
 
@@ -220,10 +225,24 @@ jobs:
                   )
 
                   text = re.sub(r"\s+", " ", text)
+
+                  # Ähnliche Gewinnspiele und Empfehlungen abschneiden.
+                  text = re.split(
+                      r"\b(?:Weitere Chancen|Ähnliche Gewinnspiele|"
+                      r"Weitere Gewinnspiele|Mehr von BurdaDirect)\b",
+                      text,
+                      maxsplit=1,
+                      flags=re.IGNORECASE
+                  )[0]
+
                   text_klein = text.lower()
 
                   werbe_pflicht = any(
-                      re.search(muster, text_klein)
+                      re.search(
+                          muster,
+                          text_klein,
+                          flags=re.IGNORECASE
+                      )
                       for muster in pflicht_muster
                   )
 
@@ -248,9 +267,11 @@ jobs:
 
                   eintrag["detail_title"] = titel
                   eintrag["detail_text"] = text[:5000]
+
                   eintrag["money_mentions"] = list(
                       dict.fromkeys(betraege)
                   )[:20]
+
                   eintrag["deadline_mentions"] = list(
                       dict.fromkeys(fristen)
                   )[:10]
@@ -265,7 +286,9 @@ jobs:
                       "| Werbeeinwilligung:",
                       werbe_status,
                       "| Prüfung:",
-                      pruef_status
+                      pruef_status,
+                      "| Beträge:",
+                      eintrag["money_mentions"]
                   )
 
                   time.sleep(1)
@@ -277,6 +300,7 @@ jobs:
                       str(error)
                   )
                   traceback.print_exc()
+
                   eintrag["detail_checked"] = False
                   eintrag["review_status"] = "manuell_pruefen"
 
@@ -302,6 +326,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Prüfe Gewinnspielbedingungen"
+            git commit -m "Verbessere Gewinnspielprüfung"
             git push
           fi
