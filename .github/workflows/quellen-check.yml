@@ -17,24 +17,24 @@ jobs:
       - name: Repository laden
         uses: actions/checkout@v4
 
-      - name: RSS-Parser installieren
-        run: python -m pip install feedparser
+      - name: HTML-Parser installieren
+        run: python -m pip install beautifulsoup4
 
-      - name: RSS-Einträge untersuchen und speichern
+      - name: Quellen prüfen und Gewinnspiele auslesen
         run: |
           python - <<'PY'
           import json
           import urllib.request
-          from urllib.parse import urlparse
-          import feedparser
+          from urllib.parse import urljoin, urlparse
+          from bs4 import BeautifulSoup
 
           with open("quellen.json", encoding="utf-8") as f:
-              quellen = json.load(f)
-
-          with open("fundstellen.json", encoding="utf-8") as f:
               daten = json.load(f)
 
-          fundstellen = daten.setdefault("fundstellen", [])
+          with open("fundstellen.json", encoding="utf-8") as f:
+              funddaten = json.load(f)
+
+          fundstellen = funddaten.setdefault("fundstellen", [])
 
           bekannte_links = {
               eintrag.get("url")
@@ -43,61 +43,80 @@ jobs:
 
           neu = 0
 
-          for quelle in quellen["quellen"]:
-              name = quelle.get("name", "")
-              typ = quelle.get("typ", "")
-
-              if "RSS" not in name and "RSS" not in typ:
-                  continue
+          for quelle in daten["quellen"]:
+              name = quelle["name"]
+              url = quelle["url"]
 
               request = urllib.request.Request(
-                  quelle["url"],
+                  url,
                   headers={"User-Agent": "GewinnPilot/1.0"}
               )
 
-              with urllib.request.urlopen(
-                  request, timeout=30
-              ) as response:
-                  feed = feedparser.parse(response.read())
+              try:
+                  with urllib.request.urlopen(
+                      request, timeout=30
+                  ) as response:
+                      html = response.read()
+                      print(name, "Erreichbar:", response.status)
 
-              print(name, "Einträge:", len(feed.entries))
+                  if "12Gewinn" not in name:
+                      continue
 
-              if feed.entries:
-                  print("Erster RSS-Eintrag:", feed.entries[0])
+                  soup = BeautifulSoup(html, "html.parser")
+
+                  ueberschriften = soup.find_all("h2")
                   print(
-                      "Verfügbare Felder:",
-                      list(feed.entries[0].keys())
+                      "Überschriften gefunden:",
+                      len(ueberschriften)
                   )
 
-              for eintrag in feed.entries:
-                  titel = eintrag.get("title", "").strip()
-                  link = eintrag.get("link", "").strip()
+                  for h2 in ueberschriften:
+                      link_element = h2.find("a", href=True)
 
-                  if not titel or not link:
-                      continue
+                      if not link_element:
+                          continue
 
-                  parsed = urlparse(link)
+                      titel = link_element.get_text(
+                          " ", strip=True
+                      )
 
-                  if parsed.scheme not in ("http", "https"):
-                      continue
+                      link = urljoin(
+                          url, link_element["href"]
+                      )
 
-                  if link in bekannte_links:
-                      continue
+                      parsed = urlparse(link)
 
-                  fundstellen.append({
-                      "title": titel,
-                      "url": link,
-                      "published": eintrag.get("published", ""),
-                      "source": name,
-                      "status": "ungeprueft"
-                  })
+                      if parsed.scheme != "https":
+                          continue
 
-                  bekannte_links.add(link)
-                  neu += 1
+                      if parsed.netloc not in (
+                          "12gewinn.de",
+                          "www.12gewinn.de"
+                      ):
+                          continue
+
+                      if not titel or link in bekannte_links:
+                          continue
+
+                      fundstellen.append({
+                          "title": titel,
+                          "url": link,
+                          "source": name,
+                          "status": "ungeprueft"
+                      })
+
+                      bekannte_links.add(link)
+                      neu += 1
+
+                  print("Neue Treffer aus 12Gewinn:", neu)
+
+              except Exception as error:
+                  print(name, "Fehler:", str(error))
+                  raise
 
           with open("fundstellen.json", "w", encoding="utf-8") as f:
               json.dump(
-                  daten,
+                  funddaten,
                   f,
                   ensure_ascii=False,
                   indent=2
@@ -115,7 +134,7 @@ jobs:
           git add fundstellen.json
 
           if git diff --cached --quiet; then
-            echo "Keine neuen Fundstellen."
+            echo "Keine Änderungen."
           else
             git commit -m "Aktualisiere Gewinnspiel-Fundstellen"
             git push
