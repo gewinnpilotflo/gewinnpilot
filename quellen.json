@@ -36,6 +36,7 @@
       "Sonstiges"
     ],
     "newsletterPflicht": false,
+    "werbeeinwilligungPflicht": false,
     "versteckteKosten": false,
     "abonnementPflicht": false,
     "nurGepruefteGewinnspiele": true,
