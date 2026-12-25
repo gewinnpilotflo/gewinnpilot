@@ -1,4 +1,3 @@
-
 name: GewinnPilot Quellencheck
 
 on:
@@ -108,6 +107,14 @@ jobs:
 
           print("Neue Fundstellen:", neu)
 
+          with open("fundstellen.json", "w", encoding="utf-8") as f:
+              json.dump(
+                  funddaten,
+                  f,
+                  ensure_ascii=False,
+                  indent=2
+              )
+              f.write("\n")
           PY
 
       - name: Erste 20 Detailseiten untersuchen
@@ -138,6 +145,15 @@ jobs:
 
           print("Detailseiten für diesen Lauf:", len(kandidaten))
 
+          pflicht_muster = [
+              r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
+              r"nur\s+mit\s+werbeeinwilligung",
+              r"einwilligung\s+in\s+die\s+werbliche\s+ansprache",
+              r"werbliche\s+ansprache\s+.*erforderlich",
+              r"werbeeinwilligung\s+.*erforderlich",
+              r"einwilligung\s+.*werbung\s+.*pflicht"
+          ]
+
           for eintrag in kandidaten:
               try:
                   request = urllib.request.Request(
@@ -155,20 +171,56 @@ jobs:
                   soup = BeautifulSoup(html, "html.parser")
 
                   for element in soup(
-                      ["script", "style", "noscript"]
+                      ["script", "style", "noscript",
+                       "nav", "footer", "aside"]
                   ):
                       element.decompose()
+
+                  for element in soup.find_all(True):
+                      kennung = " ".join(
+                          element.get("class", [])
+                      ) + " " + str(element.get("id", ""))
+
+                      if re.search(
+                          r"sidebar|related|recommend|similar|"
+                          r"related-post|gewinnspiel-teaser",
+                          kennung,
+                          flags=re.IGNORECASE
+                      ):
+                          element.decompose()
+
+                  hauptbereich = (
+                      soup.find(attrs={"itemprop": "articleBody"})
+                      or soup.find("article")
+                      or soup.find("main")
+                      or soup.body
+                      or soup
+                  )
 
                   titel = (
                       soup.title.get_text(" ", strip=True)
                       if soup.title else eintrag["title"]
                   )
 
-                  text = soup.get_text(
+                  text = hauptbereich.get_text(
                       " ", strip=True
                   )
 
                   text = re.sub(r"\s+", " ", text)
+
+                  text_klein = text.lower()
+
+                  werbe_pflicht = any(
+                      re.search(muster, text_klein)
+                      for muster in pflicht_muster
+                  )
+
+                  if werbe_pflicht:
+                      werbe_status = "pflicht"
+                      pruef_status = "ausgeschlossen_werbung"
+                  else:
+                      werbe_status = "unklar"
+                      pruef_status = "manuell_pruefen"
 
                   betraege = re.findall(
                       r"\d[\d.]*,\d{2}\s?€|\d[\d.]*\s?€",
@@ -176,8 +228,8 @@ jobs:
                   )
 
                   fristen = re.findall(
-                      r"(?:Teilnahmeschluss|Einsendeschluss|Teilnahme bis)"
-                      r".{0,100}",
+                      r"(?:Teilnahmeschluss|Einsendeschluss|"
+                      r"Teilnahme bis).{0,100}",
                       text,
                       flags=re.IGNORECASE
                   )
@@ -190,10 +242,19 @@ jobs:
                   eintrag["deadline_mentions"] = list(
                       dict.fromkeys(fristen)
                   )[:10]
-                  eintrag["detail_checked"] = True
-                  eintrag["review_status"] = "manuell_pruefen"
 
-                  print("Untersucht:", eintrag["title"])
+                  eintrag["werbeeinwilligung"] = werbe_status
+                  eintrag["review_status"] = pruef_status
+                  eintrag["detail_checked"] = True
+
+                  print(
+                      "Untersucht:",
+                      eintrag["title"],
+                      "| Werbeeinwilligung:",
+                      werbe_status,
+                      "| Prüfung:",
+                      pruef_status
+                  )
 
                   time.sleep(1)
 
@@ -213,14 +274,7 @@ jobs:
               )
               f.write("\n")
 
-          print(
-              "Erfolgreich untersuchte Detailseiten:",
-              sum(
-                  1 for e in kandidaten
-                  if e.get("detail_checked")
-              )
-          )
-
+          print("Untersuchte Detailseiten:", len(kandidaten))
           print("Fundstellen insgesamt:", len(fundstellen))
           PY
 
@@ -233,6 +287,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Untersuche Gewinnspiel-Details"
+            git commit -m "Prüfe Gewinnspielbedingungen"
             git push
           fi
