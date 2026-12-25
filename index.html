@@ -73,7 +73,7 @@ function showStatus(){
     "Einstellungen übernommen: mindestens "+min+" € · Kategorie: "+cat+".";
 }
   
-const giveaways = [];
+let giveaways = [];
 
 function renderGiveaways() {
   const approved = giveaways.filter(g =>
@@ -125,7 +125,33 @@ function renderGiveaways() {
   });
 }
 
-renderGiveaways();
+
+async function loadGiveaways() {
+  const list = document.getElementById("giveaway-list");
+
+  try {
+    const response = await fetch("./gewinnspiele.json");
+
+    if (!response.ok) {
+      throw new Error("Datenbank nicht erreichbar");
+    }
+
+    const data = await response.json();
+
+    giveaways = Array.isArray(data.gewinnspiele)
+      ? data.gewinnspiele
+      : [];
+
+    renderGiveaways();
+
+  } catch (error) {
+    list.textContent =
+      "Die Gewinnspiel-Datenbank konnte gerade nicht geladen werden.";
+  }
+}
+
+loadGiveaways();
+
 
 </script>
 </body>
