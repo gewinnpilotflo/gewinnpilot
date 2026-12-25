@@ -14,7 +14,16 @@
       "typ": "offizielle Gewinnspielseite",
       "status": "recherchequelle",
       "teilnahme": "direkt beim Veranstalter"
-    }
+    },
+    
+{
+  "name": "GewinnZentrale RSS",
+  "url": "http://www.gewinnzentrale.de/rss/gewinnzentrale.de/uebersicht.xml",
+  "typ": "RSS-Feed",
+  "status": "recherchequelle",
+  "teilnahme": "direkt beim Veranstalter"
+}
+
   ],
   "suchregeln": {
     "land": "Deutschland",
