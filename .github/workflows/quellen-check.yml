@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   check:
@@ -20,53 +20,97 @@ jobs:
       - name: RSS-Parser installieren
         run: python -m pip install feedparser
 
-      - name: Quellen und RSS prüfen
+      - name: RSS-Einträge speichern
         run: |
           python - <<'PY'
           import json
           import urllib.request
+          from urllib.parse import urlparse
           import feedparser
 
           with open("quellen.json", encoding="utf-8") as f:
-              data = json.load(f)
+              quellen = json.load(f)
 
-          for quelle in data["quellen"]:
-              url = quelle["url"]
+          with open("fundstellen.json", encoding="utf-8") as f:
+              daten = json.load(f)
+
+          fundstellen = daten.setdefault("fundstellen", [])
+
+          bekannte_links = {
+              eintrag.get("url")
+              for eintrag in fundstellen
+          }
+
+          neu = 0
+
+          for quelle in quellen["quellen"]:
+              name = quelle.get("name", "")
+              typ = quelle.get("typ", "")
+
+              if "RSS" not in name and "RSS" not in typ:
+                  continue
 
               request = urllib.request.Request(
-                  url,
+                  quelle["url"],
                   headers={"User-Agent": "GewinnPilot/1.0"}
               )
 
-              try:
-                  with urllib.request.urlopen(
-                      request, timeout=30
-                  ) as response:
-                      content = response.read()
-                      print(
-                          quelle["name"],
-                          "Erreichbar:",
-                          response.status
-                      )
+              with urllib.request.urlopen(
+                  request, timeout=30
+              ) as response:
+                  feed = feedparser.parse(response.read())
 
-                  if "RSS" in quelle["name"]:
-                      feed = feedparser.parse(content)
+              print(name, "Einträge:", len(feed.entries))
 
-                      print(
-                          "RSS-Einträge erkannt:",
-                          len(feed.entries)
-                      )
+              for eintrag in feed.entries:
+                  titel = eintrag.get("title", "").strip()
+                  link = eintrag.get("link", "").strip()
 
-                      if feed.bozo:
-                          print(
-                              "Hinweis: Feed enthält Formatbesonderheiten."
-                          )
+                  if not titel or not link:
+                      continue
 
-              except Exception as error:
-                  print(
-                      quelle["name"],
-                      "Fehler:",
-                      str(error)
-                  )
-                  raise
+                  parsed = urlparse(link)
+
+                  if parsed.scheme not in ("http", "https"):
+                      continue
+
+                  if link in bekannte_links:
+                      continue
+
+                  fundstellen.append({
+                      "title": titel,
+                      "url": link,
+                      "published": (
+                          eintrag.get("published", "")
+                      ),
+                      "source": name,
+                      "status": "ungeprueft"
+                  })
+
+                  bekannte_links.add(link)
+                  neu += 1
+
+          with open("fundstellen.json", "w", encoding="utf-8") as f:
+              json.dump(
+                  daten, f,
+                  ensure_ascii=False,
+                  indent=2
+              )
+              f.write("\n")
+
+          print("Neue Fundstellen gespeichert:", neu)
+          print("Fundstellen insgesamt:", len(fundstellen))
           PY
+
+      - name: Änderungen speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fundstellen.json
+
+          if git diff --cached --quiet; then
+            echo "Keine neuen Fundstellen."
+          else
+            git commit -m "Aktualisiere Gewinnspiel-Fundstellen"
+            git push
+          fi
