@@ -20,7 +20,7 @@ jobs:
       - name: RSS-Parser installieren
         run: python -m pip install feedparser
 
-      - name: RSS-Einträge speichern
+      - name: RSS-Einträge untersuchen und speichern
         run: |
           python - <<'PY'
           import json
@@ -61,9 +61,13 @@ jobs:
                   feed = feedparser.parse(response.read())
 
               print(name, "Einträge:", len(feed.entries))
-          if feed.entries:
-    print("Erster RSS-Eintrag:", feed.entries[0])
-    print("Verfügbare Felder:", list(feed.entries[0].keys()))
+
+              if feed.entries:
+                  print("Erster RSS-Eintrag:", feed.entries[0])
+                  print(
+                      "Verfügbare Felder:",
+                      list(feed.entries[0].keys())
+                  )
 
               for eintrag in feed.entries:
                   titel = eintrag.get("title", "").strip()
@@ -83,9 +87,7 @@ jobs:
                   fundstellen.append({
                       "title": titel,
                       "url": link,
-                      "published": (
-                          eintrag.get("published", "")
-                      ),
+                      "published": eintrag.get("published", ""),
                       "source": name,
                       "status": "ungeprueft"
                   })
@@ -95,7 +97,8 @@ jobs:
 
           with open("fundstellen.json", "w", encoding="utf-8") as f:
               json.dump(
-                  daten, f,
+                  daten,
+                  f,
                   ensure_ascii=False,
                   indent=2
               )
