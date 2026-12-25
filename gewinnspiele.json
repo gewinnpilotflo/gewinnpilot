@@ -1,4 +1,19 @@
 
 {
-  "gewinnspiele": []
+  "gewinnspiele": [
+    {
+      "title": "Technischer Test – kein echtes Gewinnspiel",
+      "value": 100,
+      "category": "Technik",
+      "status": "geprüft",
+      "germany": true,
+      "noNewsletter": true,
+      "noHiddenCosts": true,
+      "noSubscription": true,
+      "conditionsVerified": true,
+      "organizerVerified": true,
+      "deadline": "31.12.2027",
+      "url": "https://example.com"
+    }
+  ]
 }
