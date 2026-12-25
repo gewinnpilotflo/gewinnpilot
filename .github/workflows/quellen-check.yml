@@ -2,523 +2,510 @@
 name: GewinnPilot Quellencheck
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 */8 * * *"
-  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  check:
+  quellen-check:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Repository laden
+      - name: Repository auschecken
         uses: actions/checkout@v4
 
-      - name: HTML-Parser installieren
-        run: python -m pip install beautifulsoup4
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      - name: Quellen prüfen und Fundstellen sammeln
+      - name: Abhängigkeiten installieren
+        run: pip install requests beautifulsoup4
+
+      - name: Gewinnspiele sammeln und prüfen
         run: |
-          python - <<'PY'
-          import json
-          import urllib.request
-          from urllib.parse import urljoin, urlparse
-          from bs4 import BeautifulSoup
-
-          with open("quellen.json", encoding="utf-8") as f:
-              daten = json.load(f)
-
-          with open("fundstellen.json", encoding="utf-8") as f:
-              funddaten = json.load(f)
-
-          fundstellen = funddaten.setdefault("fundstellen", [])
-
-          bekannte_links = {
-              eintrag.get("url")
-              for eintrag in fundstellen
-          }
-
-          neu = 0
-
-          for quelle in daten["quellen"]:
-              name = quelle["name"]
-              url = quelle["url"]
-
-              request = urllib.request.Request(
-                  url,
-                  headers={"User-Agent": "GewinnPilot/1.0"}
-              )
-
-              try:
-                  with urllib.request.urlopen(
-                      request, timeout=30
-                  ) as response:
-                      html = response.read()
-                      print(name, "Erreichbar:", response.status)
-
-                  if "12Gewinn" not in name:
-                      continue
-
-                  soup = BeautifulSoup(html, "html.parser")
-
-                  for h2 in soup.find_all("h2"):
-                      link_element = h2.find("a", href=True)
-
-                      if not link_element:
-                          continue
-
-                      titel = link_element.get_text(
-                          " ", strip=True
-                      )
-
-                      link = urljoin(
-                          url, link_element["href"]
-                      )
-
-                      parsed = urlparse(link)
-
-                      if parsed.scheme != "https":
-                          continue
-
-                      if parsed.netloc not in (
-                          "12gewinn.de",
-                          "www.12gewinn.de"
-                      ):
-                          continue
-
-                      if not titel or link in bekannte_links:
-                          continue
-
-                      fundstellen.append({
-                          "title": titel,
-                          "url": link,
-                          "source": name,
-                          "status": "ungeprueft",
-                          "detail_checked": False
-                      })
-
-                      bekannte_links.add(link)
-                      neu += 1
-
-              except Exception as error:
-                  print(name, "Fehler:", str(error))
-                  raise
-
-          print("Neue Fundstellen:", neu)
-
-          with open("fundstellen.json", "w", encoding="utf-8") as f:
-              json.dump(
-                  funddaten,
-                  f,
-                  ensure_ascii=False,
-                  indent=2
-              )
-              f.write("\n")
-          PY
-
-      - name: Älteste 20 Fundstellen untersuchen
-        run: |
-          python - <<'PY'
+          cat > quellen_check.py <<'PY'
           import json
           import re
-          import time
-          import traceback
-          import urllib.request
-          from datetime import datetime, timezone
-          from urllib.parse import urlparse, urljoin
+          import requests
           from bs4 import BeautifulSoup
+          from datetime import datetime, timezone
+          from urllib.parse import urljoin, urlparse
 
-          with open("fundstellen.json", encoding="utf-8") as f:
-              daten = json.load(f)
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (compatible; GewinnPilot/1.0)"
+          }
 
-          fundstellen = daten.setdefault("fundstellen", [])
-
-          kandidaten = [
-              eintrag for eintrag in fundstellen
-              if urlparse(
-                  eintrag.get("url", "")
-              ).netloc in (
-                  "12gewinn.de",
-                  "www.12gewinn.de"
-              )
-          ]
-
-          kandidaten.sort(
-              key=lambda eintrag: eintrag.get(
-                  "last_checked_at", ""
-              )
-          )
-
-          kandidaten = kandidaten[:20]
-
-          print("Fundstellen für diesen Lauf:", len(kandidaten))
-
-          pflicht_muster = [
-              r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
-              r"nur\s+mit\s+werbeeinwilligung",
-              r"einwilligung\s+in\s+die\s+werbliche\s+ansprache",
-              r"werbliche\s+ansprache.{0,80}erforderlich",
-              r"werbeeinwilligung.{0,80}erforderlich",
-              r"einwilligung.{0,80}werbung.{0,80}pflicht",
-              r"werbliche\s+nutzung\s+der\s+daten\s+ist\s+pflicht"
-          ]
-
-          betrag_muster = (
-              r"\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?"
-              r"|\d+(?:,\d{1,2})?"
-          )
-
-          stopp_marker = [
-              "Weitere Chancen",
-              "Ähnliche Gewinnspiele",
-              "Teilgenommene & uninteressante ausblenden"
-          ]
-
-          ausgeschlossene_hosts = [
-              "facebook.com",
-              "instagram.com",
-              "tiktok.com",
-              "youtube.com",
-              "pinterest.com",
-              "x.com",
-              "twitter.com",
-              "linkedin.com"
-          ]
-
-          for eintrag in kandidaten:
-              url = eintrag.get("url", "")
-
+          def load_json(path, default):
               try:
-                  request = urllib.request.Request(
-                      url,
-                      headers={
-                          "User-Agent": "GewinnPilot/1.0"
-                      }
+                  with open(path, "r", encoding="utf-8") as f:
+                      return json.load(f)
+              except Exception:
+                  return default
+
+          def save_json(path, data):
+              with open(path, "w", encoding="utf-8") as f:
+                  json.dump(data, f, ensure_ascii=False, indent=2)
+
+          def get_page(url):
+              try:
+                  response = requests.get(
+                      url, headers=HEADERS, timeout=25
                   )
+                  response.raise_for_status()
+                  return response.text
+              except Exception as e:
+                  print("Abruf fehlgeschlagen:", url, str(e))
+                  return None
 
-                  with urllib.request.urlopen(
-                      request, timeout=30
-                  ) as response:
-                      html = response.read()
+          def clean_text(soup):
+              for tag in soup([
+                  "script", "style", "nav", "footer",
+                  "header", "aside", "noscript"
+              ]):
+                  tag.decompose()
 
-                  soup = BeautifulSoup(html, "html.parser")
+              text = soup.get_text(" ", strip=True)
 
-                  for element in soup(
-                      [
-                          "script", "style", "noscript",
-                          "nav", "footer", "aside"
-                      ]
-                  ):
-                      element.decompose()
+              markers = [
+                  "Weitere Chancen",
+                  "Ähnliche Gewinnspiele",
+                  "Teilgenommene & uninteressante ausblenden"
+              ]
 
-                  for element in soup.find_all(True):
-                      if not getattr(element, "attrs", None):
-                          continue
+              positions = [
+                  text.lower().find(marker.lower())
+                  for marker in markers
+                  if text.lower().find(marker.lower()) >= 0
+              ]
 
-                      klassen = element.get("class") or []
+              if positions:
+                  text = text[:min(positions)]
 
-                      if isinstance(klassen, str):
-                          klassen = [klassen]
+              return re.sub(r"\s+", " ", text).strip()
 
-                      kennung = " ".join(klassen)
-                      kennung += " " + str(
-                          element.get("id") or ""
-                      )
+          def parse_german_number(value):
+              value = value.strip().replace(".", "").replace(",", ".")
+              try:
+                  return float(value)
+              except ValueError:
+                  return None
 
-                      if re.search(
-                          r"sidebar|related|recommend|similar|"
-                          r"related-post|gewinnspiel-teaser",
-                          kennung,
-                          flags=re.IGNORECASE
-                      ):
-                          element.decompose()
+          # Geldbeträge werden ausschließlich erkannt,
+          # wenn unmittelbar eine Währung angegeben ist.
+          AMOUNT_PATTERN = (
+              r"(?<![\w])"
+              r"(\d{1,3}(?:\.\d{3})+|\d+)"
+              r"(?:,(\d{1,2}))?"
+              r"\s*(€|EUR|Euro)"
+          )
 
-                  # Externe Links zum Veranstalter oder zur Teilnahme suchen.
-                  link_kandidaten = []
-                  bekannte_kandidaten = set()
+          def extract_amounts(text):
+              results = []
 
-                  for a in soup.find_all("a", href=True):
-                      link = urljoin(url, a["href"])
-                      parsed = urlparse(link)
-                      host = (parsed.hostname or "").lower()
+              for match in re.finditer(
+                  AMOUNT_PATTERN, text, re.IGNORECASE
+              ):
+                  whole = match.group(1)
+                  decimal = match.group(2) or ""
+                  original = whole
 
-                      if parsed.scheme != "https":
-                          continue
+                  if decimal:
+                      original += "," + decimal
 
-                      if host in (
-                          "12gewinn.de",
-                          "www.12gewinn.de"
-                      ):
-                          continue
+                  value = parse_german_number(original)
 
-                      if any(
-                          host == domain or host.endswith("." + domain)
-                          for domain in ausgeschlossene_hosts
-                      ):
-                          continue
-
-                      if link in bekannte_kandidaten:
-                          continue
-
-                      link_text = a.get_text(" ", strip=True)
-                      umfeld = a.parent.get_text(
-                          " ", strip=True
-                      ) if a.parent else ""
-
-                      link_text_klein = link_text.lower()
-                      umfeld_klein = umfeld.lower()
-
-                      punkte = 0
-
-                      starke_begriffe = [
-                          "zum gewinnspiel",
-                          "direkt zum gewinnspiel",
-                          "jetzt teilnehmen",
-                          "jetzt kostenlos teilnehmen",
-                          "veranstalter-seite",
-                          "zum veranstalter"
-                      ]
-
-                      mittlere_begriffe = [
-                          "teilnahmebedingungen",
-                          "datenschutzhinweise",
-                          "teilnehmen"
-                      ]
-
-                      if any(
-                          begriff in link_text_klein
-                          for begriff in starke_begriffe
-                      ):
-                          punkte += 5
-
-                      if any(
-                          begriff in link_text_klein
-                          for begriff in mittlere_begriffe
-                      ):
-                          punkte += 3
-
-                      if "veranstalter" in umfeld_klein:
-                          punkte += 1
-
-                      if "gewinnspiel" in umfeld_klein:
-                          punkte += 1
-
-                      if punkte < 3:
-                          continue
-
-                      bekannte_kandidaten.add(link)
-
-                      link_kandidaten.append({
-                          "url": link,
-                          "text": link_text[:200],
-                          "score": punkte
+                  if value is not None:
+                      results.append({
+                          "text": original,
+                          "value": value,
+                          "position": match.start()
                       })
 
-                  link_kandidaten.sort(
-                      key=lambda x: x["score"],
-                      reverse=True
-                  )
+              return results
 
-                  # Kandidaten speichern, aber nicht als offiziell bestätigen.
-                  eintrag["organizer_link_candidates"] = (
-                      link_kandidaten[:10]
-                  )
-
-                  if link_kandidaten:
-                      eintrag["organizer_url"] = (
-                          link_kandidaten[0]["url"]
-                      )
-                      eintrag["organizer_link_status"] = (
-                          "kandidat_nicht_verifiziert"
-                      )
-                  else:
-                      eintrag["organizer_url"] = None
-                      eintrag["organizer_link_status"] = (
-                          "kein_link_gefunden"
-                      )
-
-                  hauptbereich = (
-                      soup.find(
-                          attrs={"itemprop": "articleBody"}
-                      )
-                      or soup.find("article")
-                      or soup.find("main")
-                      or soup.body
-                      or soup
-                  )
-
-                  titel = (
-                      soup.title.get_text(" ", strip=True)
-                      if soup.title
-                      else eintrag.get("title", "")
-                  )
-
-                  text = hauptbereich.get_text(
-                      " ", strip=True
-                  )
-
-                  text = re.sub(r"\s+", " ", text)
-
-                  positionen = []
-
-                  for marker in stopp_marker:
-                      fund = re.search(
-                          re.escape(marker),
-                          text,
-                          flags=re.IGNORECASE
-                      )
-
-                      if fund:
-                          positionen.append(fund.start())
-
-                  if positionen:
-                      text = text[:min(positionen)]
-
-                  text = text.strip()
-                  text_klein = text.lower()
-
-                  werbe_pflicht = any(
-                      re.search(muster, text_klein)
-                      for muster in pflicht_muster
-                  )
-
-                  if werbe_pflicht:
-                      werbe_status = "pflicht"
-                      pruef_status = "ausgeschlossen_werbung"
-                  else:
-                      werbe_status = "unklar"
-                      pruef_status = "manuell_pruefen"
-
-                  betraege = re.findall(
-                      r"(" + betrag_muster + r")\s*(?:€|EUR|Euro)",
-                      text,
-                      flags=re.IGNORECASE
-                  )
-
-                  betraege = list(
-                      dict.fromkeys(betraege)
-                  )[:30]
-
-                  prioritaet = [
-                      r"Gewinnwert\s*:?\s*" + betrag_muster,
-                      r"im Wert von\s+" + betrag_muster,
-                      r"Hauptgewinn.{0,250}?" + betrag_muster,
-                      r"geschätzten Wert von\s+" + betrag_muster
-                  ]
-
-                  hauptwert = None
-
-                  for muster in prioritaet:
-                      treffer = re.search(
-                          muster,
-                          text,
-                          flags=re.IGNORECASE
-                      )
-
-                      if treffer:
-                          wert_treffer = re.search(
-                              betrag_muster,
-                              treffer.group(0)
-                          )
-
-                          if wert_treffer:
-                              hauptwert = wert_treffer.group(0)
-                              break
-
-                  if not hauptwert and betraege:
-                      hauptwert = betraege[0]
-
-                  wert_euro = None
-
-                  if hauptwert:
-                      try:
-                          wert_euro = float(
-                              hauptwert
-                              .replace(".", "")
-                              .replace(",", ".")
-                          )
-                      except ValueError:
-                          wert_euro = None
-
-                  fristen = re.findall(
-                      r"(?:Teilnahmeschluss|Einsendeschluss|"
-                      r"Teilnahme bis).{0,80}",
-                      text,
-                      flags=re.IGNORECASE
-                  )
-
-                  fristen = list(
-                      dict.fromkeys(fristen)
-                  )[:10]
-
-                  eintrag["detail_title"] = titel
-                  eintrag["detail_text"] = text[:7000]
-                  eintrag["money_mentions"] = betraege
-                  eintrag["primary_prize_value"] = hauptwert
-                  eintrag["prize_value_euro"] = wert_euro
-                  eintrag["deadline_mentions"] = fristen
-                  eintrag["werbeeinwilligung"] = werbe_status
-                  eintrag["review_status"] = pruef_status
-                  eintrag["detail_checked"] = True
-
-                  print(
-                      "Untersucht:",
-                      eintrag.get("title", ""),
-                      "| Hauptwert:",
-                      wert_euro,
-                      "| Werbung:",
-                      werbe_status,
-                      "| Veranstalter-Link:",
-                      eintrag.get("organizer_url"),
-                      "| Linkstatus:",
-                      eintrag.get("organizer_link_status")
-                  )
-
-              except Exception as error:
-                  print(
-                      "Fehler bei:",
-                      eintrag.get("title", ""),
-                      str(error)
-                  )
-
-                  traceback.print_exc()
-
-                  eintrag["detail_checked"] = False
-                  eintrag["review_status"] = "manuell_pruefen"
-
-              finally:
-                  eintrag["last_checked_at"] = (
-                      datetime.now(timezone.utc).isoformat()
-                  )
-
-                  time.sleep(1)
-
-          with open("fundstellen.json", "w", encoding="utf-8") as f:
-              json.dump(
-                  daten,
-                  f,
-                  ensure_ascii=False,
-                  indent=2
+          def extract_prize_section(text):
+              match = re.search(
+                  r"Das können Sie gewinnen(.*?)(?:"
+                  r"Wichtig vor der Teilnahme|"
+                  r"Weitere Chancen|"
+                  r"Ähnliche Gewinnspiele|$)",
+                  text,
+                  re.IGNORECASE
               )
-              f.write("\n")
 
-          print("Untersuchte Fundstellen:", len(kandidaten))
-          print("Fundstellen insgesamt:", len(fundstellen))
+              if match:
+                  return match.group(1).strip()
+
+              return ""
+
+          def extract_prizes(text):
+              section = extract_prize_section(text)
+
+              if not section:
+                  return [], None, None, "kein_preisabschnitt"
+
+              # Jede Preisgruppe beginnt mit einer Stückzahl,
+              # beispielsweise 1x, 6x oder 1.555x.
+              quantity_pattern = re.compile(
+                  r"(?<!\w)(\d[\d.]*)\s*x\b",
+                  re.IGNORECASE
+              )
+
+              starts = list(quantity_pattern.finditer(section))
+              items = []
+
+              if not starts:
+                  amounts = extract_amounts(section)
+
+                  if amounts:
+                      return [], amounts[0]["value"], None, (
+                          "keine_stueckzahlen_erkannt"
+                      )
+
+                  return [], None, None, "keine_preise_erkannt"
+
+              complete = True
+
+              for index, start in enumerate(starts):
+                  end = (
+                      starts[index + 1].start()
+                      if index + 1 < len(starts)
+                      else len(section)
+                  )
+
+                  segment = section[start.start():end]
+                  quantity_text = start.group(1)
+                  quantity = int(quantity_text.replace(".", ""))
+
+                  amounts = extract_amounts(segment)
+
+                  if not amounts:
+                      complete = False
+                      continue
+
+                  unit_value = amounts[0]["value"]
+
+                  items.append({
+                      "quantity": quantity,
+                      "unit_value_euro": unit_value,
+                      "subtotal_euro": round(
+                          quantity * unit_value, 2
+                      )
+                  })
+
+              if not items:
+                  return [], None, None, "keine_preise_erkannt"
+
+              # Der erste ausdrücklich angegebene Preis im
+              # Preisabschnitt ist der Hauptgewinnwert.
+              main_value = items[0]["unit_value_euro"]
+
+              if complete and len(items) == len(starts):
+                  total = round(
+                      sum(item["subtotal_euro"] for item in items),
+                      2
+                  )
+                  status = "vollstaendig_berechnet"
+              else:
+                  total = None
+                  status = "unvollstaendig"
+
+              return items, main_value, total, status
+
+          def check_advertising_consent(text):
+              patterns = [
+                  r"werbeeinwilligung",
+                  r"werbliche.*einwilligung",
+                  r"telefonisch.*werbung",
+                  r"werbung.*telefon",
+                  r"werbung.*e.?mail",
+                  r"newsletter.*pflicht",
+                  r"zustimmung.*werbung",
+                  r"einwilligung.*werbung",
+                  r"werblich.*kontaktieren",
+                  r"werbezwecke.*einwilligung"
+              ]
+
+              for pattern in patterns:
+                  if re.search(pattern, text, re.IGNORECASE):
+                      return "pflicht"
+
+              return "unklar"
+
+          def extract_deadline(text):
+              patterns = [
+                  r"(?:Teilnahmeschluss|Einsendeschluss|"
+                  r"Teilnahme bis)[^0-9]{0,50}"
+                  r"(\d{1,2}\.\d{1,2}\.\d{4})"
+              ]
+
+              for pattern in patterns:
+                  match = re.search(
+                      pattern, text, re.IGNORECASE
+                  )
+                  if match:
+                      return match.group(1)
+
+              return None
+
+          def find_organizer_links(soup, page_url):
+              candidates = []
+
+              keywords = [
+                  "zum gewinnspiel",
+                  "jetzt teilnehmen",
+                  "teilnahmebedingungen",
+                  "veranstalter",
+                  "hier teilnehmen"
+              ]
+
+              for link in soup.find_all("a", href=True):
+                  href = urljoin(page_url, link["href"])
+                  label = link.get_text(" ", strip=True)
+
+                  if not href.startswith("https://"):
+                      continue
+
+                  domain = urlparse(href).netloc.lower()
+
+                  if any(x in domain for x in [
+                      "facebook.com", "instagram.com",
+                      "youtube.com", "tiktok.com",
+                      "12gewinn.de"
+                  ]):
+                      continue
+
+                  context = (
+                      label + " " +
+                      link.parent.get_text(" ", strip=True)
+                      if link.parent else label
+                  ).lower()
+
+                  score = sum(
+                      2 for keyword in keywords
+                      if keyword in context
+                  )
+
+                  if score > 0:
+                      candidates.append({
+                          "url": href,
+                          "text": label,
+                          "score": score
+                      })
+
+              candidates.sort(
+                  key=lambda item: item["score"],
+                  reverse=True
+              )
+
+              return candidates[:5]
+
+          # Bestehende Fundstellen laden
+          database = load_json(
+              "fundstellen.json",
+              {"fundstellen": []}
+          )
+
+          if not isinstance(database.get("fundstellen"), list):
+              database["fundstellen"] = []
+
+          entries = database["fundstellen"]
+
+          known_urls = {
+              item.get("url") for item in entries
+          }
+
+          # Quellen laden und neue Gewinnspiele finden
+          sources = load_json(
+              "quellen.json",
+              {"quellen": []}
+          )
+
+          for source in sources.get("quellen", []):
+              source_url = source.get("url")
+
+              if not source_url:
+                  continue
+
+              html = get_page(source_url)
+
+              if not html:
+                  continue
+
+              soup = BeautifulSoup(html, "html.parser")
+
+              for link in soup.find_all("a", href=True):
+                  href = urljoin(
+                      source_url, link["href"]
+                  )
+
+                  if "/gewinnspiel/" not in href:
+                      continue
+
+                  if urlparse(href).netloc != urlparse(
+                      source_url
+                  ).netloc:
+                      continue
+
+                  if href in known_urls:
+                      continue
+
+                  title = link.get_text(" ", strip=True)
+
+                  if not title:
+                      title = link.get("title", "")
+
+                  entries.append({
+                      "title": title,
+                      "url": href,
+                      "source": source.get("name", ""),
+                      "status": "ungeprueft",
+                      "detail_checked": False
+                  })
+
+                  known_urls.add(href)
+                  print("Neue Fundstelle:", title)
+
+          # Älteste 20 Einträge erneut untersuchen
+          def sort_key(item):
+              return item.get("last_checked_at", "")
+
+          to_check = sorted(
+              entries,
+              key=sort_key
+          )[:20]
+
+          for item in to_check:
+              url = item.get("url")
+
+              if not url:
+                  continue
+
+              print("Prüfe:", url)
+
+              html = get_page(url)
+
+              item["last_checked_at"] = (
+                  datetime.now(timezone.utc).isoformat()
+              )
+
+              if not html:
+                  item["detail_checked"] = False
+                  item["review_status"] = "abruf_fehler"
+                  continue
+
+              soup = BeautifulSoup(html, "html.parser")
+
+              title_tag = soup.find("title")
+              if title_tag:
+                  item["detail_title"] = (
+                      title_tag.get_text(strip=True)
+                  )
+
+              text = clean_text(soup)
+              item["detail_text"] = text[:12000]
+
+              # Geldwerte ausschließlich mit Währung
+              all_amounts = extract_amounts(text)
+
+              item["money_mentions"] = [
+                  amount["text"] for amount in all_amounts
+              ]
+
+              # Preise getrennt nach Hauptgewinn und
+              # Gesamtwert aller eindeutig erkannten Preise
+              prize_items, main_value, total_value, total_status = (
+                  extract_prizes(text)
+              )
+
+              item["prize_items"] = prize_items
+
+              item["prize_values_euro"] = [
+                  prize["unit_value_euro"]
+                  for prize in prize_items
+              ]
+
+              item["primary_prize_value"] = (
+                  str(main_value)
+                  if main_value is not None
+                  else None
+              )
+
+              item["prize_value_euro"] = main_value
+
+              item["total_prize_value_euro"] = total_value
+              item["total_prize_value_status"] = total_status
+
+              item["prize_item_count"] = (
+                  sum(
+                      prize["quantity"]
+                      for prize in prize_items
+                  )
+                  if prize_items else None
+              )
+
+              item["deadline"] = extract_deadline(text)
+
+              consent = check_advertising_consent(text)
+              item["werbeeinwilligung"] = consent
+
+              if consent == "pflicht":
+                  item["review_status"] = (
+                      "ausgeschlossen_werbung"
+                  )
+              else:
+                  item["review_status"] = "manuell_pruefen"
+
+              candidates = find_organizer_links(
+                  soup, url
+              )
+
+              item["organizer_link_candidates"] = candidates
+
+              if candidates:
+                  item["organizer_url"] = candidates[0]["url"]
+                  item["organizer_link_status"] = (
+                      "kandidat_nicht_verifiziert"
+                  )
+              else:
+                  item["organizer_url"] = None
+                  item["organizer_link_status"] = (
+                      "kein_link_gefunden"
+                  )
+
+              item["detail_checked"] = True
+
+              print(
+                  "Ergebnis:",
+                  item.get("title"),
+                  "Hauptpreis:",
+                  item.get("prize_value_euro"),
+                  "Gesamt:",
+                  item.get("total_prize_value_euro"),
+                  "Werbung:",
+                  consent
+              )
+
+          save_json(
+              "fundstellen.json",
+              {"fundstellen": entries}
+          )
+
+          print("Prüfung abgeschlossen.")
           PY
+
+          python quellen_check.py
 
       - name: Änderungen speichern
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
+          git config user.name "GewinnPilot Bot"
+          git config user.email "actions@users.noreply.github.com"
           git add fundstellen.json
-
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen."
-          else
-            git commit -m "Erkennt Veranstalter-Links und aktualisiert Prüfungen"
+          git diff --cached --quiet || (
+            git commit -m "Gewinnspiel-Fundstellen aktualisiert"
             git push
-          fi
+          )
