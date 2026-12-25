@@ -72,6 +72,61 @@ function showStatus(){
   document.getElementById("status").textContent=
     "Einstellungen übernommen: mindestens "+min+" € · Kategorie: "+cat+".";
 }
+  
+const giveaways = [];
+
+function renderGiveaways() {
+  const approved = giveaways.filter(g =>
+    g.status === "geprüft" &&
+    g.value >= 50 &&
+    g.germany === true &&
+    g.noNewsletter === true &&
+    g.noHiddenCosts === true &&
+    g.noSubscription === true &&
+    g.conditionsVerified === true &&
+    g.organizerVerified === true &&
+    g.deadline &&
+    g.url
+  );
+
+  const list = document.getElementById("giveaway-list");
+  list.replaceChildren();
+
+  if (approved.length === 0) {
+    list.textContent =
+      "Aktuell gibt es noch keine vollständig geprüften Gewinnspiele.";
+    return;
+  }
+
+  approved.forEach(g => {
+    const card = document.createElement("article");
+    const title = document.createElement("h3");
+    const details = document.createElement("p");
+    const link = document.createElement("a");
+
+    title.textContent = g.title;
+    details.textContent =
+      g.value + " € · " + g.category +
+      " · Teilnahmeschluss: " + g.deadline;
+
+    link.textContent = "Zum Veranstalter";
+    try {
+      const url = new URL(g.url);
+      if (url.protocol !== "https:") return;
+      link.href = url.href;
+    } catch {
+      return;
+    }
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    card.append(title, details, link);
+    list.append(card);
+  });
+}
+
+renderGiveaways();
+
 </script>
 </body>
 </html>
