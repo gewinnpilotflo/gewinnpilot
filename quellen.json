@@ -14,6 +14,13 @@
       "typ": "offizielle Gewinnspielseite",
       "status": "recherchequelle",
       "teilnahme": "direkt beim Veranstalter"
+    },
+    {
+      "name": "12Gewinn – Neue Gewinnspiele",
+      "url": "https://www.12gewinn.de/neue-gewinnspiele",
+      "typ": "Webseite",
+      "status": "recherchequelle",
+      "teilnahme": "direkt beim Veranstalter"
     }
   ],
   "suchregeln": {
