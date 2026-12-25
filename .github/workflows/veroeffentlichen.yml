@@ -1,0 +1,115 @@
+
+name: Gewinnspiele sicher veröffentlichen
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "25 */8 * * *"
+  push:
+    paths:
+      - "fundstellen.json"
+      - ".github/workflows/veroeffentlichen.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v4
+
+      - name: Freigegebene Gewinnspiele übertragen
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          source = Path("fundstellen.json")
+          target = Path("gewinnspiele.json")
+
+          if not source.exists():
+              raise SystemExit("fundstellen.json fehlt.")
+
+          data = json.loads(source.read_text(encoding="utf-8"))
+
+          if isinstance(data, list):
+              entries = data
+          elif isinstance(data, dict):
+              entries = data.get("fundstellen", data.get("entries", []))
+          else:
+              entries = []
+
+          approved = []
+
+          for item in entries:
+              if not isinstance(item, dict):
+                  continue
+
+              value = item.get("prize_value_euro")
+              try:
+                  value = float(value)
+              except (TypeError, ValueError):
+                  continue
+
+              deadline = item.get("deadline")
+              url = item.get("organizer_url")
+
+              checks = (
+                  item.get("review_status") == "geprüft"
+                  and item.get("organizer_link_status") == "verifiziert"
+                  and item.get("werbeeinwilligung") == "keine_pflicht"
+                  and item.get("conditionsVerified") is True
+                  and item.get("noNewsletter") is True
+                  and item.get("noHiddenCosts") is True
+                  and item.get("noSubscription") is True
+                  and item.get("germany") is True
+                  and value >= 50
+                  and bool(deadline)
+                  and bool(url)
+                  and url.startswith("https://")
+              )
+
+              if not checks:
+                  continue
+
+              approved.append({
+                  "title": item.get("title", ""),
+                  "url": url,
+                  "status": "geprüft",
+                  "value": value,
+                  "category": item.get("category", "Sonstiges"),
+                  "germany": True,
+                  "noNewsletter": True,
+                  "noHiddenCosts": True,
+                  "noSubscription": True,
+                  "conditionsVerified": True,
+                  "organizerVerified": True,
+                  "deadline": deadline
+              })
+
+          target.write_text(
+              json.dumps(
+                  {"gewinnspiele": approved},
+                  ensure_ascii=False,
+                  indent=2
+              ) + "\n",
+              encoding="utf-8"
+          )
+
+          print(f"{len(approved)} freigegebene Gewinnspiele veröffentlicht.")
+          PY
+
+      - name: Änderungen speichern
+        run: |
+          git config user.name "GewinnPilot Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add gewinnspiele.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Geprüfte Gewinnspiele veröffentlichen"
+            git push
+          fi
