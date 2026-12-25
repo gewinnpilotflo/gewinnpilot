@@ -184,9 +184,15 @@ jobs:
                       element.decompose()
 
                   for element in soup.find_all(True):
-                      kennung = " ".join(
-                          element.get("class") or []
-                      ) + " " + str(element.get("id") or "")
+                      if not getattr(element, "attrs", None):
+                          continue
+
+                      klassen = element.get("class") or []
+                      if isinstance(klassen, str):
+                          klassen = [klassen]
+
+                      kennung = " ".join(klassen)
+                      kennung += " " + str(element.get("id") or "")
 
                       if re.search(
                           r"sidebar|related|recommend|similar|"
