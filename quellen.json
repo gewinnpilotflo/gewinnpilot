@@ -19,7 +19,7 @@
 {
   "name": "GewinnZentrale RSS",
   "url": "http://www.gewinnzentrale.de/rss/gewinnzentrale.de/uebersicht.xml",
-  "typ": "RSS-Feed",
+  "typ": "Webseite",
   "status": "recherchequelle",
   "teilnahme": "direkt beim Veranstalter"
 }
