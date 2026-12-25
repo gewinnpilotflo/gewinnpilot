@@ -1,3 +1,4 @@
+
 name: GewinnPilot Quellencheck
 
 on:
@@ -123,6 +124,7 @@ jobs:
           import json
           import re
           import time
+          import traceback
           import urllib.request
           from urllib.parse import urlparse
           from bs4 import BeautifulSoup
@@ -264,6 +266,7 @@ jobs:
                       eintrag.get("title"),
                       str(error)
                   )
+                  traceback.print_exc()
 
           with open("fundstellen.json", "w", encoding="utf-8") as f:
               json.dump(
