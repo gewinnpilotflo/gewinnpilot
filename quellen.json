@@ -15,5 +15,23 @@
       "status": "recherchequelle",
       "teilnahme": "direkt beim Veranstalter"
     }
-  ]
+  ],
+  "suchregeln": {
+    "land": "Deutschland",
+    "mindestwertEuro": 50,
+    "kategorien": [
+      "Geld",
+      "Autos",
+      "Technik",
+      "Reisen",
+      "Gutscheine",
+      "Haushalt",
+      "Sonstiges"
+    ],
+    "newsletterPflicht": false,
+    "versteckteKosten": false,
+    "abonnementPflicht": false,
+    "nurGepruefteGewinnspiele": true,
+    "automatischeTeilnahme": false
+  }
 }
