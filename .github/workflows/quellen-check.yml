@@ -150,22 +150,28 @@ jobs:
           pflicht_muster = [
               r"teilnahme\s+nur\s+mit\s+werbeeinwilligung",
               r"nur\s+mit\s+werbeeinwilligung",
-              r"einwilligung\s+in\s+die\s+werbliche\s+ansprache",
-              r"werbliche\s+ansprache.{0,180}(?:pflicht|erforderlich|notwendig)",
-              r"werbeeinwilligung.{0,180}(?:pflicht|erforderlich|notwendig)",
-              r"einwilligung.{0,180}werbung.{0,180}(?:pflicht|erforderlich|notwendig)",
-              r"(?:werbeanrufe|werbeanrufe?n|werbeanrufe|werbe-e-mails|werbeemails|werbe-e-mail|werbe-email).{0,180}(?:verpflichtend|erforderlich|notwendig|pflicht)",
-              r"(?:verpflichtend|erforderlich|notwendig|pflicht).{0,180}(?:werbeanrufe|werbeanrufe|werbe-e-mails|werbeemails|werbe-e-mail|werbe-email)",
-              r"ohne\s+(?:diese\s+)?einwilligung.{0,100}(?:keine\s+teilnahme|nicht\s+teilnehmen)",
-              r"teilnahme.{0,100}nur\s+mit.{0,100}(?:werbung|werbeeinwilligung)"
+              r"einwilligung.{0,300}(?:werbliche\s+ansprache|werbung|werbeanrufe|werbe-e-mails).{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht|ohne\s+sie.{0,100}nicht\s+möglich)",
+              r"werbliche\s+ansprache.{0,300}(?:verpflichtend|erforderlich|notwendig|pflicht)",
+              r"werbeanrufe.{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht)",
+              r"werbe-e-mails?.{0,250}(?:verpflichtend|erforderlich|notwendig|pflicht)",
+              r"ohne\s+(?:diese\s+)?einwilligung.{0,150}(?:keine\s+teilnahme|nicht\s+teilnehmen|nicht\s+möglich)",
+              r"teilnahme.{0,150}nur\s+mit.{0,100}(?:werbung|werbeeinwilligung)"
           ]
+
+          betrag_muster = (
+              r"(\d[\d.]*(?:,\d{1,2})?)\s*(?:€|EUR|Euro)"
+          )
+
+          def euro_wert(betrag):
+              betrag = betrag.replace(".", "").replace(",", ".")
+              try:
+                  return float(betrag)
+              except ValueError:
+                  return None
 
           for eintrag in kandidaten:
               try:
                   url = eintrag.get("url", "")
-
-                  if not url:
-                      raise ValueError("URL fehlt")
 
                   request = urllib.request.Request(
                       url,
@@ -237,6 +243,7 @@ jobs:
 
                   text_klein = text.lower()
 
+                  # Verpflichtende Werbeeinwilligung erkennen.
                   werbe_pflicht = any(
                       re.search(
                           muster,
@@ -253,9 +260,38 @@ jobs:
                       werbe_status = "unklar"
                       pruef_status = "manuell_pruefen"
 
+                  # Hauptgewinnwert ermitteln.
+                  wert = None
+
+                  prioritaet = [
+                      r"Gewinnwert\s*:?\s*" + betrag_muster,
+                      r"im Wert von\s+" + betrag_muster,
+                      r"Hauptgewinn.{0,250}?" + betrag_muster
+                  ]
+
+                  for muster in prioritaet:
+                      treffer = re.search(
+                          muster,
+                          text,
+                          flags=re.IGNORECASE
+                      )
+                      if treffer:
+                          wert = treffer.group(1)
+                          break
+
+                  if wert is None:
+                      treffer = re.search(
+                          betrag_muster,
+                          text,
+                          flags=re.IGNORECASE
+                      )
+                      if treffer:
+                          wert = treffer.group(1)
+
                   betraege = re.findall(
-                      r"\d[\d.]*,\d{2}\s?€|\d[\d.]*\s?€",
-                      text
+                      betrag_muster,
+                      text,
+                      flags=re.IGNORECASE
                   )
 
                   fristen = re.findall(
@@ -272,6 +308,14 @@ jobs:
                       dict.fromkeys(betraege)
                   )[:20]
 
+                  eintrag["primary_prize_value"] = (
+                      wert if wert is not None else None
+                  )
+
+                  eintrag["prize_value_euro"] = (
+                      euro_wert(wert) if wert is not None else None
+                  )
+
                   eintrag["deadline_mentions"] = list(
                       dict.fromkeys(fristen)
                   )[:10]
@@ -283,12 +327,12 @@ jobs:
                   print(
                       "Untersucht:",
                       eintrag.get("title", ""),
+                      "| Gewinnwert:",
+                      eintrag["primary_prize_value"],
                       "| Werbeeinwilligung:",
                       werbe_status,
                       "| Prüfung:",
-                      pruef_status,
-                      "| Beträge:",
-                      eintrag["money_mentions"]
+                      pruef_status
                   )
 
                   time.sleep(1)
