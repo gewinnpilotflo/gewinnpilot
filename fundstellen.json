@@ -4511,140 +4511,732 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72025-hallo-munchen-gewinnspiel-tickets-fur-konig-der-lowen-und-mamma-mia",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Hallo München Gewinnspiel: Tickets für König der Löwen… | 12Gewinn",
+      "detail_text": "Hallo München Gewinnspiel: Tickets für König der Löwen… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tickets 2x 2 Tickets für „Der König der Löwen – Live in Concert“ am 15.02.2027 im Deutschen Theater München mit geschätztem Wert von 110,00€ 2x 2 Tickets für „Mamma Mia!“ (englisches Original) am 08.04.2027 im Deutschen Theater München mit geschätztem Wert von 110,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Hallo München. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 16 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "110,00",
+        "110,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 110.0,
+          "subtotal_euro": 220.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 110.0,
+          "subtotal_euro": 220.0
+        }
+      ],
+      "prize_values_euro": [
+        110.0,
+        110.0
+      ],
+      "primary_prize_value": 110.0,
+      "prize_value_euro": 110.0,
+      "total_prize_value_euro": 440.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 4,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und Matcha",
       "url": "https://www.12gewinn.de/gewinnspiel/69614-myself-verlost-5-pukka-wohlfuhl-sets-mit-bio-tee-und-matcha",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und… | 12Gewinn",
+      "detail_text": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tee-Set 5x Pukka Wohlfühl-Set mit 2 Flavoured Bio-Matcha-Pulvern (Vanilla Chai, Tulsi Lemon), 5 Bio-Teesorten, 2 Keramiktassen und Baumwollbeutel im Wert von 60,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MySelf. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme je Person möglich × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "60,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 300.0
+        }
+      ],
+      "prize_values_euro": [
+        60.0
+      ],
+      "primary_prize_value": 60.0,
+      "prize_value_euro": 60.0,
+      "total_prize_value_euro": 300.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 5,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Autozeitung Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71433-autozeitung-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Autozeitung Gewinnspiel: vier medisana… | 12Gewinn",
+      "detail_text": "Autozeitung Gewinnspiel: vier medisana… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Wärmepaket 4x medisana Wärme-Wohlfühlpaket mit Fußwärmer FW 120 und Heizkissen HP 515/516/517/518 im Wert von 64,90€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Autozeitung. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "64,90"
+      ],
+      "prize_items": [
+        {
+          "quantity": 4,
+          "unit_value_euro": 64.9,
+          "subtotal_euro": 259.6
+        }
+      ],
+      "prize_values_euro": [
+        64.9
+      ],
+      "primary_prize_value": 64.9,
+      "prize_value_euro": 64.9,
+      "total_prize_value_euro": 259.6,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 4,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/71566-emp-gewinnspiel-2x2-tickets-fur-rock-im-park-2027",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027 | 12Gewinn",
+      "detail_text": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027 | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Festival-Tickets 2x 2 Festival-Tickets für Rock im Park 2027 (3 Tage, Nürnberg) inklusive General Camping mit geschätztem Wert von 762,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von EMP. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "762,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 762.0,
+          "subtotal_euro": 1524.0
+        }
+      ],
+      "prize_values_euro": [
+        762.0
+      ],
+      "primary_prize_value": 762.0,
+      "prize_value_euro": 762.0,
+      "total_prize_value_euro": 1524.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 2,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72309-rossmann-gewinnspiel-wellnessurlaub-in-bad-fussing-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing | 12Gewinn",
+      "detail_text": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x Wellnessurlaub mit 5 Übernachtungen im 4-Sterne-Hotel „Das Mühlbach – Thermal Spa & Romantik Hotel\" in Bad Füssing mit geschätztem Wert von 1500,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Rossmann. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 10 Minuten. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "1500,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1500.0,
+          "subtotal_euro": 1500.0
+        }
+      ],
+      "prize_values_euro": [
+        1500.0
+      ],
+      "primary_prize_value": 1500.0,
+      "prize_value_euro": 1500.0,
+      "total_prize_value_euro": 1500.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71414-myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete | 12Gewinn",
+      "detail_text": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn dm-Gutschein 5x Gewinnpaket aus dm-Gutschein über 50 EUR und PERLWEISS-Produktpaket mit Whitening-Zahncremes Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MySelf. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme je Person möglich × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "50"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0
+        }
+      ],
+      "prize_values_euro": [
+        50.0
+      ],
+      "primary_prize_value": 50.0,
+      "prize_value_euro": 50.0,
+      "total_prize_value_euro": 250.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 5,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Entertainment-Base verlost 2 DVDs von WASTEMAN",
       "url": "https://www.12gewinn.de/gewinnspiel/72740-entertainment-base-verlost-2-dvds-von-wasteman",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Gewinnspiel beendet: Entertainment-Base verlost 2 DVDs… | 12Gewinn",
+      "detail_text": "Gewinnspiel beendet: Entertainment-Base verlost 2 DVDs… | 12Gewinn Direkt zum Inhalt Dieses Gewinnspiel ist beendet. Der Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn DVD 2x DVD des Gefängnisthrillers WASTEMAN (Leonine Studios) mit geschätztem Wert von 13,00€ × Gewinnspiel beendet Beim nächsten Mal rechtzeitig dabei sein! Jeden Tag gibt es neue Gewinnchancen! Mit unserer kostenlosen Gewinner-Mail erhalten Sie die neuesten Gewinnspiele direkt in Ihr Postfach. Jetzt anmelden und keine Chance mehr verpassen! Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Kostenlos anmelden 100 % kostenlos · Jederzeit abbestellbar Beliebte Chancen TOP-Gewinnspiele Alle TOP-Gewinnspiele → Auto · Geld Anzeige Auto · Geld · BurdaDirect ohne Newsletter/Social VW Tiguan oder 50.000 € gewinnen 1x neuer VW Tiguan oder wahlweise 50.000 € Bargeld Veranstalter BurdaDirect Hauptgewinn Auto Gewinnwert 50.000 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Geld Anzeige Geld · Aktion Mensch Newsletter-Pflicht 3x einen 200-Euro-Wunschgutschein gewinnen 3x einen Wunschgutschein im Wert von 200 Euro Veranstalter Aktion Mensch Hauptgewinn 200 Euro Wunschgutschein Gewinnwert 600 € Gewinne 3 Einsendeschluss 27.12.2026 Noch 1 Tag Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Geld Anzeige Geld · BurdaDirect ohne Newsletter/Social 20.000 € Bargeld gewinnen 1 x 20.000 EUR Bargeld Veranstalter BurdaDirect Hauptgewinn Bargeld Gewinnwert 20.000 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Smartphone Anzeige Smartphone · BurdaDirect ohne Newsletter/Social Samsung Galaxy S25 gewinnen 1 x Samsung Galaxy S25 im Wert von 959 EUR Veranstalter BurdaDirect Hauptgewinn Smartphone Gewinnwert 959 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant",
+      "money_mentions": [
+        "13,00",
+        "50.000",
+        "50.000",
+        "50.000",
+        "200",
+        "200",
+        "600",
+        "20.000",
+        "20.000",
+        "20.000",
+        "959",
+        "959"
+      ],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "kein_preisabschnitt",
+      "prize_item_count": null,
+      "deadline": "25.12.2026",
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen",
       "url": "https://www.12gewinn.de/gewinnspiel/72284-eatsmarter-verlost-13-weinpakete-mit-deutschen-weinen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen | 12Gewinn",
+      "detail_text": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Weinpaket 13x Weinpaket mit Weinen aus den deutschen Weinanbaugebieten mit geschätztem Wert von 60,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von EatSmarter. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "60,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 13,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 780.0
+        }
+      ],
+      "prize_values_euro": [
+        60.0
+      ],
+      "primary_prize_value": 60.0,
+      "prize_value_euro": 60.0,
+      "total_prize_value_euro": 780.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 13,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72918-spieletester-de-gewinnspiel-turtle-beach-mc7-gaming-maus-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus | 12Gewinn",
+      "detail_text": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gaming-Maus 1x 1x Turtle Beach MC7 Command Series, kabellose Gaming-Maus mit seitlichem Touchdisplay mit geschätztem Wert von 160,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Spieletester.de. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "160,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 160.0,
+          "subtotal_euro": 160.0
+        }
+      ],
+      "prize_values_euro": [
+        160.0
+      ],
+      "primary_prize_value": 160.0,
+      "prize_value_euro": 160.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69936-hardwareluxx-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware | 12Gewinn",
+      "detail_text": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn PC-Hardware 35 Tages-Hardware-Preise von Marken wie Noctua, Seasonic, Samsung, NZXT, Elgato, Seagate, be quiet! und ASUS Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Hardwareluxx. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich je Türchen (35 Türen vom 01.12.2026 bis 05.01.2027) × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Faber-Castell Malwettbewerb: Künstlerpaket, Familienurlaub und mehr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68183-faber-castell-malwettbewerb-kunstlerpaket-familienurlaub-und-mehr-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Faber-Castell Malwettbewerb: Künstlerpaket… | 12Gewinn",
+      "detail_text": "Faber-Castell Malwettbewerb: Künstlerpaket… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Künstlerpaket 3x Familotel-Familienurlaub: 3 Nächte für 2 Erwachsene und alle Kinder unter 16 in höchster Verpflegungsart inklusive Kids-All-Inclusive 3x woom GO Bike (Größe 1–4, nach Verfügbarkeit, ohne Zubehör) im Wert von 549,00€ 3x Kinderpaket: Flik Flak Uhr FIZZ IN BLUE (54 €), Kneipp-Badeprodukte, Ravensburger Xoomy Midi mit Erweiterungsset, Playmobil Bauernhof Gemüsegarten im Wert von 138,11€ 9x Faber-Castell-Paket „Spielen & Lernen“: Colour Grip Buntstifte, Grippy-Stifte, Children of the World Buntstifte, Sparkle-Schreibset, Deckfarbkasten, Pinselset im Wert von 100,00€ 3x Europa-Park-Reise: 1 Übernachtung im parkeigenen 4-Sterne-Erlebnishotel für 4 Personen inklusive Frühstück plus je 4 Eintritte Europa-Park und Rulantica 3x PlayStation-Paket: DualSense Wireless Controller, PlayStation-Notebook, Schlüsselanhänger, Beutel im Wert von 100,00€ 3x Teenager-Paket: Kneipp-Pflege- und Badeprodukte, 3 Ravensburger Malen-Nach-Zahlen-Sets, 2 LEUCHTTURM1917-Notizbücher 9x Faber-Castell-Paket „Creative Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Faber-Castell. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 3 Jahren. Teilnahme: ein Bild pro Person und Jahr, nur im eigenen Namen × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "549,00",
+        "54",
+        "138,11",
+        "100,00",
+        "100,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 549.0,
+          "subtotal_euro": 1647.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 54.0,
+          "subtotal_euro": 162.0
+        },
+        {
+          "quantity": 9,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 900.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 300.0
+        }
+      ],
+      "prize_values_euro": [
+        549.0,
+        54.0,
+        100.0,
+        100.0
+      ],
+      "primary_prize_value": 549.0,
+      "prize_value_euro": 549.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig",
+      "prize_item_count": 18,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof",
       "url": "https://www.12gewinn.de/gewinnspiel/71317-wellnessfinder-verlost-wellnessurlaub-im-hotel-furstenhof",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof | 12Gewinn",
+      "detail_text": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Wellnessurlaub 1x Wellnessurlaub für 2 Personen im Hotel Fürstenhof Bad Bertrich: 2 Übernachtungen im Superior-Doppelzimmer, täglich Frühstücksbuffet, Abendessen als 4-Gang-Halbpension, Wellnessanwendungen, je 1 Rückenmassage (25 Min.) pro Person mit geschätztem Wert von 450,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Wellnessfinder. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je E-Mail-Adresse × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "450,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 450.0,
+          "subtotal_euro": 450.0
+        }
+      ],
+      "prize_values_euro": [
+        450.0
+      ],
+      "primary_prize_value": 450.0,
+      "prize_value_euro": 450.0,
+      "total_prize_value_euro": 450.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit Frankia",
       "url": "https://www.12gewinn.de/gewinnspiel/70510-auto-motor-sport-verlost-zweiwochige-wohnmobilreise-mit-frankia",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit… | 12Gewinn",
+      "detail_text": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Wohnmobilreise 1x Zweiwöchige Reise im Frankia-Premiumwohnmobil (Modell zur Wahl), inklusive einer Woche auf dem 5-Sterne-Campingplatz Čikat in Kroatien und Werksführung in Marktschorgast mit geschätztem Wert von 3000,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Auto Motor Sport. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "3000,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 3000.0,
+          "subtotal_euro": 3000.0
+        }
+      ],
+      "prize_values_euro": [
+        3000.0
+      ],
+      "primary_prize_value": 3000.0,
+      "prize_value_euro": 3000.0,
+      "total_prize_value_euro": 3000.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "TV Movie verlost Hotelurlaub im Bayerischen Wald",
       "url": "https://www.12gewinn.de/gewinnspiel/72408-tv-movie-verlost-hotelurlaub-im-bayerischen-wald",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "TV Movie verlost Hotelurlaub im Bayerischen Wald | 12Gewinn",
+      "detail_text": "TV Movie verlost Hotelurlaub im Bayerischen Wald | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x 3 Übernachtungen für 2 Personen im Doppelzimmer im Hotel Lindenwirt (Bayerischer Wald) mit 3/4-Pension im Wert von 1360,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von TV Movie. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "1360,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1360.0,
+          "subtotal_euro": 1360.0
+        }
+      ],
+      "prize_values_euro": [
+        1360.0
+      ],
+      "primary_prize_value": 1360.0,
+      "prize_value_euro": 1360.0,
+      "total_prize_value_euro": 1360.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68857-ep-adventsgewinnspiel-jbl-tour-pro-2-kopfhorer-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen | 12Gewinn",
+      "detail_text": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kopfhörer 1x Kabellose In-Ear-Kopfhörer JBL Tour Pro 2 mit Touchscreen-Ladecase und aktiver Geräuschunterdrückung 29.11.: Kopfhörer (ca. 180 €) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von EP. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Teilnahmezeitraum, vier Zeiträume über die Adventszeit × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "180"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 180.0,
+          "subtotal_euro": 180.0
+        }
+      ],
+      "prize_values_euro": [
+        180.0
+      ],
+      "primary_prize_value": 180.0,
+      "prize_value_euro": 180.0,
+      "total_prize_value_euro": 180.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72805-myself-gewinnspiel-zwei-schweppes-genusspakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen | 12Gewinn",
+      "detail_text": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Getränkepaket 2x Schweppes Genusspaket mit je 3 Kisten American Ginger Ale und 3 Kisten Original Bitter Lemon (je 6 x 1-Liter-Flaschen pro Kiste) im Wert von 140,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MySelf. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrere Teilnahmen je Person möglich × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "140,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 6,
+          "unit_value_euro": 140.0,
+          "subtotal_euro": 840.0
+        }
+      ],
+      "prize_values_euro": [
+        140.0
+      ],
+      "primary_prize_value": 140.0,
+      "prize_value_euro": 140.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig",
+      "prize_item_count": 6,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschein für eine Kreuzfahrt gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68480-hapag-lloyd-cruises-gewinnspiel-5-000-euro-reisegutschein-fur-eine-kreuzfahrt-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschei… | 12Gewinn",
+      "detail_text": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschei… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reisegutschein 1x Einmaliger Wertgutschein über 5.000 € für eine Kreuzfahrt mit Hapag-Lloyd Cruises (Neubuchung ab 4 Tagen Reisedauer, Platintarif, Reisebeginn 2027 oder 2028) Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Hapag-Lloyd Cruises. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme nur mit Werbeeinwilligung möglich. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "5.000"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 5000.0,
+          "subtotal_euro": 5000.0
+        }
+      ],
+      "prize_values_euro": [
+        5000.0
+      ],
+      "primary_prize_value": 5000.0,
+      "prize_value_euro": 5000.0,
+      "total_prize_value_euro": 5000.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro Controller gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72582-autozeitung-gewinnspiel-donkey-kong-bananza-und-pro-controller-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro… | 12Gewinn",
+      "detail_text": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Games-Paket 2x Bundle aus Nintendo Switch 2 Pro Controller und Spiel Donkey Kong Bananza im Wert von 159,98€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Autozeitung. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "159,98"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 159.98,
+          "subtotal_euro": 319.96
+        }
+      ],
+      "prize_values_euro": [
+        159.98
+      ],
+      "primary_prize_value": 159.98,
+      "prize_value_euro": 159.98,
+      "total_prize_value_euro": 319.96,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 2,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71521-the-watchmaker-neujahrsgewinnspiel-sicura-taucheruhr-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr | 12Gewinn",
+      "detail_text": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Uhr 1x Fabrikneue Taucheruhr Sicura HEXA 400 Orange, Ref. H400.SS.A.40ATM.03.SS, in Originalverpackung mit Unterlagen und Herstellergarantie im Wert von 1450,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von The Watchmaker. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person Zeitaufwand: ca. 3 Minuten. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "1450,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1450.0,
+          "subtotal_euro": 1450.0
+        }
+      ],
+      "prize_values_euro": [
+        1450.0
+      ],
+      "primary_prize_value": 1450.0,
+      "prize_value_euro": 1450.0,
+      "total_prize_value_euro": 1450.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/61724-crabstone-gewinnspiel-vw-golf-r-line-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:13:20.537364+00:00",
+      "detail_title": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen | 12Gewinn",
+      "detail_text": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Auto 1x VW Golf R-Line (Neuwagen) Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Crabstone Gewinnspiel. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor",
@@ -4897,6 +5489,22 @@
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "quality_status": "preis_manuell_pruefen"
+    },
+    {
+      "title": "Messe Gewinnspielseite",
+      "url": "https://www.proaurum.de/gewinnspiel/messe/",
+      "source": "pro aurum",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0
+    },
+    {
+      "title": "Gutschein",
+      "url": "https://www.12gewinn.de/gewinnspiel/72613-eat-club-tchibo-gutschein-im-wert-von-100-euro-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0
     }
   ]
 }
