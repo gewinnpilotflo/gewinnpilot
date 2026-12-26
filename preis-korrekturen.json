@@ -1,6 +1,6 @@
 {
-  "erstellt": "2026-12-26T08:30:47.597267+00:00",
-  "hinweis": "Automatisch ausgelesen, manuell zu kontrollieren.",
+  "erstellt": "2026-12-26T08:53:41.041778+00:00",
+  "hinweis": "Automatisch ausgelesen. Einzelpreise und Bedingungen manuell kontrollieren.",
   "korrekturen": [
     {
       "title": "VW Tiguan oder 50.000 € gewinnen",
@@ -8,6 +8,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -16,6 +17,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -24,6 +26,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -32,6 +35,7 @@
       "hauptpreis_euro": 330.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -40,6 +44,7 @@
       "hauptpreis_euro": 18.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -48,6 +53,7 @@
       "hauptpreis_euro": 10.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -56,6 +62,7 @@
       "hauptpreis_euro": 26.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -64,6 +71,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -72,6 +80,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -80,6 +89,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -88,6 +98,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -96,6 +107,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -104,6 +116,7 @@
       "hauptpreis_euro": 18.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -112,6 +125,7 @@
       "hauptpreis_euro": 11.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -120,6 +134,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -128,6 +143,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -136,6 +152,7 @@
       "hauptpreis_euro": 6200.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -144,6 +161,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -152,6 +170,7 @@
       "hauptpreis_euro": 17.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -160,6 +179,7 @@
       "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -168,6 +188,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -176,6 +197,7 @@
       "hauptpreis_euro": 75.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -184,6 +206,7 @@
       "hauptpreis_euro": 15.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -192,6 +215,7 @@
       "hauptpreis_euro": 5.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -200,6 +224,7 @@
       "hauptpreis_euro": 15.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -208,6 +233,7 @@
       "hauptpreis_euro": 70.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -216,6 +242,7 @@
       "hauptpreis_euro": 11.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -224,6 +251,7 @@
       "hauptpreis_euro": 500.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -232,6 +260,7 @@
       "hauptpreis_euro": 5.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -240,6 +269,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -248,6 +278,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -256,6 +287,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -264,6 +296,7 @@
       "hauptpreis_euro": 2028.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -272,6 +305,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -280,6 +314,7 @@
       "hauptpreis_euro": 40.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -288,6 +323,7 @@
       "hauptpreis_euro": 55.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -296,6 +332,7 @@
       "hauptpreis_euro": 18.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -304,6 +341,7 @@
       "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -312,6 +350,7 @@
       "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -320,6 +359,7 @@
       "hauptpreis_euro": 7.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -328,6 +368,7 @@
       "hauptpreis_euro": 31.0,
       "gesamtwert_euro": 155.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -342,6 +383,7 @@
       "hauptpreis_euro": 35.0,
       "gesamtwert_euro": 345.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -361,6 +403,7 @@
       "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": 1000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -375,6 +418,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -383,6 +427,7 @@
       "hauptpreis_euro": 500.0,
       "gesamtwert_euro": 1500.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -397,6 +442,7 @@
       "hauptpreis_euro": 280.0,
       "gesamtwert_euro": 560.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -411,6 +457,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -419,6 +466,7 @@
       "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": 1900.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -443,6 +491,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -451,6 +500,7 @@
       "hauptpreis_euro": 119.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -560,6 +610,7 @@
       "hauptpreis_euro": 19200.0,
       "gesamtwert_euro": 52990.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -639,6 +690,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -647,6 +699,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -655,6 +708,7 @@
       "hauptpreis_euro": 24877.0,
       "gesamtwert_euro": 24877.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -669,6 +723,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -677,6 +732,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -685,6 +741,7 @@
       "hauptpreis_euro": 2249.0,
       "gesamtwert_euro": 2249.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -699,6 +756,7 @@
       "hauptpreis_euro": 459.0,
       "gesamtwert_euro": 459.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -713,6 +771,7 @@
       "hauptpreis_euro": 599.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -727,6 +786,7 @@
       "hauptpreis_euro": 429.0,
       "gesamtwert_euro": 429.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -741,6 +801,7 @@
       "hauptpreis_euro": 500.0,
       "gesamtwert_euro": 1500.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -755,6 +816,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "menge_oder_preis_unbekannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -763,6 +825,7 @@
       "hauptpreis_euro": 49.99,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -837,6 +900,7 @@
       "hauptpreis_euro": 200.0,
       "gesamtwert_euro": 1000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -851,6 +915,7 @@
       "hauptpreis_euro": 700.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -945,6 +1010,7 @@
       "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": 20000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 20,
@@ -959,6 +1025,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "menge_oder_preis_unbekannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -967,6 +1034,7 @@
       "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -981,6 +1049,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -989,6 +1058,7 @@
       "hauptpreis_euro": 6930.0,
       "gesamtwert_euro": 6930.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1003,6 +1073,7 @@
       "hauptpreis_euro": 300.0,
       "gesamtwert_euro": 300.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1017,6 +1088,7 @@
       "hauptpreis_euro": 799.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1056,6 +1128,7 @@
       "hauptpreis_euro": 83.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 4,
@@ -1067,161 +1140,302 @@
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/63644-who-s-perfect-gewinnspiel-1-000-euro-gutschein-fur-designermobel-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1000.0,
+      "gesamtwert_euro": 4000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 4,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 4000.0
+        }
+      ]
     },
     {
       "title": "Astrowoche Gewinnspiel: 3 Übernachtungen im Wellnesshotel Lindenwirt",
       "url": "https://www.12gewinn.de/gewinnspiel/72570-astrowoche-gewinnspiel-3-ubernachtungen-im-wellnesshotel-lindenwirt",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1360.0,
+      "gesamtwert_euro": 1360.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1360.0,
+          "subtotal_euro": 1360.0
+        }
+      ]
     },
     {
       "title": "AW Magazin: Aufenthalt im Designer Motel glockna gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72722-aw-magazin-aufenthalt-im-designer-motel-glockna-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1500.0,
+      "gesamtwert_euro": 1500.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1500.0,
+          "subtotal_euro": 1500.0
+        }
+      ]
     },
     {
       "title": "Tesdorpf Gewinnspiel: Sammlerbox Château Les Carmes Haut-Brion gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72693-tesdorpf-gewinnspiel-sammlerbox-chateau-les-carmes-haut-brion-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 4700.0,
+      "gesamtwert_euro": 4700.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 4700.0,
+          "subtotal_euro": 4700.0
+        }
+      ]
     },
     {
       "title": "Crabstone Gewinnspiel: Tesla Model 3 Performance gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 63490.0,
+      "gesamtwert_euro": 63490.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 63490.0,
+          "subtotal_euro": 63490.0
+        }
+      ]
     },
     {
       "title": "Nordkurier verlost Mercedes-Benz CLA 200 Shooting Brake",
       "url": "https://www.12gewinn.de/gewinnspiel/61758-nordkurier-verlost-mercedes-benz-cla-200-shooting-brake",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 54000.0,
+      "gesamtwert_euro": 54000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 54000.0,
+          "subtotal_euro": 54000.0
+        }
+      ]
     },
     {
       "title": "COMPUTER BILD Adventskalender: Smart Ring gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72661-computer-bild-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 349.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 349.0,
+          "subtotal_euro": 349.0
+        }
+      ]
     },
     {
       "title": "Hiphop.de Awards Voting: PlayStation 5 mit GTA VI gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72884-hiphop-de-awards-voting-playstation-5-mit-gta-vi-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 680.0,
+      "gesamtwert_euro": 680.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 680.0,
+          "subtotal_euro": 680.0
+        }
+      ]
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos Elektroauto fahren",
       "url": "https://www.12gewinn.de/gewinnspiel/70731-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-elektroauto-fahren",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 2400.0,
+      "gesamtwert_euro": 2400.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 2400.0,
+          "subtotal_euro": 2400.0
+        }
+      ]
     },
     {
       "title": "GQ Magazin Adventskalender 2026: täglich hochwertige Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69238-gq-magazin-adventskalender",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1849.0,
+      "gesamtwert_euro": 6527.99,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1849.0,
+          "subtotal_euro": 1849.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 2499.0,
+          "subtotal_euro": 2499.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1099.99,
+          "subtotal_euro": 1099.99
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 360.0,
+          "subtotal_euro": 1080.0
+        }
+      ]
     },
     {
       "title": "SWR Ticketgewinnspiel: Benjamin von Stuckrad-Barre liest „Udo Fröhliche“",
       "url": "https://www.12gewinn.de/gewinnspiel/72535-swr-ticketgewinnspiel-benjamin-von-stuckrad-barre-liest-udo-frohliche",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 90.0,
+      "gesamtwert_euro": 810.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 9,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 810.0
+        }
+      ]
     },
     {
       "title": "FAZEmag Adventskalender 2026: DJ-Set und Festival-Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69456-fazemag-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": []
     },
     {
       "title": "Vogue Adventskalender 2026: Türchen öffnen und Gewinne entdecken",
       "url": "https://www.12gewinn.de/gewinnspiel/69305-vogue-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 1290.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1290.0,
+          "subtotal_euro": 1290.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 480.0,
+          "subtotal_euro": 960.0
+        }
+      ]
     },
     {
       "title": "Thüringer Allgemeine Adventskalender: VIP-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69522-thuringer-allgemeine-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": []
     },
     {
       "title": "LandIDEE-Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72549-landidee-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 50.0,
+      "gesamtwert_euro": 265.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 15.0
+        }
+      ]
     },
     {
       "title": "Kraut und Rüben Adventskalender 2026 mit Gartenpreisen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69985-kraut-und-ruben-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": []
     },
     {
       "title": "Spieletester.de verlost das JBL Quantum 250 Gaming-Headset",
       "url": "https://www.12gewinn.de/gewinnspiel/72906-spieletester-de-verlost-das-jbl-quantum-250-gaming-headset",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 55.0,
+      "gesamtwert_euro": 55.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 55.0,
+          "subtotal_euro": 55.0
+        }
+      ]
     },
     {
       "title": "Astrowoche Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72561-astrowoche-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 559.98,
+      "gesamtwert_euro": 559.98,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 559.98,
+          "subtotal_euro": 559.98
+        }
+      ]
     },
     {
       "title": "Bayern Digital Radio verlost 111 DAB+-Radios",
       "url": "https://www.12gewinn.de/gewinnspiel/72669-bayern-digital-radio-verlost-111-dab-radios",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 99.0,
+      "gesamtwert_euro": 10989.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 111,
+          "unit_value_euro": 99.0,
+          "subtotal_euro": 10989.0
+        }
+      ]
     },
     {
       "title": "EP Gewinnspiel: JURA A8 Kaffeevollautomat gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67537-ep-gewinnspiel-jura-a8-kaffeevollautomat-gewinnen",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": []
     },
     {
@@ -1230,6 +1444,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1238,6 +1453,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1246,6 +1462,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1254,6 +1471,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1262,6 +1480,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1270,6 +1489,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1278,6 +1498,7 @@
       "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1286,6 +1507,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1294,6 +1516,7 @@
       "hauptpreis_euro": 95.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1302,6 +1525,7 @@
       "hauptpreis_euro": 1650.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1310,6 +1534,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1318,6 +1543,7 @@
       "hauptpreis_euro": 24.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1326,6 +1552,7 @@
       "hauptpreis_euro": 700.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1334,6 +1561,7 @@
       "hauptpreis_euro": 64.9,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1342,6 +1570,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1350,6 +1579,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1358,6 +1588,7 @@
       "hauptpreis_euro": 699.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1366,6 +1597,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1374,6 +1606,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1382,6 +1615,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1390,6 +1624,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1398,6 +1633,7 @@
       "hauptpreis_euro": 2000.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1406,6 +1642,7 @@
       "hauptpreis_euro": 4000.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1414,6 +1651,7 @@
       "hauptpreis_euro": 350.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1422,6 +1660,7 @@
       "hauptpreis_euro": 6000.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1430,6 +1669,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1438,6 +1678,7 @@
       "hauptpreis_euro": 125.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1446,6 +1687,7 @@
       "hauptpreis_euro": 1500.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1454,6 +1696,7 @@
       "hauptpreis_euro": 30.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1462,6 +1705,7 @@
       "hauptpreis_euro": 130.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1470,6 +1714,7 @@
       "hauptpreis_euro": 31.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1478,6 +1723,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1486,6 +1732,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1494,6 +1741,7 @@
       "hauptpreis_euro": 65.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1502,6 +1750,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1510,6 +1759,7 @@
       "hauptpreis_euro": 140.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1518,6 +1768,7 @@
       "hauptpreis_euro": 58.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1526,6 +1777,7 @@
       "hauptpreis_euro": 500.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1534,6 +1786,7 @@
       "hauptpreis_euro": 26100.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1542,6 +1795,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1550,6 +1804,7 @@
       "hauptpreis_euro": 0.2,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1558,6 +1813,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1566,6 +1822,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1574,6 +1831,7 @@
       "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1582,6 +1840,7 @@
       "hauptpreis_euro": 20.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1590,6 +1849,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1598,6 +1858,7 @@
       "hauptpreis_euro": 0.7,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1606,6 +1867,7 @@
       "hauptpreis_euro": 2027.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1614,6 +1876,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1622,6 +1885,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1630,6 +1894,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1638,6 +1903,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1646,6 +1912,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1654,6 +1921,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1662,6 +1930,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1670,6 +1939,7 @@
       "hauptpreis_euro": 2.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1678,6 +1948,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1686,6 +1957,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1694,6 +1966,7 @@
       "hauptpreis_euro": 2026.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1702,6 +1975,7 @@
       "hauptpreis_euro": 5.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1710,6 +1984,7 @@
       "hauptpreis_euro": 15.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1718,6 +1993,7 @@
       "hauptpreis_euro": 1.0,
       "gesamtwert_euro": null,
       "status": null,
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1726,6 +2002,7 @@
       "hauptpreis_euro": 320.0,
       "gesamtwert_euro": 488.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1750,6 +2027,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1758,6 +2036,7 @@
       "hauptpreis_euro": 2000.0,
       "gesamtwert_euro": 11550.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1782,6 +2061,7 @@
       "hauptpreis_euro": 1500.0,
       "gesamtwert_euro": 1500.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1796,6 +2076,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1804,6 +2085,7 @@
       "hauptpreis_euro": 150.0,
       "gesamtwert_euro": 150.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1818,6 +2100,7 @@
       "hauptpreis_euro": 2000.0,
       "gesamtwert_euro": 2000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1832,6 +2115,7 @@
       "hauptpreis_euro": 559.98,
       "gesamtwert_euro": 559.98,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1846,6 +2130,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1854,6 +2139,7 @@
       "hauptpreis_euro": 2049.0,
       "gesamtwert_euro": 2049.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1868,6 +2154,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1876,6 +2163,7 @@
       "hauptpreis_euro": 5000.0,
       "gesamtwert_euro": 9130.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1905,6 +2193,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": 500.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 10,
@@ -1919,6 +2208,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1927,6 +2217,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1935,6 +2226,7 @@
       "hauptpreis_euro": 1449.0,
       "gesamtwert_euro": 1449.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1949,6 +2241,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1957,6 +2250,7 @@
       "hauptpreis_euro": 119.0,
       "gesamtwert_euro": 6099.75,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 25,
@@ -1976,6 +2270,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -1984,6 +2279,7 @@
       "hauptpreis_euro": 25.0,
       "gesamtwert_euro": 25.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -1998,6 +2294,7 @@
       "hauptpreis_euro": 110.0,
       "gesamtwert_euro": 440.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2017,6 +2314,7 @@
       "hauptpreis_euro": 60.0,
       "gesamtwert_euro": 300.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -2031,6 +2329,7 @@
       "hauptpreis_euro": 64.9,
       "gesamtwert_euro": 259.6,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 4,
@@ -2045,6 +2344,7 @@
       "hauptpreis_euro": 762.0,
       "gesamtwert_euro": 1524.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2059,6 +2359,7 @@
       "hauptpreis_euro": 1500.0,
       "gesamtwert_euro": 1500.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2073,6 +2374,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": 250.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -2087,6 +2389,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2095,6 +2398,7 @@
       "hauptpreis_euro": 60.0,
       "gesamtwert_euro": 780.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 13,
@@ -2109,6 +2413,7 @@
       "hauptpreis_euro": 160.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2123,6 +2428,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2131,6 +2437,7 @@
       "hauptpreis_euro": 549.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -2160,6 +2467,7 @@
       "hauptpreis_euro": 450.0,
       "gesamtwert_euro": 450.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2174,6 +2482,7 @@
       "hauptpreis_euro": 3000.0,
       "gesamtwert_euro": 3000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2188,6 +2497,7 @@
       "hauptpreis_euro": 1360.0,
       "gesamtwert_euro": 1360.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2202,6 +2512,7 @@
       "hauptpreis_euro": 180.0,
       "gesamtwert_euro": 180.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2216,6 +2527,7 @@
       "hauptpreis_euro": 140.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 6,
@@ -2230,6 +2542,7 @@
       "hauptpreis_euro": 5000.0,
       "gesamtwert_euro": 5000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2244,6 +2557,7 @@
       "hauptpreis_euro": 159.98,
       "gesamtwert_euro": 319.96,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2258,6 +2572,7 @@
       "hauptpreis_euro": 1450.0,
       "gesamtwert_euro": 1450.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2272,6 +2587,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2280,6 +2596,7 @@
       "hauptpreis_euro": 24.0,
       "gesamtwert_euro": 24.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2294,6 +2611,7 @@
       "hauptpreis_euro": 2258.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2333,6 +2651,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": 250.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2347,6 +2666,7 @@
       "hauptpreis_euro": 49.0,
       "gesamtwert_euro": 147.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -2361,6 +2681,7 @@
       "hauptpreis_euro": 40.0,
       "gesamtwert_euro": 80.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2375,6 +2696,7 @@
       "hauptpreis_euro": 49.99,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2394,6 +2716,7 @@
       "hauptpreis_euro": 42.85,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 5,
@@ -2408,6 +2731,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2416,6 +2740,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2435,6 +2760,7 @@
       "hauptpreis_euro": 200.0,
       "gesamtwert_euro": 1168.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2454,6 +2780,7 @@
       "hauptpreis_euro": 738.98,
       "gesamtwert_euro": 2216.94,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -2468,6 +2795,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2476,6 +2804,7 @@
       "hauptpreis_euro": 120.0,
       "gesamtwert_euro": 1230.83,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2570,6 +2899,7 @@
       "hauptpreis_euro": 50.0,
       "gesamtwert_euro": 7125.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 75,
@@ -2589,6 +2919,7 @@
       "hauptpreis_euro": 420.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2603,6 +2934,7 @@
       "hauptpreis_euro": 20.0,
       "gesamtwert_euro": 20.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2617,6 +2949,7 @@
       "hauptpreis_euro": 1500.0,
       "gesamtwert_euro": 3670.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2641,6 +2974,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2649,6 +2983,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2657,6 +2992,7 @@
       "hauptpreis_euro": 1700.0,
       "gesamtwert_euro": 15000.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2676,6 +3012,7 @@
       "hauptpreis_euro": 25.0,
       "gesamtwert_euro": 50.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2690,6 +3027,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2698,6 +3036,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2706,6 +3045,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2714,6 +3054,7 @@
       "hauptpreis_euro": 499.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2728,6 +3069,7 @@
       "hauptpreis_euro": 649.0,
       "gesamtwert_euro": 1248.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2757,6 +3099,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -2765,6 +3108,7 @@
       "hauptpreis_euro": 310.0,
       "gesamtwert_euro": 445.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2784,6 +3128,7 @@
       "hauptpreis_euro": 139.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2808,6 +3153,7 @@
       "hauptpreis_euro": 250.0,
       "gesamtwert_euro": 370.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2832,6 +3178,7 @@
       "hauptpreis_euro": 459.0,
       "gesamtwert_euro": 459.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2846,6 +3193,7 @@
       "hauptpreis_euro": 38.0,
       "gesamtwert_euro": 114.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 3,
@@ -2860,6 +3208,7 @@
       "hauptpreis_euro": 125.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -2984,6 +3333,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": 200.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -2998,6 +3348,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -3006,6 +3357,7 @@
       "hauptpreis_euro": 170.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 2,
@@ -3020,6 +3372,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -3028,6 +3381,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": 100.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3042,6 +3396,7 @@
       "hauptpreis_euro": 1220.0,
       "gesamtwert_euro": 1550.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3061,6 +3416,7 @@
       "hauptpreis_euro": 1978.0,
       "gesamtwert_euro": 1978.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3075,6 +3431,7 @@
       "hauptpreis_euro": 560.0,
       "gesamtwert_euro": 560.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3089,6 +3446,7 @@
       "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": 7200.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3118,6 +3476,7 @@
       "hauptpreis_euro": 452.0,
       "gesamtwert_euro": 2216.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 4,
@@ -3137,6 +3496,7 @@
       "hauptpreis_euro": 100.0,
       "gesamtwert_euro": 100.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3151,6 +3511,7 @@
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": []
     },
     {
@@ -3159,6 +3520,7 @@
       "hauptpreis_euro": 6000.0,
       "gesamtwert_euro": 14690.0,
       "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
@@ -3183,6 +3545,7 @@
       "hauptpreis_euro": 6500.0,
       "gesamtwert_euro": null,
       "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": null,
       "gewinnpositionen": [
         {
           "quantity": 1,
