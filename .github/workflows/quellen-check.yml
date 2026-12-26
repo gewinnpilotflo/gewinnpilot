@@ -39,14 +39,11 @@ jobs:
           HEADERS = {
               "User-Agent": "Mozilla/5.0 (compatible; GewinnPilot/1.0)"
           }
-
           NOW = datetime.now(timezone.utc).isoformat()
 
           def load_json(path, default):
               try:
-                  return json.loads(
-                      Path(path).read_text(encoding="utf-8")
-                  )
+                  return json.loads(Path(path).read_text(encoding="utf-8"))
               except Exception:
                   return default
 
@@ -58,9 +55,7 @@ jobs:
 
           def get_page(url):
               try:
-                  response = requests.get(
-                      url, headers=HEADERS, timeout=25
-                  )
+                  response = requests.get(url, headers=HEADERS, timeout=25)
                   response.raise_for_status()
                   return response.text
               except Exception as error:
@@ -75,22 +70,18 @@ jobs:
                   tag.decompose()
 
               text = soup.get_text(" ", strip=True)
-
               markers = [
                   "Weitere Chancen",
                   "Ähnliche Gewinnspiele",
                   "Teilgenommene & uninteressante ausblenden"
               ]
-
               positions = [
                   text.lower().find(marker.lower())
                   for marker in markers
                   if text.lower().find(marker.lower()) >= 0
               ]
-
               if positions:
                   text = text[:min(positions)]
-
               return re.sub(r"\s+", " ", text).strip()
 
           def parse_german_number(value):
@@ -109,23 +100,17 @@ jobs:
 
           def extract_amounts(text):
               results = []
-
-              for match in re.finditer(
-                  AMOUNT_PATTERN, text, re.IGNORECASE
-              ):
+              for match in re.finditer(AMOUNT_PATTERN, text, re.IGNORECASE):
                   original = match.group(1)
                   if match.group(2):
                       original += "," + match.group(2)
-
                   value = parse_german_number(original)
-
                   if value is not None:
                       results.append({
                           "text": original,
                           "value": value,
                           "position": match.start()
                       })
-
               return results
 
           def extract_prize_section(text):
@@ -141,27 +126,31 @@ jobs:
 
           def extract_prizes(text):
               section = extract_prize_section(text)
-
               if not section:
                   return [], None, None, "kein_preisabschnitt"
 
+              amounts_in_section = extract_amounts(section)
+
               quantity_pattern = re.compile(
-                  r"(?<!\w)(\d[\d.]*)\s*x\b",
+                  r"(?<![\w])(\d{1,3}(?:\.\d{3})*|\d+)\s*[x×]\s*",
                   re.IGNORECASE
               )
-
               starts = list(quantity_pattern.finditer(section))
-              items = []
 
               if not starts:
-                  amounts = extract_amounts(section)
-                  if amounts:
-                      return [], amounts[0]["value"], None, (
-                          "keine_stueckzahlen_erkannt"
-                      )
-                  return [], None, None, "keine_preise_erkannt"
+                  if len(amounts_in_section) == 1:
+                      value = amounts_in_section[0]["value"]
+                      return [{
+                          "quantity": 1,
+                          "unit_value_euro": value,
+                          "subtotal_euro": value
+                      }], value, value, "einzelpreis_menge_unbekannt"
 
-              complete = True
+                  return [], None, None, "menge_oder_preis_unbekannt"
+
+              items = []
+              used_amount_positions = set()
+              ambiguous = False
 
               for index, start in enumerate(starts):
                   end = (
@@ -169,77 +158,91 @@ jobs:
                       if index + 1 < len(starts)
                       else len(section)
                   )
+                  segment = section[start.end():end]
+                  segment_amounts = extract_amounts(segment)
 
-                  segment = section[start.start():end]
-                  quantity = int(start.group(1).replace(".", ""))
-                  amounts = extract_amounts(segment)
-
-                  if not amounts:
-                      complete = False
+                  try:
+                      quantity = int(start.group(1).replace(".", ""))
+                  except ValueError:
+                      ambiguous = True
                       continue
 
-                  unit_value = amounts[0]["value"]
+                  if quantity < 1 or quantity > 100000:
+                      ambiguous = True
+                      continue
 
+                  if len(segment_amounts) != 1:
+                      ambiguous = True
+
+                  if not segment_amounts:
+                      continue
+
+                  amount = segment_amounts[0]
+                  absolute_position = start.end() + amount["position"]
+                  used_amount_positions.add(absolute_position)
+
+                  unit_value = amount["value"]
                   items.append({
                       "quantity": quantity,
                       "unit_value_euro": unit_value,
-                      "subtotal_euro": round(
-                          quantity * unit_value, 2
-                      )
+                      "subtotal_euro": round(quantity * unit_value, 2)
                   })
 
               if not items:
                   return [], None, None, "keine_preise_erkannt"
 
+              # Nicht zugeordnete Eurobeträge machen die Liste unsicher.
+              all_positions = {
+                  amount["position"] for amount in amounts_in_section
+              }
+              if all_positions != used_amount_positions:
+                  ambiguous = True
+
               main_value = items[0]["unit_value_euro"]
 
-              if complete and len(items) == len(starts):
-                  total = round(
-                      sum(item["subtotal_euro"] for item in items), 2
-                  )
-                  status = "vollstaendig_berechnet"
-              else:
-                  total = None
-                  status = "unvollstaendig"
+              if ambiguous or len(items) != len(starts):
+                  return items, main_value, None, "unvollstaendig_oder_mehrdeutig"
 
-              return items, main_value, total, status
+              total = round(
+                  sum(item["subtotal_euro"] for item in items), 2
+              )
+              return items, main_value, total, "vollstaendig_berechnet"
 
           def check_advertising_consent(text):
-              patterns = [
-                  r"werbeeinwilligung",
-                  r"werbliche.*einwilligung",
-                  r"telefonisch.*werbung",
-                  r"werbung.*telefon",
-                  r"werbung.*e.?mail",
-                  r"newsletter.*pflicht",
-                  r"zustimmung.*werbung",
-                  r"einwilligung.*werbung",
-                  r"werblich.*kontaktieren",
-                  r"werbezwecke.*einwilligung"
+              lower = text.lower()
+
+              explicit_no = [
+                  r"keine werbeeinwilligung erforderlich",
+                  r"werbeeinwilligung ist nicht erforderlich",
+                  r"keine zustimmung zu werbung erforderlich",
+                  r"die teilnahme ist nicht an eine werbeeinwilligung gebunden",
+                  r"werbliche kontaktaufnahme ist freiwillig"
               ]
+              if any(re.search(p, lower) for p in explicit_no):
+                  return "keine_pflicht"
 
-              for pattern in patterns:
-                  if re.search(pattern, text, re.IGNORECASE):
-                      return "pflicht"
+              mandatory = [
+                  r"teilnahme nur mit.*werbeeinwilligung",
+                  r"werbeeinwilligung.*ist voraussetzung",
+                  r"einwilligung.*ist voraussetzung",
+                  r"zustimmung.*werbung.*erforderlich",
+                  r"muss.*werbeeinwilligung.*erteilt werden",
+                  r"werbliche kontaktaufnahme.*pflicht"
+              ]
+              if any(re.search(p, lower) for p in mandatory):
+                  return "pflicht"
 
-              # Keine erkannte Werbepflicht ist kein Beweis,
-              # dass keine Werbeeinwilligung erforderlich ist.
               return "unklar"
 
           def extract_deadline(text):
               patterns = [
-                  r"(?:Teilnahmeschluss|Einsendeschluss|"
-                  r"Teilnahme bis)[^0-9]{0,50}"
-                  r"(\d{1,2}\.\d{1,2}\.\d{4})"
+                  r"(?:Teilnahmeschluss|Einsendeschluss|Teilnahme bis)"
+                  r"[^0-9]{0,50}(\d{1,2}\.\d{1,2}\.\d{4})"
               ]
-
               for pattern in patterns:
-                  match = re.search(
-                      pattern, text, re.IGNORECASE
-                  )
+                  match = re.search(pattern, text, re.IGNORECASE)
                   if match:
                       return match.group(1)
-
               return None
 
           def valid_detail_url(url, source_url):
@@ -268,11 +271,9 @@ jobs:
                   "veranstalter",
                   "hier teilnehmen"
               ]
-
               excluded_domains = [
                   "facebook.com", "instagram.com",
-                  "youtube.com", "tiktok.com",
-                  "12gewinn.de"
+                  "youtube.com", "tiktok.com", "12gewinn.de"
               ]
 
               for link in soup.find_all("a", href=True):
@@ -283,24 +284,18 @@ jobs:
                       continue
 
                   domain = urlparse(href).netloc.lower()
-
                   if any(x in domain for x in excluded_domains):
                       continue
 
                   context = label
                   if link.parent:
-                      context += " " + link.parent.get_text(
-                          " ", strip=True
-                      )
-
+                      context += " " + link.parent.get_text(" ", strip=True)
                   context = context.lower()
 
                   score = sum(
-                      2 for keyword in keywords
-                      if keyword in context
+                      2 for keyword in keywords if keyword in context
                   )
-
-                  if score > 0:
+                  if score:
                       candidates.append({
                           "url": href,
                           "text": label,
@@ -308,26 +303,19 @@ jobs:
                       })
 
               candidates.sort(
-                  key=lambda item: item["score"],
-                  reverse=True
+                  key=lambda item: item["score"], reverse=True
               )
 
-              # Doppelte URLs entfernen
               unique = []
               seen = set()
-
               for candidate in candidates:
                   if candidate["url"] not in seen:
                       unique.append(candidate)
                       seen.add(candidate["url"])
-
               return unique[:5]
 
-          # Bestehende Daten laden und erhalten
-          database = load_json(
-              "fundstellen.json",
-              {"fundstellen": []}
-          )
+          # Fundstellen laden
+          database = load_json("fundstellen.json", {"fundstellen": []})
 
           if isinstance(database, list):
               entries = database
@@ -362,10 +350,8 @@ jobs:
 
               for link in soup.find_all("a", href=True):
                   href = urljoin(source_url, link["href"])
-
                   if not valid_detail_url(href, source_url):
                       continue
-
                   if href in known_urls:
                       continue
 
@@ -391,17 +377,14 @@ jobs:
                       "detail_checked": False,
                       "detail_check_attempts": 0
                   })
-
                   known_urls.add(href)
                   print("Neue Fundstelle:", title)
 
-          # Faire Prüf-Reihenfolge:
-          # neue Seiten zuerst, dann fehlende Preise,
-          # dann verdächtig kleine Werte mit begrenzten Wiederholungen.
+          # Prüf-Reihenfolge
           def priority(item):
               attempts = int(item.get("detail_check_attempts", 0))
-
               value = item.get("prize_value_euro")
+
               try:
                   value = float(value)
               except (TypeError, ValueError):
@@ -416,10 +399,7 @@ jobs:
               else:
                   group = 3
 
-              return (
-                  group,
-                  item.get("last_checked_at", "")
-              )
+              return group, item.get("last_checked_at", "")
 
           to_check = sorted(entries, key=priority)[:20]
 
@@ -429,7 +409,6 @@ jobs:
                   continue
 
               print("Prüfe:", url)
-
               item["detail_check_attempts"] = (
                   int(item.get("detail_check_attempts", 0)) + 1
               )
@@ -443,7 +422,6 @@ jobs:
                   continue
 
               soup = BeautifulSoup(html, "html.parser")
-
               title_tag = soup.find("title")
               if title_tag:
                   item["detail_title"] = title_tag.get_text(strip=True)
@@ -464,9 +442,7 @@ jobs:
               item["prize_values_euro"] = [
                   prize["unit_value_euro"] for prize in prize_items
               ]
-              item["primary_prize_value"] = (
-                  main_value if main_value is not None else None
-              )
+              item["primary_prize_value"] = main_value
               item["prize_value_euro"] = main_value
               item["total_prize_value_euro"] = total_value
               item["total_prize_value_status"] = total_status
@@ -476,7 +452,6 @@ jobs:
               )
 
               item["deadline"] = extract_deadline(text)
-
               consent = check_advertising_consent(text)
               item["werbeeinwilligung"] = consent
 
@@ -503,34 +478,30 @@ jobs:
                   "Ergebnis:", item.get("title"),
                   "| Hauptpreis:", main_value,
                   "| Gesamt:", total_value,
+                  "| Preisstatus:", total_status,
                   "| Werbung:", consent
               )
 
-          # Original-Fundstellen speichern
+          # Fundstellen speichern
           if database_is_list:
               save_json("fundstellen.json", entries)
           else:
               database["fundstellen"] = entries
               save_json("fundstellen.json", database)
 
-          # Separater Preisbericht
+          # Preisbericht
           price_report = []
-
           for item in entries:
               if not isinstance(item, dict):
                   continue
-
-              if item.get("prize_items"):
-                  price_report.append({
-                      "title": item.get("title"),
-                      "url": item.get("url"),
-                      "hauptpreis_euro": item.get("prize_value_euro"),
-                      "gesamtwert_euro": item.get(
-                          "total_prize_value_euro"
-                      ),
-                      "status": item.get("total_prize_value_status"),
-                      "gewinnpositionen": item.get("prize_items", [])
-                  })
+              price_report.append({
+                  "title": item.get("title"),
+                  "url": item.get("url"),
+                  "hauptpreis_euro": item.get("prize_value_euro"),
+                  "gesamtwert_euro": item.get("total_prize_value_euro"),
+                  "status": item.get("total_prize_value_status"),
+                  "gewinnpositionen": item.get("prize_items", [])
+              })
 
           save_json("preis-korrekturen.json", {
               "erstellt": NOW,
@@ -538,7 +509,7 @@ jobs:
               "korrekturen": price_report
           })
 
-          # Separater Qualitätsbericht
+          # Qualitätsbericht
           quality_report = []
           statistics = {
               "gesamt": 0,
@@ -582,11 +553,11 @@ jobs:
                   "url": item.get("url"),
                   "status": status,
                   "preis_euro": value,
+                  "gesamtwert_euro": item.get("total_prize_value_euro"),
+                  "preisstatus": item.get("total_prize_value_status"),
                   "werbeeinwilligung": item.get("werbeeinwilligung"),
                   "review_status": item.get("review_status"),
-                  "organizer_link_status": item.get(
-                      "organizer_link_status"
-                  )
+                  "organizer_link_status": item.get("organizer_link_status")
               })
 
           save_json("qualitaetsbericht.json", {
@@ -595,7 +566,7 @@ jobs:
               "pruefungen": quality_report
           })
 
-          # Veröffentlichung nur mit ausdrücklicher Freigabe
+          # Veröffentlichung nur nach ausdrücklicher Freigabe
           approvals_data = load_json("freigaben.json", {"freigaben": []})
           approvals = (
               approvals_data.get("freigaben", [])
@@ -635,6 +606,8 @@ jobs:
                   and approval.get("keinAbonnement") is True
                   and approval.get("deutschland") is True
                   and value >= 50
+                  and item.get("total_prize_value_status")
+                      in ("vollstaendig_berechnet", "einzelpreis_menge_unbekannt")
                   and item.get("organizer_link_status") == "verifiziert"
                   and item.get("werbeeinwilligung") == "keine_pflicht"
                   and item.get("deadline")
