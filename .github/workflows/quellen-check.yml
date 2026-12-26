@@ -134,11 +134,12 @@ jobs:
               except ValueError:
                   return None
 
+          # KORRIGIERT: Keine ungültige Wortgrenze nach dem Eurozeichen.
           AMOUNT_PATTERN = (
               r"(?<![\w])"
               r"(\d{1,3}(?:\.\d{3})+|\d+)"
               r"(?:,(\d{1,2}))?"
-              r"\s*(€|EUR|Euro)\b?"
+              r"\s*(€|EUR\b|Euro\b)"
           )
 
           def extract_amounts(text):
@@ -269,8 +270,6 @@ jobs:
               if not section:
                   return [], None, None, "kein_preisabschnitt"
 
-              # Stückzahlen nur erkennen, wenn eine Zahl tatsächlich
-              # unmittelbar als Gewinnanzahl mit x oder × geschrieben ist.
               quantity_pattern = re.compile(
                   r"(?<![\w])"
                   r"(\d{1,3}(?:\.\d{3})*|\d+)"
@@ -390,13 +389,11 @@ jobs:
           def parse_date_match(raw):
               raw = raw.strip().replace(",", "").strip()
 
-              formats = (
+              for fmt in (
                   "%d.%m.%Y",
                   "%d/%m/%Y",
                   "%Y-%m-%d"
-              )
-
-              for fmt in formats:
+              ):
                   try:
                       return datetime.strptime(raw, fmt).date()
                   except ValueError:
@@ -470,7 +467,7 @@ jobs:
               if not dates:
                   return None
 
-              # Stärkste Regel: ausdrücklich genannter Teilnahmeschluss.
+              # Eindeutige Fristformulierungen zuerst prüfen.
               strong_patterns = [
                   r"teilnahmeschluss",
                   r"einsendeschluss",
@@ -508,7 +505,7 @@ jobs:
 
                   return None
 
-              # Zeitraum: "Teilnahme vom ... bis zum ..."
+              # Zeiträume wie "Teilnahme vom ... bis zum ..."
               range_patterns = [
                   r"teilnahme\s+vom",
                   r"teilnehmen\s+vom",
@@ -550,7 +547,6 @@ jobs:
 
                   return None
 
-              # Allgemeine Endformulierungen.
               general_patterns = [
                   r"teilnahme\s+bis",
                   r"teilnehmen\s+bis",
@@ -1318,6 +1314,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "GewinnPilot: Prüfparser Version 7"
+            git commit -m "GewinnPilot: Prüfparser Version 7 korrigiert"
             git push
           fi
