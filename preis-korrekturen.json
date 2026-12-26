@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-26T00:22:51.097503+00:00",
+  "erstellt": "2026-12-26T00:30:42.429506+00:00",
   "hinweis": "Automatisch ausgelesen, manuell zu kontrollieren.",
   "korrekturen": [
     {
@@ -738,17 +738,23 @@
     {
       "title": "wisotel Wintergewinnspiel: Aral-Tankgutscheine im Wert von 500 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70278-wisotel-wintergewinnspiel-aral-tankgutscheine-im-wert-von-500-euro-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 500.0,
+      "gesamtwert_euro": 1500.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 1500.0
+        }
+      ]
     },
     {
       "title": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne",
       "url": "https://www.12gewinn.de/gewinnspiel/67644-op-online-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "menge_oder_preis_unbekannt",
       "gewinnpositionen": []
     },
     {
@@ -2448,17 +2454,23 @@
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72352-argon-weihnachts-gewinnspiel-signierte-horbuch-cds-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 25.0,
+      "gesamtwert_euro": 50.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 25.0,
+          "subtotal_euro": 50.0
+        }
+      ]
     },
     {
       "title": "The Newchurch Summit Gewinnspiel: Wochenende für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64205-the-newchurch-summit-gewinnspiel-wochenende-fur-zwei-gewinnen",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
       "gewinnpositionen": []
     },
     {
@@ -2466,7 +2478,7 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68235-hitchecker-verlost-zweimal-das-notizbuch-mein-filmplaner",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "kein_preisabschnitt",
       "gewinnpositionen": []
     },
     {
@@ -2474,120 +2486,336 @@
       "url": "https://www.12gewinn.de/gewinnspiel/59412-meine-lieblinge-verlost-familienurlaub-im-familotel",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
       "gewinnpositionen": []
     },
     {
       "title": "ETO-Gewinnspiel: Balkonkraftwerk gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72930-eto-gewinnspiel-balkonkraftwerk-gewinnen",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 499.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 499.0,
+          "subtotal_euro": 499.0
+        }
+      ]
     },
     {
       "title": "Re:think München Adventskalender 2026 – Fairphone Smartphone gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70783-re-think-munchen-adventskalender",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 649.0,
+      "gesamtwert_euro": 1248.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 649.0,
+          "subtotal_euro": 649.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 249.0,
+          "subtotal_euro": 249.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 260.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 90.0
+        }
+      ]
     },
     {
       "title": "Staatsschauspiel Dresden Adventskalender: Theaterkarten und Theatercard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69577-staatsschauspiel-dresden-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "kein_preisabschnitt",
       "gewinnpositionen": []
     },
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 310.0,
+      "gesamtwert_euro": 445.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 310.0,
+          "subtotal_euro": 310.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 135.0
+        }
+      ]
     },
     {
       "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
       "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 139.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 139.0,
+          "subtotal_euro": 139.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 65.0,
+          "subtotal_euro": 65.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 2044.0,
+          "subtotal_euro": 2044.0
+        }
+      ]
     },
     {
       "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 250.0,
+      "gesamtwert_euro": 370.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 45.0
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 75.0
+        }
+      ]
     },
     {
       "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 459.0,
+      "gesamtwert_euro": 459.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 459.0,
+          "subtotal_euro": 459.0
+        }
+      ]
     },
     {
       "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 38.0,
+      "gesamtwert_euro": 114.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 38.0,
+          "subtotal_euro": 114.0
+        }
+      ]
     },
     {
       "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 125.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 125.0,
+          "subtotal_euro": 125.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 164.0,
+          "subtotal_euro": 164.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1100.0,
+          "subtotal_euro": 1100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 59.95,
+          "subtotal_euro": 59.95
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 79.99,
+          "subtotal_euro": 239.97
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 34.95,
+          "subtotal_euro": 34.95
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 99.0,
+          "subtotal_euro": 99.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 34.99,
+          "subtotal_euro": 34.99
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 132.0,
+          "subtotal_euro": 132.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 146.65,
+          "subtotal_euro": 146.65
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 76.3,
+          "subtotal_euro": 76.3
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 129.0,
+          "subtotal_euro": 129.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 149.9,
+          "subtotal_euro": 149.9
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 99.99,
+          "subtotal_euro": 99.99
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 110.0,
+          "subtotal_euro": 110.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 119.0,
+          "subtotal_euro": 119.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 495.0,
+          "subtotal_euro": 495.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 170.0,
+          "subtotal_euro": 170.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 130.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 109.0,
+          "subtotal_euro": 109.0
+        }
+      ]
     },
     {
       "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 100.0,
+      "gesamtwert_euro": 200.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 200.0
+        }
+      ]
     },
     {
       "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70065-tante-fanny-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
       "gewinnpositionen": []
     },
     {
       "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 170.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 170.0,
+          "subtotal_euro": 340.0
+        }
+      ]
     },
     {
       "title": "Messe Gewinnspielseite",
       "url": "https://www.proaurum.de/gewinnspiel/messe/",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "kein_preisabschnitt",
       "gewinnpositionen": []
     },
     {
       "title": "Gutschein",
       "url": "https://www.12gewinn.de/gewinnspiel/72613-eat-club-tchibo-gutschein-im-wert-von-100-euro-gewinnen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 100.0,
+      "gesamtwert_euro": 100.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        }
+      ]
     }
   ]
 }

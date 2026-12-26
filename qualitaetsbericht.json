@@ -1,12 +1,12 @@
 {
-  "erstellt": "2026-12-26T00:22:51.097503+00:00",
+  "erstellt": "2026-12-26T00:30:42.429506+00:00",
   "statistik": {
     "gesamt": 233,
-    "preis_ab_50": 97,
-    "preis_unter_50": 50,
-    "preis_unbekannt": 86,
+    "preis_ab_50": 108,
+    "preis_unter_50": 52,
+    "preis_unbekannt": 73,
     "werbung_pflicht": 20,
-    "manuelle_pruefung": 157
+    "manuelle_pruefung": 175
   },
   "pruefungen": [
     {
@@ -672,13 +672,13 @@
     {
       "title": "wisotel Wintergewinnspiel: Aral-Tankgutscheine im Wert von 500 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70278-wisotel-wintergewinnspiel-aral-tankgutscheine-im-wert-von-500-euro-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
+      "status": "preis_ab_50",
+      "preis_euro": 500.0,
+      "gesamtwert_euro": 1500.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne",
@@ -686,10 +686,10 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "menge_oder_preis_unbekannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
@@ -2377,13 +2377,13 @@
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72352-argon-weihnachts-gewinnspiel-signierte-horbuch-cds-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 25.0,
+      "gesamtwert_euro": 50.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "The Newchurch Summit Gewinnspiel: Wochenende für zwei gewinnen",
@@ -2391,10 +2391,10 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Hitchecker verlost zweimal das Notizbuch „Mein Filmplaner“",
@@ -2402,10 +2402,10 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "kein_preisabschnitt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "MEINE LIEBLINGE verlost Familienurlaub im Familotel",
@@ -2413,32 +2413,32 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "ETO-Gewinnspiel: Balkonkraftwerk gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72930-eto-gewinnspiel-balkonkraftwerk-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 499.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Re:think München Adventskalender 2026 – Fairphone Smartphone gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70783-re-think-munchen-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 649.0,
+      "gesamtwert_euro": 1248.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Staatsschauspiel Dresden Adventskalender: Theaterkarten und Theatercard gewinnen",
@@ -2446,87 +2446,87 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "kein_preisabschnitt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 310.0,
+      "gesamtwert_euro": 445.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
       "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 139.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 250.0,
+      "gesamtwert_euro": 370.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 459.0,
+      "gesamtwert_euro": 459.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 38.0,
+      "gesamtwert_euro": 114.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 125.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 100.0,
+      "gesamtwert_euro": 200.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
@@ -2534,21 +2534,21 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 170.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Messe Gewinnspielseite",
@@ -2556,21 +2556,21 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "preisstatus": "kein_preisabschnitt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kandidat_nicht_verifiziert"
     },
     {
       "title": "Gutschein",
       "url": "https://www.12gewinn.de/gewinnspiel/72613-eat-club-tchibo-gutschein-im-wert-von-100-euro-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 100.0,
+      "gesamtwert_euro": 100.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     }
   ]
 }
