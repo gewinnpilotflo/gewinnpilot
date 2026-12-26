@@ -36,7 +36,7 @@ jobs:
           from datetime import datetime, timezone, date
           from urllib.parse import urljoin, urlparse
 
-          PARSER_VERSION = 6
+          PARSER_VERSION = 7
           MAX_CHECKS_PER_RUN = 20
 
           HEADERS = {
@@ -89,7 +89,6 @@ jobs:
                   return None, None
 
           def clean_text(soup):
-              # Offensichtliche technische und werbliche Bereiche entfernen.
               for tag in soup([
                   "script", "style", "nav", "footer",
                   "header", "aside", "noscript", "iframe"
@@ -103,19 +102,21 @@ jobs:
               ]
 
               for tag in list(soup.find_all(True)):
-                  # WICHTIG: Bereits entfernte Elemente überspringen.
                   if getattr(tag, "attrs", None) is None:
                       continue
 
+                  classes = tag.get("class", [])
+                  if not isinstance(classes, list):
+                      classes = [str(classes)]
+
                   identifier = " ".join([
                       str(tag.get("id", "")),
-                      " ".join(tag.get("class", []))
+                      " ".join(str(x) for x in classes)
                   ]).lower()
 
                   if any(word in identifier for word in remove_patterns):
                       tag.decompose()
 
-              # Zeilenumbrüche erhalten.
               text = soup.get_text("\n", strip=True)
 
               lines = []
@@ -137,7 +138,7 @@ jobs:
               r"(?<![\w])"
               r"(\d{1,3}(?:\.\d{3})+|\d+)"
               r"(?:,(\d{1,2}))?"
-              r"\s*(€|EUR|Euro)"
+              r"\s*(€|EUR|Euro)\b?"
           )
 
           def extract_amounts(text):
@@ -157,7 +158,8 @@ jobs:
                       results.append({
                           "text": original,
                           "value": value,
-                          "position": match.start()
+                          "position": match.start(),
+                          "end": match.end()
                       })
 
               return results
@@ -218,23 +220,26 @@ jobs:
 
               return "\n".join(section_lines).strip()
 
+          VALUE_PHRASES = [
+              r"geschätzten wert von",
+              r"geschätztem wert von",
+              r"geschätzter wert von",
+              r"geschätzte(?:n|r)? wert",
+              r"im gesamtwert von",
+              r"gesamtwert von",
+              r"im wert von",
+              r"wert von",
+              r"über einen wert von",
+              r"gutschein über"
+          ]
+
           def select_item_value(segment):
               amounts = extract_amounts(segment)
 
               if not amounts:
                   return None, "kein_preis"
 
-              value_phrases = [
-                  r"geschätzten wert von",
-                  r"geschätztem wert von",
-                  r"geschätzter wert von",
-                  r"im gesamtwert von",
-                  r"gesamtwert von",
-                  r"im wert von",
-                  r"wert von"
-              ]
-
-              for phrase in value_phrases:
+              for phrase in VALUE_PHRASES:
                   matches = list(re.finditer(
                       phrase, segment, re.IGNORECASE
                   ))
@@ -248,7 +253,10 @@ jobs:
                       ]
 
                       if later_amounts:
-                          return later_amounts[0]["value"], "wertangabe"
+                          return (
+                              later_amounts[0]["value"],
+                              "wertangabe"
+                          )
 
               if len(amounts) == 1:
                   return amounts[0]["value"], "einzelbetrag"
@@ -261,8 +269,12 @@ jobs:
               if not section:
                   return [], None, None, "kein_preisabschnitt"
 
+              # Stückzahlen nur erkennen, wenn eine Zahl tatsächlich
+              # unmittelbar als Gewinnanzahl mit x oder × geschrieben ist.
               quantity_pattern = re.compile(
-                  r"(?<![\w])(\d{1,3}(?:\.\d{3})*|\d+)\s*[x×]\s*",
+                  r"(?<![\w])"
+                  r"(\d{1,3}(?:\.\d{3})*|\d+)"
+                  r"\s*[x×]\s*",
                   re.IGNORECASE
               )
 
@@ -375,12 +387,54 @@ jobs:
 
               return "unklar"
 
+          def parse_date_match(raw):
+              raw = raw.strip().replace(",", "").strip()
+
+              formats = (
+                  "%d.%m.%Y",
+                  "%d/%m/%Y",
+                  "%Y-%m-%d"
+              )
+
+              for fmt in formats:
+                  try:
+                      return datetime.strptime(raw, fmt).date()
+                  except ValueError:
+                      pass
+
+              month_match = re.match(
+                  r"(\d{1,2})\.?\s*"
+                  r"([A-Za-zÄÖÜäöüß]+)\s+(\d{4})",
+                  raw,
+                  re.IGNORECASE
+              )
+
+              if month_match:
+                  day = int(month_match.group(1))
+                  month_name = (
+                      month_match.group(2).lower()
+                      .replace("ä", "ae")
+                  )
+                  year = int(month_match.group(3))
+                  month = MONTHS.get(month_name)
+
+                  if month:
+                      try:
+                          return date(year, month, day)
+                      except ValueError:
+                          pass
+
+              return None
+
           def find_dates(text):
               patterns = [
                   r"\b\d{1,2}\.\d{1,2}\.\d{4}\b",
                   r"\b\d{1,2}/\d{1,2}/\d{4}\b",
                   r"\b\d{4}-\d{2}-\d{2}\b",
-                  r"\b\d{1,2}\.\s*[A-Za-zÄÖÜäöüß]+\s+\d{4}\b"
+                  r"\b\d{1,2}\.?\s*"
+                  r"(?:Januar|Februar|März|Maerz|April|Mai|Juni|"
+                  r"Juli|August|September|Oktober|November|Dezember)"
+                  r"\s+\d{4}\b"
               ]
 
               results = []
@@ -390,104 +444,150 @@ jobs:
                       pattern, text, re.IGNORECASE
                   ):
                       raw = match.group(0).strip()
-                      parsed = None
-
-                      for fmt in (
-                          "%d.%m.%Y",
-                          "%d/%m/%Y",
-                          "%Y-%m-%d"
-                      ):
-                          try:
-                              parsed = datetime.strptime(
-                                  raw, fmt
-                              ).date()
-                              break
-                          except ValueError:
-                              pass
-
-                      if parsed is None:
-                          month_match = re.match(
-                              r"(\d{1,2})\.\s*"
-                              r"([A-Za-zÄÖÜäöüß]+)\s+(\d{4})",
-                              raw,
-                              re.IGNORECASE
-                          )
-
-                          if month_match:
-                              day = int(month_match.group(1))
-                              month_name = (
-                                  month_match.group(2).lower()
-                                  .replace("ä", "ae")
-                              )
-                              year = int(month_match.group(3))
-                              month = MONTHS.get(month_name)
-
-                              if month:
-                                  try:
-                                      parsed = date(year, month, day)
-                                  except ValueError:
-                                      pass
+                      parsed = parse_date_match(raw)
 
                       if parsed:
                           results.append({
                               "raw": raw,
                               "date": parsed,
-                              "position": match.start()
+                              "position": match.start(),
+                              "end": match.end()
                           })
 
+              unique = {}
+              for item in results:
+                  key = (item["date"], item["position"])
+                  unique[key] = item
+
               return sorted(
-                  results, key=lambda item: item["position"]
+                  unique.values(),
+                  key=lambda item: item["position"]
               )
 
           def extract_deadline(text):
-              terms = [
+              dates = find_dates(text)
+
+              if not dates:
+                  return None
+
+              # Stärkste Regel: ausdrücklich genannter Teilnahmeschluss.
+              strong_patterns = [
                   r"teilnahmeschluss",
                   r"einsendeschluss",
-                  r"teilnahme\s+bis",
-                  r"teilnehmen\s+bis",
-                  r"endet\s+am",
-                  r"end(?:et|e)\s+am",
-                  r"gewinnspiel\s+endet",
-                  r"teilnahmefrist\s+endet",
                   r"letzter\s+teilnahmetag",
+                  r"teilnahmefrist\s+endet",
+                  r"gewinnspiel\s+endet\s+am",
                   r"teilnahme\s+endet\s+am"
               ]
 
-              dates = find_dates(text)
-              candidates = []
+              strong_candidates = []
 
-              for term in terms:
+              for pattern in strong_patterns:
                   for match in re.finditer(
-                      term, text, re.IGNORECASE
+                      pattern, text, re.IGNORECASE
                   ):
-                      start = max(0, match.start() - 45)
-                      end = min(len(text), match.end() + 180)
-
-                      context_dates = [
+                      nearby = [
                           item for item in dates
-                          if start <= item["position"] <= end
+                          if match.end() <= item["position"]
+                          <= match.end() + 180
                       ]
 
-                      if context_dates:
-                          nearest = min(
-                              context_dates,
-                              key=lambda item: abs(
-                                  item["position"] - match.start()
-                              )
-                          )
-                          candidates.append(nearest)
+                      if nearby:
+                          strong_candidates.append(min(
+                              nearby,
+                              key=lambda item: item["position"]
+                          ))
 
-              if not candidates:
+              if strong_candidates:
+                  unique = {
+                      item["date"] for item in strong_candidates
+                  }
+
+                  if len(unique) == 1:
+                      return next(iter(unique)).strftime("%d.%m.%Y")
+
                   return None
 
-              unique_dates = {
-                  item["date"] for item in candidates
-              }
+              # Zeitraum: "Teilnahme vom ... bis zum ..."
+              range_patterns = [
+                  r"teilnahme\s+vom",
+                  r"teilnehmen\s+vom",
+                  r"aktion\s+vom",
+                  r"gewinnspiel\s+vom",
+                  r"läuft\s+vom"
+              ]
 
-              if len(unique_dates) != 1:
+              range_candidates = []
+
+              for pattern in range_patterns:
+                  for match in re.finditer(
+                      pattern, text, re.IGNORECASE
+                  ):
+                      window_end = min(
+                          len(text), match.end() + 220
+                      )
+
+                      local_dates = [
+                          item for item in dates
+                          if match.end() <= item["position"] < window_end
+                      ]
+
+                      window = text[match.start():window_end]
+
+                      if (
+                          len(local_dates) >= 2
+                          and re.search(r"\bbis\b", window, re.IGNORECASE)
+                      ):
+                          range_candidates.append(local_dates[-1])
+
+              if range_candidates:
+                  unique = {
+                      item["date"] for item in range_candidates
+                  }
+
+                  if len(unique) == 1:
+                      return next(iter(unique)).strftime("%d.%m.%Y")
+
                   return None
 
-              return candidates[0]["date"].strftime("%d.%m.%Y")
+              # Allgemeine Endformulierungen.
+              general_patterns = [
+                  r"teilnahme\s+bis",
+                  r"teilnehmen\s+bis",
+                  r"endet\s+am",
+                  r"ende\s+am",
+                  r"bis\s+einschließlich",
+                  r"bis\s+einschliesslich",
+                  r"bis\s+zum"
+              ]
+
+              candidates = []
+
+              for pattern in general_patterns:
+                  for match in re.finditer(
+                      pattern, text, re.IGNORECASE
+                  ):
+                      nearby = [
+                          item for item in dates
+                          if match.end() <= item["position"]
+                          <= match.end() + 140
+                      ]
+
+                      if nearby:
+                          candidates.append(min(
+                              nearby,
+                              key=lambda item: item["position"]
+                          ))
+
+              if candidates:
+                  unique = {
+                      item["date"] for item in candidates
+                  }
+
+                  if len(unique) == 1:
+                      return next(iter(unique)).strftime("%d.%m.%Y")
+
+              return None
 
           def deadline_status(deadline):
               if not deadline:
@@ -908,7 +1008,8 @@ jobs:
                   "| Archiviert:", archived,
                   "| Einzelpreise >= 50:",
                   item["all_individual_prizes_at_least_50"],
-                  "| Frist:", item["deadline_status"],
+                  "| Frist:", item["deadline"],
+                  "| Friststatus:", item["deadline_status"],
                   "| Gebiet:", item["teilnahmegebiet_status"],
                   "| Werbung:", consent
               )
@@ -961,8 +1062,8 @@ jobs:
 
           statistics = {
               "gesamt": 0,
-              "mit_parser_version_6_geprueft": 0,
-              "noch_nicht_mit_version_6_geprueft": 0,
+              "mit_parser_version_7_geprueft": 0,
+              "noch_nicht_mit_version_7_geprueft": 0,
               "alle_einzelpreise_ab_50": 0,
               "mindestens_ein_einzelpreis_unter_50": 0,
               "preis_unbekannt": 0,
@@ -990,16 +1091,16 @@ jobs:
               )
 
               if current:
-                  statistics["mit_parser_version_6_geprueft"] += 1
+                  statistics["mit_parser_version_7_geprueft"] += 1
               else:
                   statistics[
-                      "noch_nicht_mit_version_6_geprueft"
+                      "noch_nicht_mit_version_7_geprueft"
                   ] += 1
 
                   quality_report.append({
                       "title": item.get("title"),
                       "url": item.get("url"),
-                      "pruefstatus": "version_6_ausstehend",
+                      "pruefstatus": "version_7_ausstehend",
                       "bisherige_parser_version": item.get(
                           "parser_version"
                       )
@@ -1064,7 +1165,7 @@ jobs:
                   "title": item.get("title"),
                   "url": item.get("url"),
                   "final_url": item.get("final_url"),
-                  "pruefstatus": "version_6_geprueft",
+                  "pruefstatus": "version_7_geprueft",
                   "status": status,
                   "preis_euro": item.get("prize_value_euro"),
                   "gesamtwert_euro": item.get(
@@ -1196,11 +1297,11 @@ jobs:
 
           print("Gesamtprüfung abgeschlossen.")
           print("Fundstellen:", len(entries))
-          print("Version 6 geprüft:", statistics[
-              "mit_parser_version_6_geprueft"
+          print("Version 7 geprüft:", statistics[
+              "mit_parser_version_7_geprueft"
           ])
-          print("Version 6 noch ausstehend:", statistics[
-              "noch_nicht_mit_version_6_geprueft"
+          print("Version 7 noch ausstehend:", statistics[
+              "noch_nicht_mit_version_7_geprueft"
           ])
           print("Archivierte Einträge:", statistics["archiviert"])
           print("Veröffentlichte Gewinnspiele:", len(published))
@@ -1217,6 +1318,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "GewinnPilot: Prüfparser Version 6"
+            git commit -m "GewinnPilot: Prüfparser Version 7"
             git push
           fi
