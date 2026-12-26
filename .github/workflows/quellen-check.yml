@@ -1,5 +1,5 @@
 
-name: GewinnPilot Quellencheck
+name: GewinnPilot Gesamtprüfung
 
 on:
   workflow_dispatch:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  quellen-check:
+  gewinnpilot:
     runs-on: ubuntu-latest
 
     steps:
@@ -25,12 +25,13 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install requests beautifulsoup4
 
-      - name: Gewinnspiele sammeln und prüfen
+      - name: Suchen, prüfen und Berichte erstellen
         run: |
           cat > quellen_check.py <<'PY'
           import json
           import re
           import requests
+          from pathlib import Path
           from bs4 import BeautifulSoup
           from datetime import datetime, timezone
           from urllib.parse import urljoin, urlparse
@@ -39,16 +40,21 @@ jobs:
               "User-Agent": "Mozilla/5.0 (compatible; GewinnPilot/1.0)"
           }
 
+          NOW = datetime.now(timezone.utc).isoformat()
+
           def load_json(path, default):
               try:
-                  with open(path, "r", encoding="utf-8") as f:
-                      return json.load(f)
+                  return json.loads(
+                      Path(path).read_text(encoding="utf-8")
+                  )
               except Exception:
                   return default
 
           def save_json(path, data):
-              with open(path, "w", encoding="utf-8") as f:
-                  json.dump(data, f, ensure_ascii=False, indent=2)
+              Path(path).write_text(
+                  json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                  encoding="utf-8"
+              )
 
           def get_page(url):
               try:
@@ -57,8 +63,8 @@ jobs:
                   )
                   response.raise_for_status()
                   return response.text
-              except Exception as e:
-                  print("Abruf fehlgeschlagen:", url, str(e))
+              except Exception as error:
+                  print("Abruf fehlgeschlagen:", url, str(error))
                   return None
 
           def clean_text(soup):
@@ -131,7 +137,6 @@ jobs:
                   text,
                   re.IGNORECASE
               )
-
               return match.group(1).strip() if match else ""
 
           def extract_prizes(text):
@@ -190,8 +195,7 @@ jobs:
 
               if complete and len(items) == len(starts):
                   total = round(
-                      sum(item["subtotal_euro"] for item in items),
-                      2
+                      sum(item["subtotal_euro"] for item in items), 2
                   )
                   status = "vollstaendig_berechnet"
               else:
@@ -218,6 +222,8 @@ jobs:
                   if re.search(pattern, text, re.IGNORECASE):
                       return "pflicht"
 
+              # Keine erkannte Werbepflicht ist kein Beweis,
+              # dass keine Werbeeinwilligung erforderlich ist.
               return "unklar"
 
           def extract_deadline(text):
@@ -236,15 +242,37 @@ jobs:
 
               return None
 
+          def valid_detail_url(url, source_url):
+              parsed = urlparse(url)
+              source_host = urlparse(source_url).netloc.lower()
+              host = parsed.netloc.lower()
+
+              if parsed.scheme != "https" or host != source_host:
+                  return False
+
+              if host in ("12gewinn.de", "www.12gewinn.de"):
+                  return bool(re.match(
+                      r"^/gewinnspiel/\d+-[a-z0-9-]+/?$",
+                      parsed.path,
+                      re.IGNORECASE
+                  ))
+
+              return "/gewinnspiel/" in parsed.path.lower()
+
           def find_organizer_links(soup, page_url):
               candidates = []
-
               keywords = [
                   "zum gewinnspiel",
                   "jetzt teilnehmen",
                   "teilnahmebedingungen",
                   "veranstalter",
                   "hier teilnehmen"
+              ]
+
+              excluded_domains = [
+                  "facebook.com", "instagram.com",
+                  "youtube.com", "tiktok.com",
+                  "12gewinn.de"
               ]
 
               for link in soup.find_all("a", href=True):
@@ -256,18 +284,16 @@ jobs:
 
                   domain = urlparse(href).netloc.lower()
 
-                  if any(x in domain for x in [
-                      "facebook.com", "instagram.com",
-                      "youtube.com", "tiktok.com",
-                      "12gewinn.de"
-                  ]):
+                  if any(x in domain for x in excluded_domains):
                       continue
 
-                  context = (
-                      label + " " +
-                      link.parent.get_text(" ", strip=True)
-                      if link.parent else label
-                  ).lower()
+                  context = label
+                  if link.parent:
+                      context += " " + link.parent.get_text(
+                          " ", strip=True
+                      )
+
+                  context = context.lower()
 
                   score = sum(
                       2 for keyword in keywords
@@ -286,27 +312,45 @@ jobs:
                   reverse=True
               )
 
-              return candidates[:5]
+              # Doppelte URLs entfernen
+              unique = []
+              seen = set()
 
+              for candidate in candidates:
+                  if candidate["url"] not in seen:
+                      unique.append(candidate)
+                      seen.add(candidate["url"])
+
+              return unique[:5]
+
+          # Bestehende Daten laden und erhalten
           database = load_json(
               "fundstellen.json",
               {"fundstellen": []}
           )
 
-          if not isinstance(database.get("fundstellen"), list):
-              database["fundstellen"] = []
+          if isinstance(database, list):
+              entries = database
+              database_is_list = True
+          elif isinstance(database, dict):
+              entries = database.get("fundstellen", [])
+              database_is_list = False
+          else:
+              raise SystemExit("Unbekanntes Format in fundstellen.json")
 
-          entries = database["fundstellen"]
-          known_urls = {item.get("url") for item in entries}
+          if not isinstance(entries, list):
+              raise SystemExit("fundstellen muss eine Liste sein.")
 
-          sources = load_json(
-              "quellen.json",
-              {"quellen": []}
-          )
+          known_urls = {
+              item.get("url") for item in entries
+              if isinstance(item, dict)
+          }
 
+          sources = load_json("quellen.json", {"quellen": []})
+
+          # Neue Gewinnspielseiten sammeln
           for source in sources.get("quellen", []):
               source_url = source.get("url")
-
               if not source_url:
                   continue
 
@@ -319,40 +363,45 @@ jobs:
               for link in soup.find_all("a", href=True):
                   href = urljoin(source_url, link["href"])
 
-                  if "/gewinnspiel/" not in href:
-                      continue
-
-                  if urlparse(href).netloc != urlparse(
-                      source_url
-                  ).netloc:
+                  if not valid_detail_url(href, source_url):
                       continue
 
                   if href in known_urls:
                       continue
 
-                  title = link.get_text(" ", strip=True)
-                  if not title:
-                      title = link.get("title", "")
+                  title = (
+                      link.get_text(" ", strip=True)
+                      or link.get("title", "")
+                  ).strip()
+
+                  if not title or len(title) < 8:
+                      continue
+
+                  if any(term in title.lower() for term in [
+                      "springen", "social media", "newsroom",
+                      "hauptinhalt", "zur suche"
+                  ]):
+                      continue
 
                   entries.append({
                       "title": title,
                       "url": href,
                       "source": source.get("name", ""),
                       "status": "ungeprueft",
-                      "detail_checked": False
+                      "detail_checked": False,
+                      "detail_check_attempts": 0
                   })
 
                   known_urls.add(href)
                   print("Neue Fundstelle:", title)
 
-          # Problemfälle zuerst:
-          # 1. Noch nie geprüft
-          # 2. Fehlender Preis
-          # 3. Verdächtig niedriger Hauptpreis
-          # 4. Danach älteste Prüfung
+          # Faire Prüf-Reihenfolge:
+          # neue Seiten zuerst, dann fehlende Preise,
+          # dann verdächtig kleine Werte mit begrenzten Wiederholungen.
           def priority(item):
-              value = item.get("prize_value_euro")
+              attempts = int(item.get("detail_check_attempts", 0))
 
+              value = item.get("prize_value_euro")
               try:
                   value = float(value)
               except (TypeError, ValueError):
@@ -360,9 +409,9 @@ jobs:
 
               if not item.get("detail_checked"):
                   group = 0
-              elif value is None:
+              elif value is None and attempts < 3:
                   group = 1
-              elif value < 50:
+              elif value is not None and value < 10 and attempts < 2:
                   group = 2
               else:
                   group = 3
@@ -381,11 +430,12 @@ jobs:
 
               print("Prüfe:", url)
 
-              html = get_page(url)
-
-              item["last_checked_at"] = (
-                  datetime.now(timezone.utc).isoformat()
+              item["detail_check_attempts"] = (
+                  int(item.get("detail_check_attempts", 0)) + 1
               )
+
+              html = get_page(url)
+              item["last_checked_at"] = NOW
 
               if not html:
                   item["detail_checked"] = False
@@ -396,9 +446,7 @@ jobs:
 
               title_tag = soup.find("title")
               if title_tag:
-                  item["detail_title"] = (
-                      title_tag.get_text(strip=True)
-                  )
+                  item["detail_title"] = title_tag.get_text(strip=True)
 
               text = clean_text(soup)
               item["detail_text"] = text[:12000]
@@ -413,22 +461,15 @@ jobs:
               )
 
               item["prize_items"] = prize_items
-
               item["prize_values_euro"] = [
-                  prize["unit_value_euro"]
-                  for prize in prize_items
+                  prize["unit_value_euro"] for prize in prize_items
               ]
-
               item["primary_prize_value"] = (
-                  str(main_value)
-                  if main_value is not None
-                  else None
+                  main_value if main_value is not None else None
               )
-
               item["prize_value_euro"] = main_value
               item["total_prize_value_euro"] = total_value
               item["total_prize_value_status"] = total_status
-
               item["prize_item_count"] = (
                   sum(p["quantity"] for p in prize_items)
                   if prize_items else None
@@ -440,9 +481,7 @@ jobs:
               item["werbeeinwilligung"] = consent
 
               if consent == "pflicht":
-                  item["review_status"] = (
-                      "ausgeschlossen_werbung"
-                  )
+                  item["review_status"] = "ausgeschlossen_werbung"
               else:
                   item["review_status"] = "manuell_pruefen"
 
@@ -456,35 +495,192 @@ jobs:
                   )
               else:
                   item["organizer_url"] = None
-                  item["organizer_link_status"] = (
-                      "kein_link_gefunden"
-                  )
+                  item["organizer_link_status"] = "kein_link_gefunden"
 
               item["detail_checked"] = True
 
               print(
-                  "Ergebnis:",
-                  item.get("title"),
-                  "Hauptpreis:",
-                  item.get("prize_value_euro"),
-                  "Gesamt:",
-                  item.get("total_prize_value_euro"),
-                  "Werbung:",
-                  consent
+                  "Ergebnis:", item.get("title"),
+                  "| Hauptpreis:", main_value,
+                  "| Gesamt:", total_value,
+                  "| Werbung:", consent
               )
 
-          save_json("fundstellen.json", {"fundstellen": entries})
-          print("Prüfung abgeschlossen.")
+          # Original-Fundstellen speichern
+          if database_is_list:
+              save_json("fundstellen.json", entries)
+          else:
+              database["fundstellen"] = entries
+              save_json("fundstellen.json", database)
+
+          # Separater Preisbericht
+          price_report = []
+
+          for item in entries:
+              if not isinstance(item, dict):
+                  continue
+
+              if item.get("prize_items"):
+                  price_report.append({
+                      "title": item.get("title"),
+                      "url": item.get("url"),
+                      "hauptpreis_euro": item.get("prize_value_euro"),
+                      "gesamtwert_euro": item.get(
+                          "total_prize_value_euro"
+                      ),
+                      "status": item.get("total_prize_value_status"),
+                      "gewinnpositionen": item.get("prize_items", [])
+                  })
+
+          save_json("preis-korrekturen.json", {
+              "erstellt": NOW,
+              "hinweis": "Automatisch ausgelesen, manuell zu kontrollieren.",
+              "korrekturen": price_report
+          })
+
+          # Separater Qualitätsbericht
+          quality_report = []
+          statistics = {
+              "gesamt": 0,
+              "preis_ab_50": 0,
+              "preis_unter_50": 0,
+              "preis_unbekannt": 0,
+              "werbung_pflicht": 0,
+              "manuelle_pruefung": 0
+          }
+
+          for item in entries:
+              if not isinstance(item, dict):
+                  continue
+
+              statistics["gesamt"] += 1
+              value = item.get("prize_value_euro")
+
+              try:
+                  value = float(value)
+              except (TypeError, ValueError):
+                  value = None
+
+              if value is None:
+                  status = "preis_unbekannt"
+                  statistics["preis_unbekannt"] += 1
+              elif value < 50:
+                  status = "preis_unter_50"
+                  statistics["preis_unter_50"] += 1
+              else:
+                  status = "preis_ab_50"
+                  statistics["preis_ab_50"] += 1
+
+              if item.get("werbeeinwilligung") == "pflicht":
+                  statistics["werbung_pflicht"] += 1
+
+              if item.get("review_status") == "manuell_pruefen":
+                  statistics["manuelle_pruefung"] += 1
+
+              quality_report.append({
+                  "title": item.get("title"),
+                  "url": item.get("url"),
+                  "status": status,
+                  "preis_euro": value,
+                  "werbeeinwilligung": item.get("werbeeinwilligung"),
+                  "review_status": item.get("review_status"),
+                  "organizer_link_status": item.get(
+                      "organizer_link_status"
+                  )
+              })
+
+          save_json("qualitaetsbericht.json", {
+              "erstellt": NOW,
+              "statistik": statistics,
+              "pruefungen": quality_report
+          })
+
+          # Veröffentlichung nur mit ausdrücklicher Freigabe
+          approvals_data = load_json("freigaben.json", {"freigaben": []})
+          approvals = (
+              approvals_data.get("freigaben", [])
+              if isinstance(approvals_data, dict) else []
+          )
+
+          by_url = {
+              item.get("url"): item
+              for item in entries
+              if isinstance(item, dict) and item.get("url")
+          }
+
+          published = []
+
+          for approval in approvals:
+              if not isinstance(approval, dict):
+                  continue
+
+              item = by_url.get(approval.get("url"))
+              if not item:
+                  continue
+
+              try:
+                  value = float(item.get("prize_value_euro"))
+              except (TypeError, ValueError):
+                  continue
+
+              organizer_url = item.get("organizer_url") or ""
+
+              checks = (
+                  approval.get("freigegeben") is True
+                  and approval.get("bedingungenGeprueft") is True
+                  and approval.get("veranstalterGeprueft") is True
+                  and approval.get("keineWerbeeinwilligung") is True
+                  and approval.get("keinNewsletter") is True
+                  and approval.get("keineVerstecktenKosten") is True
+                  and approval.get("keinAbonnement") is True
+                  and approval.get("deutschland") is True
+                  and value >= 50
+                  and item.get("organizer_link_status") == "verifiziert"
+                  and item.get("werbeeinwilligung") == "keine_pflicht"
+                  and item.get("deadline")
+                  and organizer_url.startswith("https://")
+                  and organizer_url == approval.get("veranstalterUrl")
+              )
+
+              if not checks:
+                  continue
+
+              published.append({
+                  "title": item.get("title", ""),
+                  "url": organizer_url,
+                  "status": "geprüft",
+                  "value": value,
+                  "category": item.get("category", "Sonstiges"),
+                  "germany": True,
+                  "noNewsletter": True,
+                  "noHiddenCosts": True,
+                  "noSubscription": True,
+                  "conditionsVerified": True,
+                  "organizerVerified": True,
+                  "deadline": item["deadline"]
+              })
+
+          save_json("gewinnspiele.json", {
+              "gewinnspiele": published
+          })
+
+          print("Gesamtprüfung abgeschlossen.")
+          print("Fundstellen:", len(entries))
+          print("Preisberichte:", len(price_report))
+          print("Veröffentlichte Gewinnspiele:", len(published))
+          print("Statistik:", statistics)
           PY
 
           python quellen_check.py
 
-      - name: Änderungen speichern
+      - name: Alle Ergebnisse speichern
         run: |
           git config user.name "GewinnPilot Bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add fundstellen.json
-          git diff --cached --quiet || (
-            git commit -m "Gewinnspiel-Fundstellen aktualisiert"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fundstellen.json preis-korrekturen.json qualitaetsbericht.json gewinnspiele.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "GewinnPilot: Suche und Prüfungen aktualisieren"
             git push
-          )
+          fi
