@@ -1,0 +1,41 @@
+name: Filter Fundstellen
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  filter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run filter_fundstellen.py
+        run: |
+          python filter_fundstellen.py \
+            --fundstellen fundstellen.json \
+            --quellen quellen.json \
+            --output fundstellen_bereinigt.json \
+            --ref-date "$(date -u +%F)"
+
+      - name: Commit updated fundstellen_bereinigt.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fundstellen_bereinigt.json
+          if git diff --staged --quiet; then
+            echo "Keine Änderungen an fundstellen_bereinigt.json"
+          else
+            git commit -m "chore: update fundstellen_bereinigt.json"
+            git push
+          fi
