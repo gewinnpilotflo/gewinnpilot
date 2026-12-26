@@ -5243,140 +5243,889 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71924-radio3-verlost-die-cd-winter-tales-vom-rias-kammerchor",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor | 12Gewinn",
+      "detail_text": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn CD 1x 1 CD „Winter Tales – The Britten Christmas Album“ mit Benjamin Britten-Werken, RIAS Kammerchor Berlin, Staats- und Domchor Berlin, Leitung Justin Doyle (Deutsche Grammophon) mit geschätztem Wert von 24,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von radio3. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "24,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 24.0,
+          "subtotal_euro": 24.0
+        }
+      ],
+      "prize_values_euro": [
+        24.0
+      ],
+      "primary_prize_value": 24.0,
+      "prize_value_euro": 24.0,
+      "total_prize_value_euro": 24.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
       "url": "https://www.12gewinn.de/gewinnspiel/65016-citti-markt-verlost-reise-nach-irland-nintendo-switch-2-und-mehr",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2… | 12Gewinn",
+      "detail_text": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x 8-tägige Autoreise „Genussvolles Irland“ für 2 Personen (exkl. Flug und Mietwagen) im Wert von 2258,00€ 3x Nintendo Switch 2 inklusive Spiel im Wert von 549,00€ 1x Caso Pizzaofen Pizza Chef 430° im Wert von 219,00€ 2x Logenkarte für „Romance the Show“ am 12.02.2027 in Grömitz 3x Gruppen-Eintrittskarten-Paket für 10 Personen im Mediendom Kiel im Wert von 110,00€ 4x Theaterkarte für „Michel aus Lönneberga“ im Schuppen 6, Lübeck (4 Karten pro Gewinner, 04.12.–27.12.2026) 2x Freikarte für eine Stadtführung der Flensburger Gästeführer (Hafen/Altstadt) im Wert von 14,00€ 9x JBL-Box im Wert von 125,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von CITTI Markt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "2258,00",
+        "549,00",
+        "219,00",
+        "110,00",
+        "14,00",
+        "125,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 2258.0,
+          "subtotal_euro": 2258.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 549.0,
+          "subtotal_euro": 1647.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 219.0,
+          "subtotal_euro": 219.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 110.0,
+          "subtotal_euro": 330.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 14.0,
+          "subtotal_euro": 28.0
+        },
+        {
+          "quantity": 9,
+          "unit_value_euro": 125.0,
+          "subtotal_euro": 1125.0
+        }
+      ],
+      "prize_values_euro": [
+        2258.0,
+        549.0,
+        219.0,
+        110.0,
+        14.0,
+        125.0
+      ],
+      "primary_prize_value": 2258.0,
+      "prize_value_euro": 2258.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 19,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72875-myself-honor-watch-6-pro-smartwatch-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen | 12Gewinn",
+      "detail_text": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Smartwatch 1x HONOR Watch 6 Pro Smartwatch im Wert von 250,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MySelf. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme je Person möglich × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "250,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        }
+      ],
+      "prize_values_euro": [
+        250.0
+      ],
+      "primary_prize_value": 250.0,
+      "prize_value_euro": 250.0,
+      "total_prize_value_euro": 250.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein Hagnau",
       "url": "https://www.12gewinn.de/gewinnspiel/72543-essen-trinken-gewinnspiel-weinpaket-vom-winzerverein-hagnau",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein… | 12Gewinn",
+      "detail_text": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Weinpaket 3x Hagnauer Probierpaket mit 6 Produkten à 0,75 l (5 Weine: Müller-Thurgau, Grauburgunder, zwei Spätburgunder, Kerner; plus 1 Rivaner Sekt) mit geschätztem Wert von 49,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Essen & Trinken. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je E-Mail-Adresse Zeitaufwand: ca. 3 Minuten. Teilnahme nur mit Werbeeinwilligung möglich. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "49,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 49.0,
+          "subtotal_euro": 147.0
+        }
+      ],
+      "prize_values_euro": [
+        49.0
+      ],
+      "primary_prize_value": 49.0,
+      "prize_value_euro": 49.0,
+      "total_prize_value_euro": 147.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "deadline": null,
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71970-ndr-buttenwarder-quiz-hoodies-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "NDR Büttenwarder-Quiz: Hoodies gewinnen | 12Gewinn",
+      "detail_text": "NDR Büttenwarder-Quiz: Hoodies gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Hoodie 2x Büttenwarder-Hoodie inkl. Autogrammkarten mit geschätztem Wert von 40,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von NDR. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 5 Minuten. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "40,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 80.0
+        }
+      ],
+      "prize_values_euro": [
+        40.0
+      ],
+      "primary_prize_value": 40.0,
+      "prize_value_euro": 40.0,
+      "total_prize_value_euro": 80.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 2,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Daily Media Adventskalender 2026: Videospiele und Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69700-daily-media-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Daily Media Adventskalender 2026: Videospiele und… | 12Gewinn",
+      "detail_text": "Daily Media Adventskalender 2026: Videospiele und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Videogame 1x Bluey's Quest for The Gold Pen, Videospiel für PlayStation 5, physische Edition im Wert von 49,99€ 1x Bubsy 4D – Pawsome Edition, Videospiel für Nintendo Switch 2 mit Poster, Handbuch und Artbook im Wert von 49,99€ 1x 1923 Cotton Club, Brettspiel von Biberstein Spiele 1x 1998 ISS, Brettspiel von Biberstein Spiele Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Daily Media. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Türchen, Teilnahme an mehreren Türchen möglich × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "49,99",
+        "49,99"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 49.99,
+          "subtotal_euro": 49.99
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 49.99,
+          "subtotal_euro": 49.99
+        }
+      ],
+      "prize_values_euro": [
+        49.99,
+        49.99
+      ],
+      "primary_prize_value": 49.99,
+      "prize_value_euro": 49.99,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 2,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/69943-adac-verlost-tickets-fur-den-hallen-trial-ingolstadt-2027",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027 | 12Gewinn",
+      "detail_text": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027 | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tickets 5x 2 Tickets für den ADAC Hallen-Trial Ingolstadt am 23.01.2027 in der Saturn Arena (Samstagnachmittag), Ticketwert je 42,85 EUR im Wert von 85,70€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von ADAC. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "42,85",
+        "85,70"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 42.85,
+          "subtotal_euro": 214.25
+        }
+      ],
+      "prize_values_euro": [
+        42.85
+      ],
+      "primary_prize_value": 42.85,
+      "prize_value_euro": 42.85,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 5,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger und Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69025-agravis-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger… | 12Gewinn",
+      "detail_text": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gasgrill 1x Gasgrill Napoleon TravelQ TQ285X mit klappbarem Wagen (Hauptpreis Woche 3) 1x Elektro-Hochdruckreiniger Stihl RE 90 (Preis Woche 1) 1x Zwei Tickets für die Grüne Woche Berlin (Preis Woche 4, für 2 Personen) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von AGRAVIS. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich eine Frage; je Adventswoche Teilnahme bis Samstag 23:59 Uhr × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtung in Emden gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68492-nordseekrimiwelt-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtun… | 12Gewinn",
+      "detail_text": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtun… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x 2 Übernachtungen für 2 Personen in der Ferienwohnung Fewo + Zimmer Bruns in Emden, inklusive Wäschepaket, Endreinigung und Übernachtungssteuer im Wert von 250,00€ 1x Namenspatenschaft: eigener Vorname als Figur im 4. Band der Jantje-Janßen-Reihe 1x Amazon-Gutschein im Wert von 25,00€ 4x E-Book aus der Jantje-Janßen-Krimireihe nach Wahl Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Nordseekrimiwelt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen, maximal 24 Lose × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "250,00",
+        "25,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 25.0,
+          "subtotal_euro": 25.0
+        }
+      ],
+      "prize_values_euro": [
+        250.0,
+        25.0
+      ],
+      "primary_prize_value": 250.0,
+      "prize_value_euro": 250.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 2,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Krone verlost Tickets für das Galakonzert zum Neujahr im Musikverein",
       "url": "https://www.12gewinn.de/gewinnspiel/72546-krone-verlost-tickets-fur-das-galakonzert-zum-neujahr-im-musikverein",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Krone verlost Tickets für das Galakonzert zum Neujahr im… | 12Gewinn",
+      "detail_text": "Krone verlost Tickets für das Galakonzert zum Neujahr im… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn VIP-Tickets 2x 2 VIP-Tickets für das Galakonzert zum Neujahr im Wiener Musikverein inklusive Empfang mit geschätztem Wert von 200,00€ 6x 2 Konzerttickets für das Galakonzert zum Neujahr im Wiener Musikverein mit geschätztem Wert von 128,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Krone. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "200,00",
+        "128,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 400.0
+        },
+        {
+          "quantity": 6,
+          "unit_value_euro": 128.0,
+          "subtotal_euro": 768.0
+        }
+      ],
+      "prize_values_euro": [
+        200.0,
+        128.0
+      ],
+      "primary_prize_value": 200.0,
+      "prize_value_euro": 200.0,
+      "total_prize_value_euro": 1168.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 8,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67777-lavazza-gewinnspiel-drei-assoluta-kaffeevollautomaten-plus-espresso-maestro-bohnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten… | 12Gewinn",
+      "detail_text": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kaffeevollautomat 3x Lavazza-Set mit Assoluta Kaffeevollautomat und Espresso Maestro Bohnen (70 und 90), je 738,98 € Details zum Gewinnspiel Lösung / Teilnahmehinweis Einmal pro Person über das Lavazza-Formular teilnehmen. Mindestalter 18 Jahre, fester Wohnsitz in Deutschland. Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Lavazza. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "738,98"
+      ],
+      "prize_items": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 738.98,
+          "subtotal_euro": 2216.94
+        }
+      ],
+      "prize_values_euro": [
+        738.98
+      ],
+      "primary_prize_value": 738.98,
+      "prize_value_euro": 738.98,
+      "total_prize_value_euro": 2216.94,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64563-audi-gewinnspiel-ski-wm-erlebnisreise-nach-crans-montana-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana | 12Gewinn",
+      "detail_text": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x Audi Experience zur Herren-Abfahrt der Ski-WM 2027 in Crans-Montana für 2 Personen (Tribünenplatz im Zielraum, Verpflegung im House of Switzerland, Medaillenfeier, Meet & Greet, VIP-Transfers, Übernachtung in Sion, Driving Experience auf Schnee/Eis im neuen Audi RS 5) im Wert von 3400,00 CHF 4x Audi Driving Experience Turtmann für je 2 Personen (Tag hinter dem Steuer des neuen Audi RS 5 und aktueller Q-Modelle mit quattro-Fahrtraining auf Schnee/Eis) im Wert von je 290,00 CHF pro Ticket 5x VIP-Ticket-Paket für die Ski-WM 2027 in Crans-Montana für je 2 Personen (VIP-Bereich mit Catering/Hospitality) im Wert von je 1150,00 CHF pro Ticket 5x Public-Ticket-Paket Kategorie 1 für die Ski-WM 2027 in Crans-Montana für je 2 Personen im Wert von je 200,00 CHF pro Ticket Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Audi. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "PISA Adventskalender 2026: täglich Gewinne mit Games, Spielsachen und Filmpaketen",
       "url": "https://www.12gewinn.de/gewinnspiel/71680-pisa-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "PISA Adventskalender 2026: täglich Gewinne mit Games… | 12Gewinn",
+      "detail_text": "PISA Adventskalender 2026: täglich Gewinne mit Games… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gaming-Zubehör 1x Polyband DVD-/Blu-ray-Paket mit Der Doktor und das liebe Vieh (Staffeln 1–5), ANNA, Mozart (Mediabook) und Legacy mit geschätztem Wert von 120,00€ 2x Star-Wars-Comic-Paket mit Star Wars – Legacy of Vader 1 mit geschätztem Wert von 20,00€ 2x Star Wars – Die Hohe Republik – Die Gejagten (Panini-Comic) mit geschätztem Wert von 20,00€ 4x Super Mario Galaxy Movie Battle Pinball Game (Epoch) im Wert von 29,99€ 1x Transformers Cyberworld Paket mit Power Spark Bumblebee und Überraschungspaket mit geschätztem Wert von 55,00€ 1x Carrera 2,4-GHz-Rennset Mario Kart World mit geschätztem Wert von 50,00€ 1x Play-Doh Brutzelspaß-Küche mit Überraschungspaket mit geschätztem Wert von 40,00€ 1x 24'er Ramen Special Paket von Yummy Eats mit geschätztem Wert von 90,00€ 1x Polyband DVD-/Blu-ray-Paket mit The Responder (Staffel 1+2), Guilt, Class und Reyka mit geschätztem Wert von 75,00€ 1x Manga-Paket Batman Justice Buster Bände 1–4 mit geschätztem Wert von 45,00€ 1x Manga-Paket Lockdown Zone Level X Bände 1+2 mit geschätztem Wert von 30,00€ 2x Manga-Paket They're still being shaken this morning Band 1 mit geschätztem Wert von 18,00€ 1x Turtle Beach Nintendo Switch 2 Minecraft Equipment Bundle (Controller, Headset, Reisetasche) im Wert von 164,97€ 1x NACON/BigBen Gaming-Paket mit Animal Hospital, Ambulance Life und ANC-Kopfhörern mit geschätztem Wert von 120,00€ 4x Aquabeads Barbie Bastelkoffer (Epoch) im Wert von 27,99€ 3x Mini Brands Disney Schneekugel Series 1 (Zuru) im Wert von 12,99€ 3x Starbox Popcons Legends Sammelfiguren-Blindbox im Wert von 17,99€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von PISA. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Tagesrunde und Person, doppelte Teilnahmen werden gelöscht × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "120,00",
+        "20,00",
+        "20,00",
+        "29,99",
+        "55,00",
+        "50,00",
+        "40,00",
+        "90,00",
+        "75,00",
+        "45,00",
+        "30,00",
+        "18,00",
+        "164,97",
+        "120,00",
+        "27,99",
+        "12,99",
+        "17,99"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 40.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 40.0
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 29.99,
+          "subtotal_euro": 119.96
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 55.0,
+          "subtotal_euro": 55.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 50.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 40.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 75.0,
+          "subtotal_euro": 75.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 45.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 18.0,
+          "subtotal_euro": 36.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 164.97,
+          "subtotal_euro": 164.97
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 27.99,
+          "subtotal_euro": 111.96
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 12.99,
+          "subtotal_euro": 38.97
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 17.99,
+          "subtotal_euro": 53.97
+        }
+      ],
+      "prize_values_euro": [
+        120.0,
+        20.0,
+        20.0,
+        29.99,
+        55.0,
+        50.0,
+        40.0,
+        90.0,
+        75.0,
+        45.0,
+        30.0,
+        18.0,
+        164.97,
+        120.0,
+        27.99,
+        12.99,
+        17.99
+      ],
+      "primary_prize_value": 120.0,
+      "prize_value_euro": 120.0,
+      "total_prize_value_euro": 1230.83,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 30,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72093-turismo-de-canarias-kanarische-geschenkkorbe-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen | 12Gewinn",
+      "detail_text": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Geschenkkorb 75x Geschenkkorb „Ein Toast auf die Kanarischen Inseln\" mit Rotwein, Almogrote, Mojo rojo und verde, Olivenöl, Kaktusfeigenkonfitüre, Käse, Flor de Sal und Schoko-Mandeln mit geschätztem Wert von 50,00€ 75x Geschenkkorb „Kanarische Inseln für die ganze Familie\" mit Keksen, Papaya-Orangen-Marmelade, Mojo, Waffelhörnchen, Baisers, Schoko-Bananen, Gofio, Bananenchips, Käse und Bio-Honig mit geschätztem Wert von 45,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Turismo de Canarias. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und E-Mail-Adresse × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel Beliebte Chancen TOP-Gewinnspiele Alle TOP-Gewinnspiele →",
+      "money_mentions": [
+        "50,00",
+        "45,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 75,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 3750.0
+        },
+        {
+          "quantity": 75,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 3375.0
+        }
+      ],
+      "prize_values_euro": [
+        50.0,
+        45.0
+      ],
+      "primary_prize_value": 50.0,
+      "prize_value_euro": 50.0,
+      "total_prize_value_euro": 7125.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 150,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2 Familienkalender",
       "url": "https://www.12gewinn.de/gewinnspiel/72807-gewinnspiel-bei-beyondpixels-cozyla-calendar-plus-2-familienkalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2… | 12Gewinn",
+      "detail_text": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Digitaler Kalender 1x 1 × Cozyla Calendar Plus 2 digitaler Familienkalender mit 15,6-Zoll-Touchdisplay (Full HD), Standfuß und Wandmontage mit geschätztem Wert von 420,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Beyondpixels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "420,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 420.0,
+          "subtotal_euro": 420.0
+        }
+      ],
+      "prize_values_euro": [
+        420.0
+      ],
+      "primary_prize_value": 420.0,
+      "prize_value_euro": 420.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch | 12Gewinn",
+      "detail_text": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Buch 1x Ein im Formular wählbares Produkt aus der aktuellen Top-10-Bestsellerliste des SCM Shops (Dezember 2026), überwiegend Hardcover-Bücher mit geschätztem Wert von 20,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von SCM Verlagsgruppe. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Person und Monat × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "20,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 20.0
+        }
+      ],
+      "prize_values_euro": [
+        20.0
+      ],
+      "primary_prize_value": 20.0,
+      "prize_value_euro": 20.0,
+      "total_prize_value_euro": 20.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Thule Aeroe Gewinnspiel: Fahrradträger und Kinderfahrradanhänger gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72228-thule-aeroe-gewinnspiel-fahrradtrager-und-kinderfahrradanhanger-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Thule Aeroe Gewinnspiel: Fahrradträger und… | 12Gewinn",
+      "detail_text": "Thule Aeroe Gewinnspiel: Fahrradträger und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Fahrradträger 1x Thule Epos ParkSecure 2B – klappbarer Fahrradträger mit Parksensoren für die Anhängerkupplung, für 2 Fahrräder mit geschätztem Wert von 1500,00€ 1x Thule Chariot Cross 2 single – Multisport-Kinderfahrradanhänger für ein Kind mit geschätztem Wert von 1200,00€ 1x Thule VeloSpace 3 – neigbarer Fahrradträger für die Anhängerkupplung, für 3 Fahrräder mit geschätztem Wert von 970,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Thule. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel Beliebte Chancen TOP-Gewinnspiele Alle TOP-Gewinnspiele →",
+      "money_mentions": [
+        "1500,00",
+        "1200,00",
+        "970,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1500.0,
+          "subtotal_euro": 1500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1200.0,
+          "subtotal_euro": 1200.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 970.0,
+          "subtotal_euro": 970.0
+        }
+      ],
+      "prize_values_euro": [
+        1500.0,
+        1200.0,
+        970.0
+      ],
+      "primary_prize_value": 1500.0,
+      "prize_value_euro": 1500.0,
+      "total_prize_value_euro": 3670.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62892-crabstone-gewinnspiel-makita-werkzeugpaket-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen | 12Gewinn",
+      "detail_text": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Werkzeugpaket 1x Makita-Werkzeugpaket Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Crabstone Gewinnspiel. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Wochenspiegel verlost: Gewinnen Sie 2 × 2 Tickets für die Show „Beat it!\"",
       "url": "https://www.12gewinn.de/gewinnspiel/68847-wochenspiegel-verlost-gewinnen-sie-2-x-2-tickets-fur-die-show-beat-it",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "Gewinnspiel beendet: Wochenspiegel verlost: Gewinnen Sie… | 12Gewinn",
+      "detail_text": "Gewinnspiel beendet: Wochenspiegel verlost: Gewinnen Sie… | 12Gewinn Direkt zum Inhalt Dieses Gewinnspiel ist beendet. Der Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptgewinn Tickets 2x 2 Karten für die Michael-Jackson-Tribute-Show „Beat it!\" in der Saarlandhalle Saarbrücken × Gewinnspiel beendet Beim nächsten Mal rechtzeitig dabei sein! Jeden Tag gibt es neue Gewinnchancen! Mit unserer kostenlosen Gewinner-Mail erhalten Sie die neuesten Gewinnspiele direkt in Ihr Postfach. Jetzt anmelden und keine Chance mehr verpassen! Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Kostenlos anmelden 100 % kostenlos · Jederzeit abbestellbar Beliebte Chancen TOP-Gewinnspiele Alle TOP-Gewinnspiele → Auto · Geld Anzeige Auto · Geld · BurdaDirect ohne Newsletter/Social VW Tiguan oder 50.000 € gewinnen 1x neuer VW Tiguan oder wahlweise 50.000 € Bargeld Veranstalter BurdaDirect Hauptgewinn Auto Gewinnwert 50.000 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Geld Anzeige Geld · Aktion Mensch Newsletter-Pflicht 3x einen 200-Euro-Wunschgutschein gewinnen 3x einen Wunschgutschein im Wert von 200 Euro Veranstalter Aktion Mensch Hauptgewinn 200 Euro Wunschgutschein Gewinnwert 600 € Gewinne 3 Einsendeschluss 27.12.2026 Noch 1 Tag Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Geld Anzeige Geld · BurdaDirect ohne Newsletter/Social 20.000 € Bargeld gewinnen 1 x 20.000 EUR Bargeld Veranstalter BurdaDirect Hauptgewinn Bargeld Gewinnwert 20.000 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant Smartphone Anzeige Smartphone · BurdaDirect ohne Newsletter/Social Samsung Galaxy S25 gewinnen 1 x Samsung Galaxy S25 im Wert von 959 EUR Veranstalter BurdaDirect Hauptgewinn Smartphone Gewinnwert 959 € Gewinne 1 Einsendeschluss 31.12.2027 Noch 370 Tage Details & Teilnahme → ✓ Teilgenommen ✕ Nicht interessant",
+      "money_mentions": [
+        "50.000",
+        "50.000",
+        "50.000",
+        "200",
+        "200",
+        "600",
+        "20.000",
+        "20.000",
+        "20.000",
+        "959",
+        "959"
+      ],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "kein_preisabschnitt",
+      "prize_item_count": null,
+      "deadline": "25.12.2026",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72094-radfahren-leserumfrage-2026-fahrrader-und-weitere-gewinne-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "quality_status": "preis_manuell_pruefen"
+      "quality_status": "preis_manuell_pruefen",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T00:22:51.097503+00:00",
+      "detail_title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne | 12Gewinn",
+      "detail_text": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Fahrrad 2x Fahrrad (Modell in der Aktion nicht genannt) mit geschätztem Wert von 1700,00€ 1x Weitere Gewinne der Leserumfrage (nicht einzeln benannt) mit geschätztem Wert von 11600,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Radfahren.de. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 10 Minuten. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
+      "money_mentions": [
+        "1700,00",
+        "11600,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 1700.0,
+          "subtotal_euro": 3400.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 11600.0,
+          "subtotal_euro": 11600.0
+        }
+      ],
+      "prize_values_euro": [
+        1700.0,
+        11600.0
+      ],
+      "primary_prize_value": 1700.0,
+      "prize_value_euro": 1700.0,
+      "total_prize_value_euro": 15000.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "deadline": null,
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "detail_checked": true
     },
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",

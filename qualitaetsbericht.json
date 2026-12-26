@@ -1,12 +1,12 @@
 {
-  "erstellt": "2026-12-26T00:13:20.537364+00:00",
+  "erstellt": "2026-12-26T00:22:51.097503+00:00",
   "statistik": {
     "gesamt": 233,
-    "preis_ab_50": 87,
-    "preis_unter_50": 44,
-    "preis_unbekannt": 102,
-    "werbung_pflicht": 19,
-    "manuelle_pruefung": 138
+    "preis_ab_50": 97,
+    "preis_unter_50": 50,
+    "preis_unbekannt": 86,
+    "werbung_pflicht": 20,
+    "manuelle_pruefung": 157
   },
   "pruefungen": [
     {
@@ -14,6 +14,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70656-vw-tiguan-oder-50-000-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -23,6 +25,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71378-20-000-bargeld-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -32,6 +36,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71379-samsung-galaxy-s25-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -41,6 +47,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72313-ferrero-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 330.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -50,6 +58,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68831-tesa-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 18.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -59,6 +69,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72839-interliving-gewinnspiel-10-000-euro-einkaufsgutschein-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 10.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -68,6 +80,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68560-guinness-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 26.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -77,6 +91,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65017-ergo-gewinnspiel-2026-20-iphone-18-pro-max-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -86,6 +102,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69183-handyhase-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -95,6 +113,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71612-sonnenklar-tv-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -104,6 +124,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65937-lidl-weihnachtsgewinnspiel-2026-bmw-x3-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -113,6 +135,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67737-ferrero-gewinnspiel-vw-t-roc-und-schokopakete-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -122,6 +146,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65845-ewe-gewinnspiel-iphone-18-pro-mit-256-gb-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 18.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -131,6 +157,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72911-congstar-wintergewinnspiel-google-pixel-11-pro-und-technikgewinne",
       "status": "preis_unter_50",
       "preis_euro": 11.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -140,6 +168,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72563-rewe-reisen-gewinnspiel-1-000-euro-reisegutschein-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -149,6 +179,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68050-brisant-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -158,6 +190,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72678-velomotion-weihnachtsverlosung-santa-cruz-vala-al-e-bike-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 6200.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -167,6 +201,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69626-horzu-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -176,6 +212,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72707-gq-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 17.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -185,6 +223,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72908-wdr-4-gewinnspiel-15-geldgewinne-im-wert-von-rund-50-000-euro",
       "status": "preis_unter_50",
       "preis_euro": 4.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -194,6 +234,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72464-famila-gewinnspiel-rudergerat-iphones-und-fibo-tickets-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -203,6 +245,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70231-constantin-entertainment-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 75.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -212,6 +256,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/59232-deutschland-macht-rente-15-mal-10-000-euro-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 15.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -221,6 +267,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72917-wetteronline-wintergewinnspiel-reise-im-wert-von-5-000-euro-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 5.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -230,6 +278,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72808-melitta-x-mas-gewinnspiel-kaffeevollautomaten-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 15.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -239,6 +289,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/66126-auto-bild-markencheck-zwei-neuwagen-im-wert-von-fast-70-000-euro-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 70.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -248,6 +300,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72736-bnn-news-app-gewinnspiel-apple-iphone-duo-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 11.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -257,6 +311,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72642-bonita-adventsgewinnspiel-einkaufsgutschein-uber-500-euro-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 500.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -266,6 +322,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71457-cannazen-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 5.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -275,6 +333,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70002-gaultmillau-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -284,6 +344,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69295-bt-verlag-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -293,6 +355,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72909-penny-verlost-eishockey-tickets-fur-die-penny-del",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -302,6 +366,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72814-sport-conrad-gewinnspiel-freeride-reise-nach-kanada-fur-zwei",
       "status": "preis_ab_50",
       "preis_euro": 2028.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -311,6 +377,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69002-rennsteig-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -320,6 +388,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 40.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -329,6 +399,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71141-medimax-adventsgewinnspiel-55-zoll-qled-fernseher-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 55.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -338,6 +410,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71920-escapegame-munchen-verlost-iphone-18-pro-max-und-weitere-apple-preise",
       "status": "preis_unter_50",
       "preis_euro": 18.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -347,6 +421,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72569-lecker-gewinnspiel-wellness-reise-im-hotel-lindenwirt-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 4.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -356,6 +432,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72501-gigasport-verlost-winterurlaub-in-osttirol-mit-skitourenfestival",
       "status": "preis_unter_50",
       "preis_euro": 4.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -365,6 +443,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70462-tui-magic-life-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 7.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kandidat_nicht_verifiziert"
@@ -374,6 +454,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71439-freikarten-fur-die-cmt-2027-bei-reisemobil-international",
       "status": "preis_unter_50",
       "preis_euro": 31.0,
+      "gesamtwert_euro": 155.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kein_link_gefunden"
@@ -383,6 +465,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71545-sebamed-adventskalender",
       "status": "preis_unter_50",
       "preis_euro": 35.0,
+      "gesamtwert_euro": 345.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kein_link_gefunden"
@@ -392,6 +476,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71728-n-joy-gewinnspiel-iphone-17-oder-galaxy-s26-ultra-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1000.0,
+      "gesamtwert_euro": 1000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -401,6 +487,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67917-kaufhaus-stolz-gewinnspiel-iphone-18-pro-und-ps5-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -410,6 +498,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70553-dbn-wintergewinnspiel-aral-tankgutscheine-zu-500-euro-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 500.0,
+      "gesamtwert_euro": 1500.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -419,6 +509,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72628-frag-mutti-adventsgewinnspiel-allesschneider-mytiny-von-graef-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 280.0,
+      "gesamtwert_euro": 560.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -428,6 +520,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68858-ameropa-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -437,6 +531,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72615-schrot-korn-weihnachtsratsel-hotelurlaub-in-den-dolomiten-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1000.0,
+      "gesamtwert_euro": 1900.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -446,6 +542,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69091-bergwelten-verlost-einen-camperdays-reisegutschein-im-wert-von-300-euro",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -455,6 +553,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70090-beat-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 119.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -464,6 +564,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65864-audio-stereoplay-leserwahl-2027-verstarker-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 19200.0,
+      "gesamtwert_euro": 52990.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -473,6 +575,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -482,6 +586,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72388-sport-conrad-gewinnspiel-salomon-skischuh-mit-bootfitting-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -491,6 +597,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72379-guma-verlost-einen-fabrikneuen-dethleffs-wohnwagen",
       "status": "preis_ab_50",
       "preis_euro": 24877.0,
+      "gesamtwert_euro": 24877.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -500,6 +608,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67896-best-western-weihnachtsgewinnspiel-hotelgutschein-fur-zwei-personen-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -509,6 +619,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69023-auto-motor-sport-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -518,6 +630,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72193-fender-gewinnspiel-american-professional-bundle-mit-e-gitarre",
       "status": "preis_ab_50",
       "preis_euro": 2249.0,
+      "gesamtwert_euro": 2249.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -527,6 +641,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71624-lecker-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 459.0,
+      "gesamtwert_euro": 459.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -536,6 +652,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70281-adac-reisen-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 599.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -545,6 +663,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72716-medimax-adventsgewinnspiel-4-advent-lenovo-tablet-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 429.0,
+      "gesamtwert_euro": 429.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -554,6 +674,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70278-wisotel-wintergewinnspiel-aral-tankgutscheine-im-wert-von-500-euro-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -563,6 +685,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67644-op-online-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -572,6 +696,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71245-testingbuddies-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -581,6 +707,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71993-hansa-flex-gewinnspiel-5-media-markt-gutscheine-zu-je-200-euro",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -590,6 +718,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69761-antenne-brandenburg-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -599,6 +729,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72919-swr3-gewinnspiel-ungeliebtes-weihnachtsgeschenk-gegen-1-000-euro-lego-paket-tauschen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -608,6 +740,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70008-ahoi-schiff-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -617,6 +751,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72929-red-band-verlost-europa-park-erlebnisaufenthalte-fur-vier-personen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -626,6 +762,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/62950-caravaning-gewinnspiel-wohnmobil-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -635,6 +773,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72721-solte-studios-verlost-hochzeitslocation-im-wert-von-6-930-euro",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -644,6 +784,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72898-scheck-in-center-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -653,6 +795,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69652-bikex-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -662,6 +806,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69035-tv-movie-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -671,6 +817,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/63644-who-s-perfect-gewinnspiel-1-000-euro-gutschein-fur-designermobel-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -680,6 +828,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72570-astrowoche-gewinnspiel-3-ubernachtungen-im-wellnesshotel-lindenwirt",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -689,6 +839,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72722-aw-magazin-aufenthalt-im-designer-motel-glockna-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -698,6 +850,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72693-tesdorpf-gewinnspiel-sammlerbox-chateau-les-carmes-haut-brion-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -707,6 +861,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -716,6 +872,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/61758-nordkurier-verlost-mercedes-benz-cla-200-shooting-brake",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -725,6 +883,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72661-computer-bild-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -734,6 +894,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72884-hiphop-de-awards-voting-playstation-5-mit-gta-vi-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -743,6 +905,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70731-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-elektroauto-fahren",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -752,6 +916,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69238-gq-magazin-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -761,6 +927,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72535-swr-ticketgewinnspiel-benjamin-von-stuckrad-barre-liest-udo-frohliche",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -770,6 +938,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69456-fazemag-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -779,6 +949,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69305-vogue-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -788,6 +960,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69522-thuringer-allgemeine-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -797,6 +971,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72549-landidee-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -806,6 +982,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69985-kraut-und-ruben-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -815,6 +993,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72906-spieletester-de-verlost-das-jbl-quantum-250-gaming-headset",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -824,6 +1004,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72561-astrowoche-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -833,6 +1015,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72669-bayern-digital-radio-verlost-111-dab-radios",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -842,6 +1026,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67537-ep-gewinnspiel-jura-a8-kaffeevollautomat-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -851,6 +1037,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/63957-sweet-stories-adventskalender-gewinnspiel-iphone-und-kaugummiautomaten-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -860,6 +1048,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/64001-auto-motor-sport-leserwahl-best-cars-2027-drei-elektroautos-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -869,6 +1059,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70019-biowein-lenhart-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -878,6 +1070,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71651-h-ll9000-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -887,6 +1081,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72321-personalshop-gewinnspiel-rodel-wm-reise-fur-zwei-personen-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -896,6 +1092,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69885-rot-weiss-essen-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 50.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -905,6 +1103,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71124-aida-cruises-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 1000.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -914,6 +1114,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71979-salzburgerland-via-culinaria-gewinnspiel-gourmetmenus-und-wellness-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 50.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -923,6 +1125,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72476-beyond-pixels-verlost-grosses-yu-gi-oh-paket-im-weihnachtsgewinnspiel",
       "status": "preis_ab_50",
       "preis_euro": 95.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -932,6 +1136,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72847-tv-movie-verlost-aufenthalt-im-europa-park-fur-4-personen",
       "status": "preis_ab_50",
       "preis_euro": 1650.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -941,6 +1147,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69795-spielbanken-bayern-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -950,6 +1158,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72702-weinviertel-verlost-10-ticket-paare-fur-die-ferien-messe-wien",
       "status": "preis_unter_50",
       "preis_euro": 24.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -959,6 +1169,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72354-bosch-gewinnspiel-live-blau-schlaghammer-und-akku-werkzeuge-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 700.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -968,6 +1180,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72511-astrowoche-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 64.9,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -977,6 +1191,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72926-finkbeiner-gewinnspiel-kofferraumladung-dietenbronner-mineralwasser-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 100.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -986,6 +1202,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71729-weilimdorfer-reiseburo-gewinnspiel-agyptenreise-und-reisegutschein-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 250.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -995,6 +1213,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71636-vr-bank-ellwangen-adventskalender-ipad-air-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 699.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1004,6 +1224,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71357-wiha-gewinnspiel-wochentlich-werkzeug-sets-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 250.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1013,6 +1235,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70360-spielevz-de-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1022,6 +1246,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69112-seriesly-awesome-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1031,6 +1257,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72924-lecker-gewinnspiel-100-euro-tchibo-gutschein-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 100.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1040,6 +1268,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72103-aida-gewinnspiel-vip-tickets-fur-die-handball-wm-2027",
       "status": "preis_ab_50",
       "preis_euro": 2000.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1049,6 +1279,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69043-home-company-gewinnspiel-stadtereise-nach-sevilla-und-mobelgutscheine-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 4000.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1058,6 +1290,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72376-paulaner-verlost-signierten-bortoleto-helm-mit-kunstdruck",
       "status": "preis_ab_50",
       "preis_euro": 350.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1067,6 +1301,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70840-tour-leserumfrage-gewinnspiel-mountainbike-und-rad-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 6000.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1076,6 +1312,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69880-tui-blue-gewinnspiel-7-nachte-sardinien-all-inclusive-fur-zwei-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1085,6 +1323,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71422-lecker-gewinnspiel-molinari-kaffee-sets-mit-tchibo-zubehor-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 125.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1094,6 +1334,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72227-bergsteiger-wintergewinnspiel-2026-skiurlaub-fur-zwei-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1500.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1103,6 +1345,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68791-sagasser-weihnachtsgewinnspiel-gasgrill-ps5-und-gutscheine-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 30.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1112,6 +1356,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72383-tag24-gewinnspiel-veganes-4-gange-menu-fur-zwei-im-heck-art-chemnitz",
       "status": "preis_ab_50",
       "preis_euro": 130.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -1121,6 +1367,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72743-tour-verlost-5-x-2-tageskarten-fur-die-cmt-stuttgart",
       "status": "preis_unter_50",
       "preis_euro": 31.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1130,6 +1378,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69278-bienen-natur-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1139,6 +1389,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/46412-dein-franz-kurzurlaub-gewinnspiel",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1148,6 +1400,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72657-splashgames-weihnachtsgewinnspiel-lego-strandhaus-und-disney-preise-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 65.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1157,6 +1411,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72616-rewe-gewinnspiel-vip-tickets-fur-preussen-munster-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 250.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1166,6 +1422,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72514-famila-gewinnspiel-zehn-marathon-startplatze-fur-hamburg-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 140.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1175,6 +1433,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72426-nn-de-gewinnspiel-tageskarten-fur-die-franken-therme",
       "status": "preis_ab_50",
       "preis_euro": 58.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -1184,6 +1444,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68404-billabong-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 500.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1193,6 +1455,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/39982-land-und-forst-gewinnspiel-jcb-teleskoplader-jetzt-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 26100.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1202,6 +1466,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69982-lizzynet-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1211,6 +1477,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 0.2,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1220,6 +1488,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1229,6 +1499,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1238,6 +1510,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 4.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1247,6 +1521,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
       "status": "preis_unter_50",
       "preis_euro": 20.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1256,6 +1532,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1265,6 +1543,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
       "status": "preis_unter_50",
       "preis_euro": 0.7,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1274,6 +1554,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2027.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": null
@@ -1283,6 +1565,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1292,6 +1576,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1301,6 +1587,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1310,6 +1598,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1319,6 +1609,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1328,6 +1620,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1337,6 +1631,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 100.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1346,6 +1642,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
       "status": "preis_unter_50",
       "preis_euro": 2.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1355,6 +1653,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1364,6 +1664,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 50.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1373,6 +1675,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70013-vebego-adventskalender-2026-erlebnisgutscheine-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2026.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": null
@@ -1382,6 +1686,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70594-aida-gewinnspiel-5-000-euro-reisegutschein-fur-die-karibik-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 5.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1391,6 +1697,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70703-andechser-natur-gewinnspiel-15-genusspakete-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 15.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1400,6 +1708,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 1.0,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": null
@@ -1409,6 +1719,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72635-leipzig-gewinnspiel-reise-mit-weinwanderung-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 320.0,
+      "gesamtwert_euro": 488.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1418,6 +1730,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69532-stilpalast-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -1427,6 +1741,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2000.0,
+      "gesamtwert_euro": 11550.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1436,6 +1752,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71028-gameswelt-verlost-eine-geforce-rtx-5080-im-fortnite-design",
       "status": "preis_ab_50",
       "preis_euro": 1500.0,
+      "gesamtwert_euro": 1500.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1445,6 +1763,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68015-meteonews-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1454,6 +1774,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72828-frankfurter-rundschau-adventskalender",
       "status": "preis_ab_50",
       "preis_euro": 150.0,
+      "gesamtwert_euro": 150.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1463,6 +1785,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71475-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-e-auto-fahren",
       "status": "preis_ab_50",
       "preis_euro": 2000.0,
+      "gesamtwert_euro": 2000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1472,6 +1796,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72562-cosmopolitan-verlost-nintendo-switch-2-mit-zelda-ocarina-of-time",
       "status": "preis_ab_50",
       "preis_euro": 559.98,
+      "gesamtwert_euro": 559.98,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1481,6 +1807,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69464-yogaworld-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1490,6 +1818,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72933-armbanduhren-gewinnspiel-viribus-unitis-triest-armbanduhr-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 2049.0,
+      "gesamtwert_euro": 2049.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1499,6 +1829,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/67097-gesund-ist-bunt-gewinnspiel-tropical-islands-reise-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1508,6 +1840,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70969-sokrativ-gewinnspiel-costa-rica-reise-fur-zwei-personen-zu-jumanji-open-world",
       "status": "preis_ab_50",
       "preis_euro": 5000.0,
+      "gesamtwert_euro": 9130.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1517,6 +1851,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71329-express-gewinnspiel-10-x-2-tickets-fur-china-lights-im-kolner-zoo",
       "status": "preis_ab_50",
       "preis_euro": 50.0,
+      "gesamtwert_euro": 500.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1526,6 +1862,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/63591-urlaub-tipps-gewinnspiel-wellnessurlaub-im-haslinger-hof-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1535,6 +1873,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65934-muller-verlost-eine-reise-fur-bis-zu-4-personen-nach-disneyland-paris",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1544,6 +1884,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71829-homeplaza-gewinnspiel-apple-iphone-18-pro-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1449.0,
+      "gesamtwert_euro": 1449.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1553,6 +1895,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72428-queer-gewinnspiel-jumanji-freikarten-und-fanpakete-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -1562,6 +1906,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65709-duracell-gewinnspiel-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 119.0,
+      "gesamtwert_euro": 6099.75,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1571,6 +1917,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72677-beyondpixels-verlost-ein-tray-mit-24-dosen-radlberger",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -1580,6 +1928,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72064-speedlink-conux-gaming-headset-bei-nextgengamersnet-gewinnen",
       "status": "preis_unter_50",
       "preis_euro": 25.0,
+      "gesamtwert_euro": 25.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_status": "kein_link_gefunden"
@@ -1589,6 +1939,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72025-hallo-munchen-gewinnspiel-tickets-fur-konig-der-lowen-und-mamma-mia",
       "status": "preis_ab_50",
       "preis_euro": 110.0,
+      "gesamtwert_euro": 440.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1598,6 +1950,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69614-myself-verlost-5-pukka-wohlfuhl-sets-mit-bio-tee-und-matcha",
       "status": "preis_ab_50",
       "preis_euro": 60.0,
+      "gesamtwert_euro": 300.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1607,6 +1961,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71433-autozeitung-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 64.9,
+      "gesamtwert_euro": 259.6,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1616,6 +1972,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71566-emp-gewinnspiel-2x2-tickets-fur-rock-im-park-2027",
       "status": "preis_ab_50",
       "preis_euro": 762.0,
+      "gesamtwert_euro": 1524.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1625,6 +1983,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72309-rossmann-gewinnspiel-wellnessurlaub-in-bad-fussing-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1500.0,
+      "gesamtwert_euro": 1500.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1634,6 +1994,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71414-myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 50.0,
+      "gesamtwert_euro": 250.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1643,6 +2005,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72740-entertainment-base-verlost-2-dvds-von-wasteman",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -1652,6 +2016,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72284-eatsmarter-verlost-13-weinpakete-mit-deutschen-weinen",
       "status": "preis_ab_50",
       "preis_euro": 60.0,
+      "gesamtwert_euro": 780.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1661,6 +2027,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72918-spieletester-de-gewinnspiel-turtle-beach-mc7-gaming-maus-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 160.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1670,6 +2038,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69936-hardwareluxx-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1679,6 +2049,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68183-faber-castell-malwettbewerb-kunstlerpaket-familienurlaub-und-mehr-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 549.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1688,6 +2060,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71317-wellnessfinder-verlost-wellnessurlaub-im-hotel-furstenhof",
       "status": "preis_ab_50",
       "preis_euro": 450.0,
+      "gesamtwert_euro": 450.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1697,6 +2071,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70510-auto-motor-sport-verlost-zweiwochige-wohnmobilreise-mit-frankia",
       "status": "preis_ab_50",
       "preis_euro": 3000.0,
+      "gesamtwert_euro": 3000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1706,6 +2082,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72408-tv-movie-verlost-hotelurlaub-im-bayerischen-wald",
       "status": "preis_ab_50",
       "preis_euro": 1360.0,
+      "gesamtwert_euro": 1360.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1715,6 +2093,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68857-ep-adventsgewinnspiel-jbl-tour-pro-2-kopfhorer-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 180.0,
+      "gesamtwert_euro": 180.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1724,6 +2104,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72805-myself-gewinnspiel-zwei-schweppes-genusspakete-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 140.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1733,6 +2115,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68480-hapag-lloyd-cruises-gewinnspiel-5-000-euro-reisegutschein-fur-eine-kreuzfahrt-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 5000.0,
+      "gesamtwert_euro": 5000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
       "organizer_link_status": "kein_link_gefunden"
@@ -1742,6 +2126,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72582-autozeitung-gewinnspiel-donkey-kong-bananza-und-pro-controller-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 159.98,
+      "gesamtwert_euro": 319.96,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1751,6 +2137,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71521-the-watchmaker-neujahrsgewinnspiel-sicura-taucheruhr-gewinnen",
       "status": "preis_ab_50",
       "preis_euro": 1450.0,
+      "gesamtwert_euro": 1450.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1760,6 +2148,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/61724-crabstone-gewinnspiel-vw-golf-r-line-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
@@ -1767,188 +2157,230 @@
     {
       "title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor",
       "url": "https://www.12gewinn.de/gewinnspiel/71924-radio3-verlost-die-cd-winter-tales-vom-rias-kammerchor",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 24.0,
+      "gesamtwert_euro": 24.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
       "url": "https://www.12gewinn.de/gewinnspiel/65016-citti-markt-verlost-reise-nach-irland-nintendo-switch-2-und-mehr",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 2258.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72875-myself-honor-watch-6-pro-smartwatch-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 250.0,
+      "gesamtwert_euro": 250.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein Hagnau",
       "url": "https://www.12gewinn.de/gewinnspiel/72543-essen-trinken-gewinnspiel-weinpaket-vom-winzerverein-hagnau",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 49.0,
+      "gesamtwert_euro": 147.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71970-ndr-buttenwarder-quiz-hoodies-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 40.0,
+      "gesamtwert_euro": 80.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Daily Media Adventskalender 2026: Videospiele und Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69700-daily-media-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 49.99,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/69943-adac-verlost-tickets-fur-den-hallen-trial-ingolstadt-2027",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 42.85,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger und Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69025-agravis-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtung in Emden gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68492-nordseekrimiwelt-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 250.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Krone verlost Tickets für das Galakonzert zum Neujahr im Musikverein",
       "url": "https://www.12gewinn.de/gewinnspiel/72546-krone-verlost-tickets-fur-das-galakonzert-zum-neujahr-im-musikverein",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 200.0,
+      "gesamtwert_euro": 1168.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67777-lavazza-gewinnspiel-drei-assoluta-kaffeevollautomaten-plus-espresso-maestro-bohnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 738.98,
+      "gesamtwert_euro": 2216.94,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64563-audi-gewinnspiel-ski-wm-erlebnisreise-nach-crans-montana-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "PISA Adventskalender 2026: täglich Gewinne mit Games, Spielsachen und Filmpaketen",
       "url": "https://www.12gewinn.de/gewinnspiel/71680-pisa-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 120.0,
+      "gesamtwert_euro": 1230.83,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72093-turismo-de-canarias-kanarische-geschenkkorbe-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 50.0,
+      "gesamtwert_euro": 7125.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2 Familienkalender",
       "url": "https://www.12gewinn.de/gewinnspiel/72807-gewinnspiel-bei-beyondpixels-cozyla-calendar-plus-2-familienkalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 420.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_unter_50",
+      "preis_euro": 20.0,
+      "gesamtwert_euro": 20.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Thule Aeroe Gewinnspiel: Fahrradträger und Kinderfahrradanhänger gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72228-thule-aeroe-gewinnspiel-fahrradtrager-und-kinderfahrradanhanger-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 1500.0,
+      "gesamtwert_euro": 3670.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62892-crabstone-gewinnspiel-makita-werkzeugpaket-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Wochenspiegel verlost: Gewinnen Sie 2 × 2 Tickets für die Show „Beat it!\"",
       "url": "https://www.12gewinn.de/gewinnspiel/68847-wochenspiegel-verlost-gewinnen-sie-2-x-2-tickets-fur-die-show-beat-it",
       "status": "preis_unbekannt",
       "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "gesamtwert_euro": null,
+      "preisstatus": "kein_preisabschnitt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72094-radfahren-leserumfrage-2026-fahrrader-und-weitere-gewinne-gewinnen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "werbeeinwilligung": null,
-      "review_status": null,
-      "organizer_link_status": null
+      "status": "preis_ab_50",
+      "preis_euro": 1700.0,
+      "gesamtwert_euro": 15000.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72352-argon-weihnachts-gewinnspiel-signierte-horbuch-cds-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -1958,6 +2390,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/64205-the-newchurch-summit-gewinnspiel-wochenende-fur-zwei-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -1967,6 +2401,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68235-hitchecker-verlost-zweimal-das-notizbuch-mein-filmplaner",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -1976,6 +2412,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/59412-meine-lieblinge-verlost-familienurlaub-im-familotel",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -1985,6 +2423,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72930-eto-gewinnspiel-balkonkraftwerk-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -1994,6 +2434,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70783-re-think-munchen-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2003,6 +2445,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69577-staatsschauspiel-dresden-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2012,6 +2456,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2021,6 +2467,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2030,6 +2478,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2039,6 +2489,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2048,6 +2500,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2057,6 +2511,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2066,6 +2522,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2075,6 +2533,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70065-tante-fanny-adventskalender",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2084,6 +2544,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2093,6 +2555,8 @@
       "url": "https://www.proaurum.de/gewinnspiel/messe/",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
@@ -2102,6 +2566,8 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72613-eat-club-tchibo-gutschein-im-wert-von-100-euro-gewinnen",
       "status": "preis_unbekannt",
       "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": null,
       "werbeeinwilligung": null,
       "review_status": null,
       "organizer_link_status": null
