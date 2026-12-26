@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-26T00:30:42.429506+00:00",
+  "erstellt": "2026-12-26T08:30:47.597267+00:00",
   "hinweis": "Automatisch ausgelesen, manuell zu kontrollieren.",
   "korrekturen": [
     {
@@ -760,90 +760,309 @@
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
       "url": "https://www.12gewinn.de/gewinnspiel/71245-testingbuddies-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 49.99,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 49.99,
+          "subtotal_euro": 99.98
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 27.0,
+          "subtotal_euro": 54.0
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 12.99,
+          "subtotal_euro": 64.95
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 29.99,
+          "subtotal_euro": 59.98
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 7,
+          "unit_value_euro": 25.0,
+          "subtotal_euro": 175.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 90.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 49.99,
+          "subtotal_euro": 99.98
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 39.99,
+          "subtotal_euro": 79.98
+        },
+        {
+          "quantity": 6,
+          "unit_value_euro": 39.99,
+          "subtotal_euro": 239.94
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 180.0
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 120.0
+        }
+      ]
     },
     {
       "title": "HANSA-FLEX Gewinnspiel: 5 Media-Markt-Gutscheine zu je 200 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/71993-hansa-flex-gewinnspiel-5-media-markt-gutscheine-zu-je-200-euro",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 200.0,
+      "gesamtwert_euro": 1000.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 1000.0
+        }
+      ]
     },
     {
       "title": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit Kaffeevollautomat und 24 Gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69761-antenne-brandenburg-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 700.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 700.0,
+          "subtotal_euro": 700.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 59.0,
+          "subtotal_euro": 59.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 516.0,
+          "subtotal_euro": 516.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 60.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 949.0,
+          "subtotal_euro": 949.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 80.0,
+          "subtotal_euro": 80.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 319.0,
+          "subtotal_euro": 319.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 75.0,
+          "subtotal_euro": 75.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 180.0,
+          "subtotal_euro": 180.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 75.0,
+          "subtotal_euro": 75.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 51.0,
+          "subtotal_euro": 51.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 900.0,
+          "subtotal_euro": 900.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        }
+      ]
     },
     {
       "title": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen 1.000-Euro-LEGO-Paket tauschen",
       "url": "https://www.12gewinn.de/gewinnspiel/72919-swr3-gewinnspiel-ungeliebtes-weihnachtsgeschenk-gegen-1-000-euro-lego-paket-tauschen",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1000.0,
+      "gesamtwert_euro": 20000.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 20,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 20000.0
+        }
+      ]
     },
     {
       "title": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70008-ahoi-schiff-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "menge_oder_preis_unbekannt",
       "gewinnpositionen": []
     },
     {
       "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72929-red-band-verlost-europa-park-erlebnisaufenthalte-fur-vier-personen",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 4.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 4.0,
+          "subtotal_euro": 20.0
+        }
+      ]
     },
     {
       "title": "Caravaning Gewinnspiel: Wohnmobil gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62950-caravaning-gewinnspiel-wohnmobil-gewinnen",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
+      "status": "keine_preise_erkannt",
       "gewinnpositionen": []
     },
     {
       "title": "sôltē Studios verlost Hochzeitslocation im Wert von 6.930 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/72721-solte-studios-verlost-hochzeitslocation-im-wert-von-6-930-euro",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 6930.0,
+      "gesamtwert_euro": 6930.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 6930.0,
+          "subtotal_euro": 6930.0
+        }
+      ]
     },
     {
       "title": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72898-scheck-in-center-adventskalender",
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 300.0,
+      "gesamtwert_euro": 300.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0
+        }
+      ]
     },
     {
       "title": "BikeX Adventskalender 2026: ABUS Bügelschloss und Fahrradpreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69652-bikex-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 799.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 799.0,
+          "subtotal_euro": 799.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 539.0,
+          "subtotal_euro": 539.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 299.95,
+          "subtotal_euro": 299.95
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 109.85,
+          "subtotal_euro": 109.85
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 109.95,
+          "subtotal_euro": 109.95
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        }
+      ]
     },
     {
       "title": "TV Movie Adventskalender 2026: täglich Technik-, Genuss- und Reisepreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69035-tv-movie-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 83.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 4,
+          "unit_value_euro": 83.0,
+          "subtotal_euro": 332.0
+        }
+      ]
     },
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
@@ -2814,6 +3033,236 @@
           "quantity": 1,
           "unit_value_euro": 100.0,
           "subtotal_euro": 100.0
+        }
+      ]
+    },
+    {
+      "title": "Notebook",
+      "url": "https://www.12gewinn.de/gewinnspiel/72997-mediamarkt-gewinnspiel-surface-laptop-und-microsoft-365-family-gewinnen",
+      "hauptpreis_euro": 1220.0,
+      "gesamtwert_euro": 1550.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1220.0,
+          "subtotal_euro": 1220.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 110.0,
+          "subtotal_euro": 330.0
+        }
+      ]
+    },
+    {
+      "title": "FUNKE FUN Gewinnspiel: Nikon Z5IIC Kamera-Kit gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72954-funke-fun-gewinnspiel-nikon-z5iic-kamera-kit-gewinnen",
+      "hauptpreis_euro": 1978.0,
+      "gesamtwert_euro": 1978.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1978.0,
+          "subtotal_euro": 1978.0
+        }
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72969-funke-fun-verlost-geschirr-set-von-villeroy-boch",
+      "hauptpreis_euro": 560.0,
+      "gesamtwert_euro": 560.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 560.0,
+          "subtotal_euro": 560.0
+        }
+      ]
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/72349-cad-t-solutions-adventskalender",
+      "hauptpreis_euro": 1000.0,
+      "gesamtwert_euro": 7200.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1200.0,
+          "subtotal_euro": 1200.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1500.0,
+          "subtotal_euro": 1500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 3500.0,
+          "subtotal_euro": 3500.0
+        }
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72192-aida-verlost-vip-tickets-fur-die-handball-wm-2027",
+      "hauptpreis_euro": 452.0,
+      "gesamtwert_euro": 2216.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 4,
+          "unit_value_euro": 452.0,
+          "subtotal_euro": 1808.0
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 102.0,
+          "subtotal_euro": 408.0
+        }
+      ]
+    },
+    {
+      "title": "Gutschein",
+      "url": "https://www.12gewinn.de/gewinnspiel/72619-wmn-verlost-einen-tchibo-gutschein-jetzt-gewinnen",
+      "hauptpreis_euro": 100.0,
+      "gesamtwert_euro": 100.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        }
+      ]
+    },
+    {
+      "title": "Kurier Gewinnspiel: Luxusurlaub in den Alpen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68591-kurier-gewinnspiel-luxusurlaub-in-den-alpen-gewinnen",
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": "keine_preise_erkannt",
+      "gewinnpositionen": []
+    },
+    {
+      "title": "Mountainbike",
+      "url": "https://www.12gewinn.de/gewinnspiel/69821-bike-magazin-leserumfrage-mountainbike-und-rennrad-gewinnen",
+      "hauptpreis_euro": 6000.0,
+      "gesamtwert_euro": 14690.0,
+      "status": "vollstaendig_berechnet",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 6000.0,
+          "subtotal_euro": 6000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1700.0,
+          "subtotal_euro": 1700.0
+        },
+        {
+          "quantity": 100,
+          "unit_value_euro": 69.9,
+          "subtotal_euro": 6990.0
+        }
+      ]
+    },
+    {
+      "title": "Auto · Smartphone",
+      "url": "https://www.12gewinn.de/gewinnspiel/68832-lingener-sterntaler-gewinnspiel-ein-jahr-mietwagen-im-seat-ibiza-gewinnen",
+      "hauptpreis_euro": 6500.0,
+      "gesamtwert_euro": null,
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 6500.0,
+          "subtotal_euro": 6500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 3400.0,
+          "subtotal_euro": 3400.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0
+        },
+        {
+          "quantity": 10,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 10,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 20.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 200.0
+        },
+        {
+          "quantity": 10,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 400.0,
+          "subtotal_euro": 400.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0
         }
       ]
     }

@@ -1,12 +1,12 @@
 {
-  "erstellt": "2026-12-26T00:30:42.429506+00:00",
+  "erstellt": "2026-12-26T08:30:47.597267+00:00",
   "statistik": {
-    "gesamt": 233,
-    "preis_ab_50": 108,
-    "preis_unter_50": 52,
-    "preis_unbekannt": 73,
+    "gesamt": 242,
+    "preis_ab_50": 123,
+    "preis_unter_50": 54,
+    "preis_unbekannt": 65,
     "werbung_pflicht": 20,
-    "manuelle_pruefung": 175
+    "manuelle_pruefung": 184
   },
   "pruefungen": [
     {
@@ -694,46 +694,46 @@
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
       "url": "https://www.12gewinn.de/gewinnspiel/71245-testingbuddies-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_unter_50",
+      "preis_euro": 49.99,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "HANSA-FLEX Gewinnspiel: 5 Media-Markt-Gutscheine zu je 200 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/71993-hansa-flex-gewinnspiel-5-media-markt-gutscheine-zu-je-200-euro",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
+      "status": "preis_ab_50",
+      "preis_euro": 200.0,
+      "gesamtwert_euro": 1000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit Kaffeevollautomat und 24 Gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69761-antenne-brandenburg-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 700.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen 1.000-Euro-LEGO-Paket tauschen",
       "url": "https://www.12gewinn.de/gewinnspiel/72919-swr3-gewinnspiel-ungeliebtes-weihnachtsgeschenk-gegen-1-000-euro-lego-paket-tauschen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
+      "status": "preis_ab_50",
+      "preis_euro": 1000.0,
+      "gesamtwert_euro": 20000.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei gewinnen",
@@ -741,21 +741,21 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "menge_oder_preis_unbekannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72929-red-band-verlost-europa-park-erlebnisaufenthalte-fur-vier-personen",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_unter_50",
+      "preis_euro": 4.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Caravaning Gewinnspiel: Wohnmobil gewinnen",
@@ -763,54 +763,54 @@
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "keine_preise_erkannt",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "sôltē Studios verlost Hochzeitslocation im Wert von 6.930 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/72721-solte-studios-verlost-hochzeitslocation-im-wert-von-6-930-euro",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
+      "status": "preis_ab_50",
+      "preis_euro": 6930.0,
+      "gesamtwert_euro": 6930.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72898-scheck-in-center-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": null,
+      "status": "preis_ab_50",
+      "preis_euro": 300.0,
+      "gesamtwert_euro": 300.0,
+      "preisstatus": "vollstaendig_berechnet",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "BikeX Adventskalender 2026: ABUS Bügelschloss und Fahrradpreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69652-bikex-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 799.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "TV Movie Adventskalender 2026: täglich Technik-, Genuss- und Reisepreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69035-tv-movie-adventskalender",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
+      "status": "preis_ab_50",
+      "preis_euro": 83.0,
       "gesamtwert_euro": null,
-      "preisstatus": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "organizer_link_status": null
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
@@ -2568,6 +2568,105 @@
       "preis_euro": 100.0,
       "gesamtwert_euro": 100.0,
       "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Notebook",
+      "url": "https://www.12gewinn.de/gewinnspiel/72997-mediamarkt-gewinnspiel-surface-laptop-und-microsoft-365-family-gewinnen",
+      "status": "preis_ab_50",
+      "preis_euro": 1220.0,
+      "gesamtwert_euro": 1550.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "FUNKE FUN Gewinnspiel: Nikon Z5IIC Kamera-Kit gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72954-funke-fun-gewinnspiel-nikon-z5iic-kamera-kit-gewinnen",
+      "status": "preis_ab_50",
+      "preis_euro": 1978.0,
+      "gesamtwert_euro": 1978.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72969-funke-fun-verlost-geschirr-set-von-villeroy-boch",
+      "status": "preis_ab_50",
+      "preis_euro": 560.0,
+      "gesamtwert_euro": 560.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/72349-cad-t-solutions-adventskalender",
+      "status": "preis_ab_50",
+      "preis_euro": 1000.0,
+      "gesamtwert_euro": 7200.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72192-aida-verlost-vip-tickets-fur-die-handball-wm-2027",
+      "status": "preis_ab_50",
+      "preis_euro": 452.0,
+      "gesamtwert_euro": 2216.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Gutschein",
+      "url": "https://www.12gewinn.de/gewinnspiel/72619-wmn-verlost-einen-tchibo-gutschein-jetzt-gewinnen",
+      "status": "preis_ab_50",
+      "preis_euro": 100.0,
+      "gesamtwert_euro": 100.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Kurier Gewinnspiel: Luxusurlaub in den Alpen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68591-kurier-gewinnspiel-luxusurlaub-in-den-alpen-gewinnen",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Mountainbike",
+      "url": "https://www.12gewinn.de/gewinnspiel/69821-bike-magazin-leserumfrage-mountainbike-und-rennrad-gewinnen",
+      "status": "preis_ab_50",
+      "preis_euro": 6000.0,
+      "gesamtwert_euro": 14690.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Auto · Smartphone",
+      "url": "https://www.12gewinn.de/gewinnspiel/68832-lingener-sterntaler-gewinnspiel-ein-jahr-mietwagen-im-seat-ibiza-gewinnen",
+      "status": "preis_ab_50",
+      "preis_euro": 6500.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
       "organizer_link_status": "kein_link_gefunden"
