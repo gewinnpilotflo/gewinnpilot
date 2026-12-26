@@ -1,6 +1,6 @@
 {
-  "erstellt": "2026-12-26T11:11:20.955797+00:00",
-  "parser_version": 6,
+  "erstellt": "2026-12-26T11:23:11.157997+00:00",
+  "parser_version": 7,
   "hinweis": "Automatisch ausgelesen. Einzelpreise und Bedingungen manuell kontrollieren.",
   "korrekturen": [
     {
@@ -2929,242 +2929,434 @@
     {
       "title": "BMW M Special 2026: BMW M Modell für sechs Monate gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 0.2,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "EWE hallo nachbar: iPhone 17 beim Kreuzworträtsel-Gewinnspiel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
-      "final_url": null,
-      "archived": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
+      "archived": false,
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "MySelf Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 559.98,
+      "gesamtwert_euro": 559.98,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 559.98,
+          "subtotal_euro": 559.98,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Lindt Gewinnspiel: Europa-Park Familienreise für 4 Personen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 4.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Wärmewende Burgenland verlost Wärmepumpe im Wert von 20.000 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 20.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
+      "archived": false,
+      "hauptpreis_euro": 20000.0,
+      "gesamtwert_euro": 21100.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 20000.0,
+          "subtotal_euro": 20000.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 800.0,
+          "subtotal_euro": 800.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "AIDA Adventskalender 2026: 34 Reisegutscheine zu 1.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": 1000.0,
+      "gesamtwert_euro": 37000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 26,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 26000.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 8,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 8000.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 3000.0,
+          "subtotal_euro": 3000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
       "url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 0.7,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
+      "archived": false,
+      "hauptpreis_euro": 39.9,
+      "gesamtwert_euro": 39.9,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 39.9,
+          "subtotal_euro": 39.9,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Bild der Wissenschaft Neujahrsrätsel: Erlebnisgutschein und Musical-Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2027.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 200.0,
+      "gesamtwert_euro": 1620.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 180.0,
+          "subtotal_euro": 180.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 35.0,
+          "subtotal_euro": 140.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 20,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 600.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 20,
+          "unit_value_euro": 15.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24 Türchen",
       "url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Penninger Gewinnspiel: Wellnesswochenende und Genießer-Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 50.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 10,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 500.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Fischer Sports Gewinnspiel: Ski-Paket und Zillertal-Skiurlaub",
       "url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Geocaching Magazin Adventskalender 2026: Reise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": 478.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 478.0,
+          "subtotal_euro": 478.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 135.0,
+          "subtotal_euro": 135.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 180.0,
+          "subtotal_euro": 180.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 70.0,
+          "subtotal_euro": 70.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 220.0,
+          "subtotal_euro": 220.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 275.0,
+          "subtotal_euro": 275.0,
+          "value_status": "einzelbetrag"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 149.0,
+          "subtotal_euro": 149.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 180.0,
+          "subtotal_euro": 180.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "ingame Adventskalender 2026: täglich Gaming-Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
-      "final_url": null,
-      "archived": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
+      "archived": false,
       "hauptpreis_euro": 100.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "gesamtwert_euro": 300.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Grazia Magazin verlost 2 PERLWEISS Sets mit 50-Euro-dm-Gutschein",
       "url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
+      "archived": false,
+      "hauptpreis_euro": 65.0,
+      "gesamtwert_euro": 130.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 65.0,
+          "subtotal_euro": 130.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 1.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 1000.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0,
+          "value_status": "einzelbetrag"
+        },
+        {
+          "quantity": 4,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Finkbeiner Dezember-Gewinnspiel: Warengutscheine für den Getränkeeinkauf gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
-      "final_url": null,
-      "archived": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
+      "archived": false,
       "hauptpreis_euro": 50.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "gesamtwert_euro": 250.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Vebego Adventskalender 2026: Erlebnisgutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70013-vebego-adventskalender-2026-erlebnisgutscheine-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 2026.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70013-vebego-adventskalender-2026-erlebnisgutscheine-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "AIDA Gewinnspiel: 5.000-Euro-Reisegutschein für die Karibik gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70594-aida-gewinnspiel-5-000-euro-reisegutschein-fur-die-karibik-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 5.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70594-aida-gewinnspiel-5-000-euro-reisegutschein-fur-die-karibik-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 5000.0,
+      "gesamtwert_euro": 5000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 5000.0,
+          "subtotal_euro": 5000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen",

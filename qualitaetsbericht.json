@@ -1,13 +1,13 @@
 {
-  "erstellt": "2026-12-26T11:11:20.955797+00:00",
-  "parser_version": 6,
+  "erstellt": "2026-12-26T11:23:11.157997+00:00",
+  "parser_version": 7,
   "statistik": {
     "gesamt": 253,
-    "mit_parser_version_6_geprueft": 20,
-    "noch_nicht_mit_version_6_geprueft": 233,
-    "alle_einzelpreise_ab_50": 10,
+    "mit_parser_version_7_geprueft": 20,
+    "noch_nicht_mit_version_7_geprueft": 233,
+    "alle_einzelpreise_ab_50": 7,
     "mindestens_ein_einzelpreis_unter_50": 2,
-    "preis_unbekannt": 8,
+    "preis_unbekannt": 11,
     "frist_aktuell": 0,
     "abgelaufen": 0,
     "frist_unbekannt": 20,
@@ -17,840 +17,816 @@
     "teilnahmegebiet_unbestaetigt": 20,
     "werbung_pflicht": 2,
     "werbung_ungeklaert": 18,
-    "manuelle_pruefung": 16
+    "manuelle_pruefung": 17
   },
   "pruefungen": [
     {
       "title": "VW Tiguan oder 50.000 € gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70656-vw-tiguan-oder-50-000-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "20.000 € Bargeld gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71378-20-000-bargeld-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Samsung Galaxy S25 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71379-samsung-galaxy-s25-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Ferrero Adventskalender: BMW 330e xDrive Touring gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72313-ferrero-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "tesa Adventskalender: iPhone 18 Pro Max und Überraschungsboxen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68831-tesa-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Interliving Gewinnspiel: 10.000 Euro Einkaufsgutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72839-interliving-gewinnspiel-10-000-euro-einkaufsgutschein-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Guinness Adventskalender: OLED-Fernseher und Guinness-Fanartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68560-guinness-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "ERGO Gewinnspiel 2026: 20 iPhone 18 Pro Max gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65017-ergo-gewinnspiel-2026-20-iphone-18-pro-max-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Handyhase Adventskalender 2026: iPhone 18 Pro Max gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69183-handyhase-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Sonnenklar.TV Adventskalender: Indienreise und drei weitere Reisen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71612-sonnenklar-tv-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Lidl Weihnachtsgewinnspiel 2026: BMW X3 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65937-lidl-weihnachtsgewinnspiel-2026-bmw-x3-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Ferrero Gewinnspiel: VW T-Roc und Schokopakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67737-ferrero-gewinnspiel-vw-t-roc-und-schokopakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EWE Gewinnspiel: iPhone 18 Pro mit 256 GB gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65845-ewe-gewinnspiel-iphone-18-pro-mit-256-gb-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "congstar Wintergewinnspiel: Google Pixel 11 Pro und Technikgewinne",
       "url": "https://www.12gewinn.de/gewinnspiel/72911-congstar-wintergewinnspiel-google-pixel-11-pro-und-technikgewinne",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "REWE Reisen Gewinnspiel: 1.000 Euro Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72563-rewe-reisen-gewinnspiel-1-000-euro-reisegutschein-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "BRISANT Adventskalender-Gewinnspiel: Überraschungspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68050-brisant-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Velomotion Weihnachtsverlosung: Santa Cruz Vala AL E-Bike gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72678-velomotion-weihnachtsverlosung-santa-cruz-vala-al-e-bike-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "HÖRZU Adventskalender 2026",
       "url": "https://www.12gewinn.de/gewinnspiel/69626-horzu-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "GQ Adventskalender Türchen 17: Gardasee-Reise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72707-gq-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "WDR 4 Gewinnspiel: 15 Geldgewinne im Wert von rund 50.000 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/72908-wdr-4-gewinnspiel-15-geldgewinne-im-wert-von-rund-50-000-euro",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "famila Gewinnspiel: Rudergerät, iPhones und FIBO-Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72464-famila-gewinnspiel-rudergerat-iphones-und-fibo-tickets-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Constantin Entertainment Comedy Adventskalender: 75.000 Euro Geldgewinn gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70231-constantin-entertainment-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Deutschland macht Rente: 15-mal 10.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/59232-deutschland-macht-rente-15-mal-10-000-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "WetterOnline Wintergewinnspiel: Reise im Wert von 5.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72917-wetteronline-wintergewinnspiel-reise-im-wert-von-5-000-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Melitta X-Mas-Gewinnspiel: Kaffeevollautomaten gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72808-melitta-x-mas-gewinnspiel-kaffeevollautomaten-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "AUTO BILD Markencheck: zwei Neuwagen im Wert von fast 70.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66126-auto-bild-markencheck-zwei-neuwagen-im-wert-von-fast-70-000-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "BNN News-App Gewinnspiel: Apple iPhone duo gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72736-bnn-news-app-gewinnspiel-apple-iphone-duo-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Bonita Adventsgewinnspiel: Einkaufsgutschein über 500 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72642-bonita-adventsgewinnspiel-einkaufsgutschein-uber-500-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "CannaZen Adventskalender: PlayStation 5 mit GTA 6 und iPhone gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71457-cannazen-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "GaultMillau Adventskalender 2026: Reise und Gourmet-Dinner gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70002-gaultmillau-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Adventskalender vom BT Verlag: Espressomaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69295-bt-verlag-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Penny verlost Eishockey-Tickets für die PENNY DEL",
       "url": "https://www.12gewinn.de/gewinnspiel/72909-penny-verlost-eishockey-tickets-fur-die-penny-del",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Sport Conrad Gewinnspiel: Freeride-Reise nach Kanada für zwei",
       "url": "https://www.12gewinn.de/gewinnspiel/72814-sport-conrad-gewinnspiel-freeride-reise-nach-kanada-fur-zwei",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "RENNSTEIG Adventskalender 2026: 4 Werkzeugpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69002-rennsteig-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MediMax Adventsgewinnspiel: 55-Zoll-QLED-Fernseher gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71141-medimax-adventsgewinnspiel-55-zoll-qled-fernseher-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EscapeGame München verlost iPhone 18 Pro Max und weitere Apple-Preise",
       "url": "https://www.12gewinn.de/gewinnspiel/71920-escapegame-munchen-verlost-iphone-18-pro-max-und-weitere-apple-preise",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Lecker-Gewinnspiel: Wellness-Reise im Hotel Lindenwirt gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72569-lecker-gewinnspiel-wellness-reise-im-hotel-lindenwirt-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gigasport verlost Winterurlaub in Osttirol mit Skitourenfestival",
       "url": "https://www.12gewinn.de/gewinnspiel/72501-gigasport-verlost-winterurlaub-in-osttirol-mit-skitourenfestival",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "TUI MAGIC LIFE Adventskalender: Clubreise und Merchandise-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70462-tui-magic-life-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Freikarten für die CMT 2027 bei Reisemobil International",
       "url": "https://www.12gewinn.de/gewinnspiel/71439-freikarten-fur-die-cmt-2027-bei-reisemobil-international",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71545-sebamed-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "N-JOY Gewinnspiel: iPhone 17 oder Galaxy S26 Ultra gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71728-n-joy-gewinnspiel-iphone-17-oder-galaxy-s26-ultra-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Kaufhaus Stolz Gewinnspiel: iPhone 18 Pro und PS5 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67917-kaufhaus-stolz-gewinnspiel-iphone-18-pro-und-ps5-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "DBN Wintergewinnspiel: Aral-Tankgutscheine zu 500 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70553-dbn-wintergewinnspiel-aral-tankgutscheine-zu-500-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Frag Mutti Adventsgewinnspiel: Allesschneider MYtiny von GRAEF gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72628-frag-mutti-adventsgewinnspiel-allesschneider-mytiny-von-graef-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Ameropa Adventskalender 2026: Hotelgutschein für Berlin gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68858-ameropa-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Schrot&Korn Weihnachtsrätsel: Hotelurlaub in den Dolomiten gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72615-schrot-korn-weihnachtsratsel-hotelurlaub-in-den-dolomiten-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Bergwelten verlost einen CamperDays-Reisegutschein im Wert von 300 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/69091-bergwelten-verlost-einen-camperdays-reisegutschein-im-wert-von-300-euro",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Beat Adventskalender 2026: Plattenspieler und Gear gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70090-beat-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "AUDIO+stereoplay Leserwahl 2027: Verstärker gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65864-audio-stereoplay-leserwahl-2027-verstarker-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Wohnmobil-Gewinnspiel bei Crabstone: Luxus-Wohnmobil gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Sport Conrad Gewinnspiel: Salomon Skischuh mit Bootfitting gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72388-sport-conrad-gewinnspiel-salomon-skischuh-mit-bootfitting-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "GÜMA verlost einen fabrikneuen Dethleffs Wohnwagen",
       "url": "https://www.12gewinn.de/gewinnspiel/72379-guma-verlost-einen-fabrikneuen-dethleffs-wohnwagen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Best Western Weihnachtsgewinnspiel: Hotelgutschein für zwei Personen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67896-best-western-weihnachtsgewinnspiel-hotelgutschein-fur-zwei-personen-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Auto Motor Sport Adventskalender 2026 mit täglichen Gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69023-auto-motor-sport-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Fender Gewinnspiel: American Professional Bundle mit E-Gitarre",
       "url": "https://www.12gewinn.de/gewinnspiel/72193-fender-gewinnspiel-american-professional-bundle-mit-e-gitarre",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Lecker Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71624-lecker-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "ADAC Reisen Adventskalender 2026: Mittelmeer-Kreuzfahrt und Reisegutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70281-adac-reisen-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MEDIMAX Adventsgewinnspiel 4. Advent: Lenovo Tablet gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72716-medimax-adventsgewinnspiel-4-advent-lenovo-tablet-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "wisotel Wintergewinnspiel: Aral-Tankgutscheine im Wert von 500 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70278-wisotel-wintergewinnspiel-aral-tankgutscheine-im-wert-von-500-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne",
       "url": "https://www.12gewinn.de/gewinnspiel/67644-op-online-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
       "url": "https://www.12gewinn.de/gewinnspiel/71245-testingbuddies-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "HANSA-FLEX Gewinnspiel: 5 Media-Markt-Gutscheine zu je 200 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/71993-hansa-flex-gewinnspiel-5-media-markt-gutscheine-zu-je-200-euro",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit Kaffeevollautomat und 24 Gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69761-antenne-brandenburg-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen 1.000-Euro-LEGO-Paket tauschen",
       "url": "https://www.12gewinn.de/gewinnspiel/72919-swr3-gewinnspiel-ungeliebtes-weihnachtsgeschenk-gegen-1-000-euro-lego-paket-tauschen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70008-ahoi-schiff-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72929-red-band-verlost-europa-park-erlebnisaufenthalte-fur-vier-personen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Caravaning Gewinnspiel: Wohnmobil gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62950-caravaning-gewinnspiel-wohnmobil-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "sôltē Studios verlost Hochzeitslocation im Wert von 6.930 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/72721-solte-studios-verlost-hochzeitslocation-im-wert-von-6-930-euro",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72898-scheck-in-center-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "BikeX Adventskalender 2026: ABUS Bügelschloss und Fahrradpreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69652-bikex-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "TV Movie Adventskalender 2026: täglich Technik-, Genuss- und Reisepreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69035-tv-movie-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/63644-who-s-perfect-gewinnspiel-1-000-euro-gutschein-fur-designermobel-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Astrowoche Gewinnspiel: 3 Übernachtungen im Wellnesshotel Lindenwirt",
       "url": "https://www.12gewinn.de/gewinnspiel/72570-astrowoche-gewinnspiel-3-ubernachtungen-im-wellnesshotel-lindenwirt",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "AW Magazin: Aufenthalt im Designer Motel glockna gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72722-aw-magazin-aufenthalt-im-designer-motel-glockna-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Tesdorpf Gewinnspiel: Sammlerbox Château Les Carmes Haut-Brion gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72693-tesdorpf-gewinnspiel-sammlerbox-chateau-les-carmes-haut-brion-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Crabstone Gewinnspiel: Tesla Model 3 Performance gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Nordkurier verlost Mercedes-Benz CLA 200 Shooting Brake",
       "url": "https://www.12gewinn.de/gewinnspiel/61758-nordkurier-verlost-mercedes-benz-cla-200-shooting-brake",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "COMPUTER BILD Adventskalender: Smart Ring gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72661-computer-bild-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Hiphop.de Awards Voting: PlayStation 5 mit GTA VI gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72884-hiphop-de-awards-voting-playstation-5-mit-gta-vi-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos Elektroauto fahren",
       "url": "https://www.12gewinn.de/gewinnspiel/70731-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-elektroauto-fahren",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "GQ Magazin Adventskalender 2026: täglich hochwertige Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69238-gq-magazin-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "SWR Ticketgewinnspiel: Benjamin von Stuckrad-Barre liest „Udo Fröhliche“",
       "url": "https://www.12gewinn.de/gewinnspiel/72535-swr-ticketgewinnspiel-benjamin-von-stuckrad-barre-liest-udo-frohliche",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "FAZEmag Adventskalender 2026: DJ-Set und Festival-Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69456-fazemag-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Vogue Adventskalender 2026: Türchen öffnen und Gewinne entdecken",
       "url": "https://www.12gewinn.de/gewinnspiel/69305-vogue-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Thüringer Allgemeine Adventskalender: VIP-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69522-thuringer-allgemeine-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "LandIDEE-Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72549-landidee-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Kraut und Rüben Adventskalender 2026 mit Gartenpreisen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69985-kraut-und-ruben-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Spieletester.de verlost das JBL Quantum 250 Gaming-Headset",
       "url": "https://www.12gewinn.de/gewinnspiel/72906-spieletester-de-verlost-das-jbl-quantum-250-gaming-headset",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Astrowoche Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72561-astrowoche-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Bayern Digital Radio verlost 111 DAB+-Radios",
       "url": "https://www.12gewinn.de/gewinnspiel/72669-bayern-digital-radio-verlost-111-dab-radios",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "EP Gewinnspiel: JURA A8 Kaffeevollautomat gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67537-ep-gewinnspiel-jura-a8-kaffeevollautomat-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 3
     },
     {
       "title": "Sweet Stories Adventskalender Gewinnspiel: iPhone und Kaugummiautomaten gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/63957-sweet-stories-adventskalender-gewinnspiel-iphone-und-kaugummiautomaten-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Auto Motor Sport Leserwahl BEST CARS 2027: Drei Elektroautos gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64001-auto-motor-sport-leserwahl-best-cars-2027-drei-elektroautos-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Biowein Lenhart Adventskalender: 12 Flaschen Bio-Wein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70019-biowein-lenhart-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "H@LL9000 Adventskalender 2026: Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71651-h-ll9000-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Personalshop Gewinnspiel: Rodel-WM-Reise für zwei Personen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72321-personalshop-gewinnspiel-rodel-wm-reise-fur-zwei-personen-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Rot-Weiss Essen Adventskalender: Spirituosen-Paket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69885-rot-weiss-essen-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "AIDA Adventskalender 2026: Reisegutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71124-aida-cruises-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs und Wellness gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71979-salzburgerland-via-culinaria-gewinnspiel-gourmetmenus-und-wellness-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im Weihnachtsgewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72476-beyond-pixels-verlost-grosses-yu-gi-oh-paket-im-weihnachtsgewinnspiel",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "TV Movie verlost Aufenthalt im Europa-Park für 4 Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72847-tv-movie-verlost-aufenthalt-im-europa-park-fur-4-personen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Spielbanken Bayern Adventskalender 2026: GoPro-Zubehör und Dinner gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69795-spielbanken-bayern-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe Wien",
       "url": "https://www.12gewinn.de/gewinnspiel/72702-weinviertel-verlost-10-ticket-paare-fur-die-ferien-messe-wien",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Bosch-Gewinnspiel Live & Blau: Schlaghammer und Akku-Werkzeuge gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72354-bosch-gewinnspiel-live-blau-schlaghammer-und-akku-werkzeuge-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72511-astrowoche-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner Mineralwasser gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72926-finkbeiner-gewinnspiel-kofferraumladung-dietenbronner-mineralwasser-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71729-weilimdorfer-reiseburo-gewinnspiel-agyptenreise-und-reisegutschein-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71636-vr-bank-ellwangen-adventskalender-ipad-air-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71357-wiha-gewinnspiel-wochentlich-werkzeug-sets-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "SpieleVZ.de Adventskalender 2026 – täglich Gaming-Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70360-spielevz-de-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops und Spielzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69112-seriesly-awesome-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": 4
     },
     {
       "title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72924-lecker-gewinnspiel-100-euro-tchibo-gutschein-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72924-lecker-gewinnspiel-100-euro-tchibo-gutschein-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 100.0,
-      "gesamtwert_euro": 100.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/72103-aida-gewinnspiel-vip-tickets-fur-die-handball-wm-2027",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72103-aida-gewinnspiel-vip-tickets-fur-die-handball-wm-2027",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 2000.0,
-      "gesamtwert_euro": 103200.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "Home Company Gewinnspiel: Städtereise nach Sevilla und Möbelgutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69043-home-company-gewinnspiel-stadtereise-nach-sevilla-und-mobelgutscheine-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/69043-home-company-gewinnspiel-stadtereise-nach-sevilla-und-mobelgutscheine-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 4000.0,
-      "gesamtwert_euro": 15000.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "Paulaner verlost signierten Bortoleto-Helm mit Kunstdruck",
       "url": "https://www.12gewinn.de/gewinnspiel/72376-paulaner-verlost-signierten-bortoleto-helm-mit-kunstdruck",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72376-paulaner-verlost-signierten-bortoleto-helm-mit-kunstdruck",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 350.0,
-      "gesamtwert_euro": 470.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "TOUR-Leserumfrage-Gewinnspiel: Mountainbike und Rad gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70840-tour-leserumfrage-gewinnspiel-mountainbike-und-rad-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/70840-tour-leserumfrage-gewinnspiel-mountainbike-und-rad-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 6000.0,
-      "gesamtwert_euro": 14690.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "TUI BLUE Gewinnspiel: 7 Nächte Sardinien All Inclusive für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69880-tui-blue-gewinnspiel-7-nachte-sardinien-all-inclusive-fur-zwei-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/69880-tui-blue-gewinnspiel-7-nachte-sardinien-all-inclusive-fur-zwei-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": "keine_preise_erkannt",
-      "alle_einzelpreise_ab_50": false,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "Lecker Gewinnspiel: Molinari Kaffee-Sets mit Tchibo Zubehör gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71422-lecker-gewinnspiel-molinari-kaffee-sets-mit-tchibo-zubehor-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/71422-lecker-gewinnspiel-molinari-kaffee-sets-mit-tchibo-zubehor-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 125.0,
-      "gesamtwert_euro": 250.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "Bergsteiger Wintergewinnspiel 2026: Skiurlaub für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72227-bergsteiger-wintergewinnspiel-2026-skiurlaub-fur-zwei-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72227-bergsteiger-wintergewinnspiel-2026-skiurlaub-fur-zwei-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "mindestens_ein_einzelpreis_unter_50",
-      "preis_euro": 1500.0,
-      "gesamtwert_euro": 16966.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": false,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "ausgeschlossen_einzelpreis_unter_50",
-      "organizer_link_status": "kein_link_gefunden"
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
     },
     {
       "title": "Sagasser Weihnachtsgewinnspiel: Gasgrill, PS5 und Gutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68791-sagasser-weihnachtsgewinnspiel-gasgrill-ps5-und-gutscheine-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/68791-sagasser-weihnachtsgewinnspiel-gasgrill-ps5-und-gutscheine-gewinnen",
-      "pruefstatus": "version_6_geprueft",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "TAG24 Gewinnspiel: Veganes 4-Gänge-Menü für zwei im HECK-ART Chemnitz",
+      "url": "https://www.12gewinn.de/gewinnspiel/72383-tag24-gewinnspiel-veganes-4-gange-menu-fur-zwei-im-heck-art-chemnitz",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "Tour verlost 5 x 2 Tageskarten für die CMT Stuttgart",
+      "url": "https://www.12gewinn.de/gewinnspiel/72743-tour-verlost-5-x-2-tageskarten-fur-die-cmt-stuttgart",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "bienen&natur Adventskalender 2026: Gartengeräte-Set und mehr gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/69278-bienen-natur-adventskalender",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "Dein Franz Kurzurlaub Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/46412-dein-franz-kurzurlaub-gewinnspiel",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "SplashGames Weihnachtsgewinnspiel: LEGO Strandhaus und Disney-Preise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72657-splashgames-weihnachtsgewinnspiel-lego-strandhaus-und-disney-preise-gewinnen",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "REWE Gewinnspiel: VIP-Tickets für Preußen Münster gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72616-rewe-gewinnspiel-vip-tickets-fur-preussen-munster-gewinnen",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "famila Gewinnspiel: zehn Marathon-Startplätze für Hamburg gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72514-famila-gewinnspiel-zehn-marathon-startplatze-fur-hamburg-gewinnen",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "NN.de Gewinnspiel: Tageskarten für die Franken-Therme",
+      "url": "https://www.12gewinn.de/gewinnspiel/72426-nn-de-gewinnspiel-tageskarten-fur-die-franken-therme",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "Billabong verlost 500 € Gutschein für Adventure Division",
+      "url": "https://www.12gewinn.de/gewinnspiel/68404-billabong-adventskalender",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "Land und Forst Gewinnspiel: JCB Teleskoplader jetzt gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/39982-land-und-forst-gewinnspiel-jcb-teleskoplader-jetzt-gewinnen",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "LizzyNet Adventskalender 2026: Bücherkiste und täglich Preise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/69982-lizzynet-adventskalender",
+      "pruefstatus": "version_7_ausstehend",
+      "bisherige_parser_version": 6
+    },
+    {
+      "title": "BMW M Special 2026: BMW M Modell für sechs Monate gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "pruefstatus": "version_7_geprueft",
       "status": "preis_unbekannt",
-      "preis_euro": 30.0,
+      "preis_euro": null,
       "gesamtwert_euro": null,
-      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "preisstatus": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": false,
       "archiviert": false,
       "deadline": null,
@@ -861,13 +837,67 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "TAG24 Gewinnspiel: Veganes 4-Gänge-Menü für zwei im HECK-ART Chemnitz",
-      "url": "https://www.12gewinn.de/gewinnspiel/72383-tag24-gewinnspiel-veganes-4-gange-menu-fur-zwei-im-heck-art-chemnitz",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72383-tag24-gewinnspiel-veganes-4-gange-menu-fur-zwei-im-heck-art-chemnitz",
-      "pruefstatus": "version_6_geprueft",
+      "title": "EWE hallo nachbar: iPhone 17 beim Kreuzworträtsel-Gewinnspiel gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "MySelf Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
+      "pruefstatus": "version_7_geprueft",
       "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 130.0,
-      "gesamtwert_euro": 650.0,
+      "preis_euro": 559.98,
+      "gesamtwert_euro": 559.98,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Lindt Gewinnspiel: Europa-Park Familienreise für 4 Personen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Wärmewende Burgenland verlost Wärmepumpe im Wert von 20.000 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
+      "pruefstatus": "version_7_geprueft",
+      "status": "alle_einzelpreise_ab_50",
+      "preis_euro": 20000.0,
+      "gesamtwert_euro": 21100.0,
       "preisstatus": "vollstaendig_berechnet",
       "alle_einzelpreise_ab_50": true,
       "archiviert": false,
@@ -879,13 +909,31 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "Tour verlost 5 x 2 Tageskarten für die CMT Stuttgart",
-      "url": "https://www.12gewinn.de/gewinnspiel/72743-tour-verlost-5-x-2-tageskarten-fur-die-cmt-stuttgart",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72743-tour-verlost-5-x-2-tageskarten-fur-die-cmt-stuttgart",
-      "pruefstatus": "version_6_geprueft",
+      "title": "AIDA Adventskalender 2026: 34 Reisegutscheine zu 1.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
+      "pruefstatus": "version_7_geprueft",
+      "status": "alle_einzelpreise_ab_50",
+      "preis_euro": 1000.0,
+      "gesamtwert_euro": 37000.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
+      "url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
+      "pruefstatus": "version_7_geprueft",
       "status": "mindestens_ein_einzelpreis_unter_50",
-      "preis_euro": 31.0,
-      "gesamtwert_euro": 155.0,
+      "preis_euro": 39.9,
+      "gesamtwert_euro": 39.9,
       "preisstatus": "vollstaendig_berechnet",
       "alle_einzelpreise_ab_50": false,
       "archiviert": false,
@@ -897,10 +945,28 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "bienen&natur Adventskalender 2026: Gartengeräte-Set und mehr gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/69278-bienen-natur-adventskalender",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/69278-bienen-natur-adventskalender",
-      "pruefstatus": "version_6_geprueft",
+      "title": "Bild der Wissenschaft Neujahrsrätsel: Erlebnisgutschein und Musical-Tickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "mindestens_ein_einzelpreis_unter_50",
+      "preis_euro": 200.0,
+      "gesamtwert_euro": 1620.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "pflicht",
+      "review_status": "ausgeschlossen_werbung",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
+      "pruefstatus": "version_7_geprueft",
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
@@ -915,10 +981,10 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "Dein Franz Kurzurlaub Gewinnspiel",
-      "url": "https://www.12gewinn.de/gewinnspiel/46412-dein-franz-kurzurlaub-gewinnspiel",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/46412-dein-franz-kurzurlaub-gewinnspiel",
-      "pruefstatus": "version_6_geprueft",
+      "title": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24 Türchen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
+      "pruefstatus": "version_7_geprueft",
       "status": "preis_unbekannt",
       "preis_euro": null,
       "gesamtwert_euro": null,
@@ -933,12 +999,12 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "SplashGames Weihnachtsgewinnspiel: LEGO Strandhaus und Disney-Preise gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72657-splashgames-weihnachtsgewinnspiel-lego-strandhaus-und-disney-preise-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72657-splashgames-weihnachtsgewinnspiel-lego-strandhaus-und-disney-preise-gewinnen",
-      "pruefstatus": "version_6_geprueft",
+      "title": "Penninger Gewinnspiel: Wellnesswochenende und Genießer-Preise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
+      "pruefstatus": "version_7_geprueft",
       "status": "preis_unbekannt",
-      "preis_euro": 65.0,
+      "preis_euro": 50.0,
       "gesamtwert_euro": null,
       "preisstatus": "unvollstaendig_oder_mehrdeutig",
       "alle_einzelpreise_ab_50": false,
@@ -951,12 +1017,120 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "REWE Gewinnspiel: VIP-Tickets für Preußen Münster gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72616-rewe-gewinnspiel-vip-tickets-fur-preussen-munster-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72616-rewe-gewinnspiel-vip-tickets-fur-preussen-munster-gewinnen",
-      "pruefstatus": "version_6_geprueft",
+      "title": "Fischer Sports Gewinnspiel: Ski-Paket und Zillertal-Skiurlaub",
+      "url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Geocaching Magazin Adventskalender 2026: Reise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": 478.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "ingame Adventskalender 2026: täglich Gaming-Preise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
+      "pruefstatus": "version_7_geprueft",
       "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 250.0,
+      "preis_euro": 100.0,
+      "gesamtwert_euro": 300.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Grazia Magazin verlost 2 PERLWEISS Sets mit 50-Euro-dm-Gutschein",
+      "url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
+      "pruefstatus": "version_7_geprueft",
+      "status": "alle_einzelpreise_ab_50",
+      "preis_euro": 65.0,
+      "gesamtwert_euro": 130.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": 1000.0,
+      "gesamtwert_euro": null,
+      "preisstatus": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
+    },
+    {
+      "title": "Finkbeiner Dezember-Gewinnspiel: Warengutscheine für den Getränkeeinkauf gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "alle_einzelpreise_ab_50",
+      "preis_euro": 50.0,
       "gesamtwert_euro": 250.0,
       "preisstatus": "vollstaendig_berechnet",
       "alle_einzelpreise_ab_50": true,
@@ -969,813 +1143,639 @@
       "organizer_link_status": "kein_link_gefunden"
     },
     {
-      "title": "famila Gewinnspiel: zehn Marathon-Startplätze für Hamburg gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72514-famila-gewinnspiel-zehn-marathon-startplatze-fur-hamburg-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72514-famila-gewinnspiel-zehn-marathon-startplatze-fur-hamburg-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 140.0,
-      "gesamtwert_euro": 1400.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
-    },
-    {
-      "title": "NN.de Gewinnspiel: Tageskarten für die Franken-Therme",
-      "url": "https://www.12gewinn.de/gewinnspiel/72426-nn-de-gewinnspiel-tageskarten-fur-die-franken-therme",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/72426-nn-de-gewinnspiel-tageskarten-fur-die-franken-therme",
-      "pruefstatus": "version_6_geprueft",
-      "status": "alle_einzelpreise_ab_50",
-      "preis_euro": 58.0,
-      "gesamtwert_euro": 290.0,
-      "preisstatus": "vollstaendig_berechnet",
-      "alle_einzelpreise_ab_50": true,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "pflicht",
-      "review_status": "ausgeschlossen_werbung",
-      "organizer_link_status": "kein_link_gefunden"
-    },
-    {
-      "title": "Billabong verlost 500 € Gutschein für Adventure Division",
-      "url": "https://www.12gewinn.de/gewinnspiel/68404-billabong-adventskalender",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/68404-billabong-adventskalender",
-      "pruefstatus": "version_6_geprueft",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": "keine_preise_erkannt",
-      "alle_einzelpreise_ab_50": false,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
-    },
-    {
-      "title": "Land und Forst Gewinnspiel: JCB Teleskoplader jetzt gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/39982-land-und-forst-gewinnspiel-jcb-teleskoplader-jetzt-gewinnen",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/39982-land-und-forst-gewinnspiel-jcb-teleskoplader-jetzt-gewinnen",
-      "pruefstatus": "version_6_geprueft",
-      "status": "preis_unbekannt",
-      "preis_euro": 26100.0,
-      "gesamtwert_euro": null,
-      "preisstatus": "unvollstaendig_oder_mehrdeutig",
-      "alle_einzelpreise_ab_50": false,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
-    },
-    {
-      "title": "LizzyNet Adventskalender 2026: Bücherkiste und täglich Preise gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/69982-lizzynet-adventskalender",
-      "final_url": "https://www.12gewinn.de/gewinnspiel/69982-lizzynet-adventskalender",
-      "pruefstatus": "version_6_geprueft",
-      "status": "preis_unbekannt",
-      "preis_euro": null,
-      "gesamtwert_euro": null,
-      "preisstatus": "keine_preise_erkannt",
-      "alle_einzelpreise_ab_50": false,
-      "archiviert": false,
-      "deadline": null,
-      "deadline_status": "unbekannt",
-      "teilnahmegebiet_status": "nicht_bestaetigt",
-      "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "organizer_link_status": "kein_link_gefunden"
-    },
-    {
-      "title": "BMW M Special 2026: BMW M Modell für sechs Monate gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/67044-bmw-m-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "EWE hallo nachbar: iPhone 17 beim Kreuzworträtsel-Gewinnspiel gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/66725-ewe-hallo-nachbar-iphone-17-beim-kreuzwortratsel-gewinnspiel-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "MySelf Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Lindt Gewinnspiel: Europa-Park Familienreise für 4 Personen gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/62594-lindt-gewinnspiel-europa-park-familienreise-fur-4-personen-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Wärmewende Burgenland verlost Wärmepumpe im Wert von 20.000 Euro",
-      "url": "https://www.12gewinn.de/gewinnspiel/71384-warmewende-burgenland-verlost-warmepumpe-im-wert-von-20-000-euro",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "AIDA Adventskalender 2026: 34 Reisegutscheine zu 1.000 Euro gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/69024-aida-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
-      "url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Bild der Wissenschaft Neujahrsrätsel: Erlebnisgutschein und Musical-Tickets gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72760-bild-der-wissenschaft-neujahrsratsel-erlebnisgutschein-und-musical-tickets-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24 Türchen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68522-buchszene-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Penninger Gewinnspiel: Wellnesswochenende und Genießer-Preise gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/59792-penninger-gewinnspiel-wellnesswochenende-und-geniesser-preise-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Fischer Sports Gewinnspiel: Ski-Paket und Zillertal-Skiurlaub",
-      "url": "https://www.12gewinn.de/gewinnspiel/70098-fischer-sports-gewinnspiel-ski-paket-und-zillertal-skiurlaub",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Geocaching Magazin Adventskalender 2026: Reise gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/71180-geocaching-magazin-christian-gallus-verlag-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "ingame Adventskalender 2026: täglich Gaming-Preise gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/69935-ingame-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72012-aunts-uncles-weihnachtsgewinnspiel-100-euro-gutschein-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Grazia Magazin verlost 2 PERLWEISS Sets mit 50-Euro-dm-Gutschein",
-      "url": "https://www.12gewinn.de/gewinnspiel/71862-grazia-magazin-verlost-2-perlweiss-sets-mit-50-euro-dm-gutschein",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
-      "title": "Finkbeiner Dezember-Gewinnspiel: Warengutscheine für den Getränkeeinkauf gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/72704-finkbeiner-dezember-gewinnspiel-warengutscheine-fur-den-getrankeeinkauf-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
-    },
-    {
       "title": "Vebego Adventskalender 2026: Erlebnisgutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70013-vebego-adventskalender-2026-erlebnisgutscheine-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70013-vebego-adventskalender-2026-erlebnisgutscheine-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "preis_unbekannt",
+      "preis_euro": null,
+      "gesamtwert_euro": null,
+      "preisstatus": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "AIDA Gewinnspiel: 5.000-Euro-Reisegutschein für die Karibik gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70594-aida-gewinnspiel-5-000-euro-reisegutschein-fur-die-karibik-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
-      "bisherige_parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70594-aida-gewinnspiel-5-000-euro-reisegutschein-fur-die-karibik-gewinnen",
+      "pruefstatus": "version_7_geprueft",
+      "status": "alle_einzelpreise_ab_50",
+      "preis_euro": 5000.0,
+      "gesamtwert_euro": 5000.0,
+      "preisstatus": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "archiviert": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_status": "kein_link_gefunden"
     },
     {
       "title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70703-andechser-natur-gewinnspiel-15-genusspakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Leipzig Gewinnspiel: Reise mit Weinwanderung gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72635-leipzig-gewinnspiel-reise-mit-weinwanderung-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Stilpalast Adventskalender 2026: täglich gewinnen, Reise zum Auftakt",
       "url": "https://www.12gewinn.de/gewinnspiel/69532-stilpalast-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gameswelt verlost eine GeForce RTX 5080 im Fortnite-Design",
       "url": "https://www.12gewinn.de/gewinnspiel/71028-gameswelt-verlost-eine-geforce-rtx-5080-im-fortnite-design",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MeteoNews Adventskalender-Gewinnspiel: Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68015-meteonews-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Adventskalender 2026: Bei der Frankfurter Rundschau die Atari 2600+ Pac-Man Edition gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72828-frankfurter-rundschau-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos E-Auto fahren",
       "url": "https://www.12gewinn.de/gewinnspiel/71475-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-e-auto-fahren",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Cosmopolitan verlost Nintendo Switch 2 mit Zelda Ocarina of Time",
       "url": "https://www.12gewinn.de/gewinnspiel/72562-cosmopolitan-verlost-nintendo-switch-2-mit-zelda-ocarina-of-time",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "YogaWorld Adventskalender 2026: Los-Pakete für Traumhausverlosung gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69464-yogaworld-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "ARMBANDUHREN-Gewinnspiel: Viribus Unitis Triest Armbanduhr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72933-armbanduhren-gewinnspiel-viribus-unitis-triest-armbanduhr-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gesund ist bunt Gewinnspiel: Tropical-Islands-Reise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67097-gesund-ist-bunt-gewinnspiel-tropical-islands-reise-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "SOKRATIV Gewinnspiel: Costa-Rica-Reise für zwei Personen zu JUMANJI: OPEN WORLD",
       "url": "https://www.12gewinn.de/gewinnspiel/70969-sokrativ-gewinnspiel-costa-rica-reise-fur-zwei-personen-zu-jumanji-open-world",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Express-Gewinnspiel: 10 × 2 Tickets für China Lights im Kölner Zoo",
       "url": "https://www.12gewinn.de/gewinnspiel/71329-express-gewinnspiel-10-x-2-tickets-fur-china-lights-im-kolner-zoo",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Urlaub Tipps Gewinnspiel: Wellnessurlaub im Haslinger Hof gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/63591-urlaub-tipps-gewinnspiel-wellnessurlaub-im-haslinger-hof-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Müller verlost eine Reise für bis zu 4 Personen nach Disneyland Paris",
       "url": "https://www.12gewinn.de/gewinnspiel/65934-muller-verlost-eine-reise-fur-bis-zu-4-personen-nach-disneyland-paris",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Homeplaza Gewinnspiel: Apple iPhone 18 Pro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71829-homeplaza-gewinnspiel-apple-iphone-18-pro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Queer Gewinnspiel: Jumanji-Freikarten und Fanpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72428-queer-gewinnspiel-jumanji-freikarten-und-fanpakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Duracell Gewinnspiel: Fußballtrikots von Real Madrid und FC Barcelona gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65709-duracell-gewinnspiel-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Beyondpixels verlost ein Tray mit 24 Dosen Radlberger",
       "url": "https://www.12gewinn.de/gewinnspiel/72677-beyondpixels-verlost-ein-tray-mit-24-dosen-radlberger",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Speedlink CONUX Gaming-Headset bei NextGenGamersNet gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72064-speedlink-conux-gaming-headset-bei-nextgengamersnet-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Hallo München Gewinnspiel: Tickets für König der Löwen und Mamma Mia!",
       "url": "https://www.12gewinn.de/gewinnspiel/72025-hallo-munchen-gewinnspiel-tickets-fur-konig-der-lowen-und-mamma-mia",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und Matcha",
       "url": "https://www.12gewinn.de/gewinnspiel/69614-myself-verlost-5-pukka-wohlfuhl-sets-mit-bio-tee-und-matcha",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Autozeitung Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71433-autozeitung-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/71566-emp-gewinnspiel-2x2-tickets-fur-rock-im-park-2027",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72309-rossmann-gewinnspiel-wellnessurlaub-in-bad-fussing-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71414-myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Entertainment-Base verlost 2 DVDs von WASTEMAN",
       "url": "https://www.12gewinn.de/gewinnspiel/72740-entertainment-base-verlost-2-dvds-von-wasteman",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen",
       "url": "https://www.12gewinn.de/gewinnspiel/72284-eatsmarter-verlost-13-weinpakete-mit-deutschen-weinen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72918-spieletester-de-gewinnspiel-turtle-beach-mc7-gaming-maus-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69936-hardwareluxx-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Faber-Castell Malwettbewerb: Künstlerpaket, Familienurlaub und mehr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68183-faber-castell-malwettbewerb-kunstlerpaket-familienurlaub-und-mehr-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof",
       "url": "https://www.12gewinn.de/gewinnspiel/71317-wellnessfinder-verlost-wellnessurlaub-im-hotel-furstenhof",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit Frankia",
       "url": "https://www.12gewinn.de/gewinnspiel/70510-auto-motor-sport-verlost-zweiwochige-wohnmobilreise-mit-frankia",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "TV Movie verlost Hotelurlaub im Bayerischen Wald",
       "url": "https://www.12gewinn.de/gewinnspiel/72408-tv-movie-verlost-hotelurlaub-im-bayerischen-wald",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68857-ep-adventsgewinnspiel-jbl-tour-pro-2-kopfhorer-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72805-myself-gewinnspiel-zwei-schweppes-genusspakete-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschein für eine Kreuzfahrt gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68480-hapag-lloyd-cruises-gewinnspiel-5-000-euro-reisegutschein-fur-eine-kreuzfahrt-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro Controller gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72582-autozeitung-gewinnspiel-donkey-kong-bananza-und-pro-controller-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71521-the-watchmaker-neujahrsgewinnspiel-sicura-taucheruhr-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/61724-crabstone-gewinnspiel-vw-golf-r-line-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor",
       "url": "https://www.12gewinn.de/gewinnspiel/71924-radio3-verlost-die-cd-winter-tales-vom-rias-kammerchor",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
       "url": "https://www.12gewinn.de/gewinnspiel/65016-citti-markt-verlost-reise-nach-irland-nintendo-switch-2-und-mehr",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72875-myself-honor-watch-6-pro-smartwatch-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein Hagnau",
       "url": "https://www.12gewinn.de/gewinnspiel/72543-essen-trinken-gewinnspiel-weinpaket-vom-winzerverein-hagnau",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71970-ndr-buttenwarder-quiz-hoodies-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Daily Media Adventskalender 2026: Videospiele und Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69700-daily-media-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/69943-adac-verlost-tickets-fur-den-hallen-trial-ingolstadt-2027",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger und Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69025-agravis-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtung in Emden gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68492-nordseekrimiwelt-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Krone verlost Tickets für das Galakonzert zum Neujahr im Musikverein",
       "url": "https://www.12gewinn.de/gewinnspiel/72546-krone-verlost-tickets-fur-das-galakonzert-zum-neujahr-im-musikverein",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67777-lavazza-gewinnspiel-drei-assoluta-kaffeevollautomaten-plus-espresso-maestro-bohnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64563-audi-gewinnspiel-ski-wm-erlebnisreise-nach-crans-montana-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "PISA Adventskalender 2026: täglich Gewinne mit Games, Spielsachen und Filmpaketen",
       "url": "https://www.12gewinn.de/gewinnspiel/71680-pisa-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72093-turismo-de-canarias-kanarische-geschenkkorbe-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2 Familienkalender",
       "url": "https://www.12gewinn.de/gewinnspiel/72807-gewinnspiel-bei-beyondpixels-cozyla-calendar-plus-2-familienkalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Thule Aeroe Gewinnspiel: Fahrradträger und Kinderfahrradanhänger gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72228-thule-aeroe-gewinnspiel-fahrradtrager-und-kinderfahrradanhanger-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62892-crabstone-gewinnspiel-makita-werkzeugpaket-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Wochenspiegel verlost: Gewinnen Sie 2 × 2 Tickets für die Show „Beat it!\"",
       "url": "https://www.12gewinn.de/gewinnspiel/68847-wochenspiegel-verlost-gewinnen-sie-2-x-2-tickets-fur-die-show-beat-it",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72094-radfahren-leserumfrage-2026-fahrrader-und-weitere-gewinne-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72352-argon-weihnachts-gewinnspiel-signierte-horbuch-cds-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "The Newchurch Summit Gewinnspiel: Wochenende für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64205-the-newchurch-summit-gewinnspiel-wochenende-fur-zwei-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Hitchecker verlost zweimal das Notizbuch „Mein Filmplaner“",
       "url": "https://www.12gewinn.de/gewinnspiel/68235-hitchecker-verlost-zweimal-das-notizbuch-mein-filmplaner",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MEINE LIEBLINGE verlost Familienurlaub im Familotel",
       "url": "https://www.12gewinn.de/gewinnspiel/59412-meine-lieblinge-verlost-familienurlaub-im-familotel",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "ETO-Gewinnspiel: Balkonkraftwerk gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72930-eto-gewinnspiel-balkonkraftwerk-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Re:think München Adventskalender 2026 – Fairphone Smartphone gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70783-re-think-munchen-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Staatsschauspiel Dresden Adventskalender: Theaterkarten und Theatercard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69577-staatsschauspiel-dresden-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
       "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70065-tante-fanny-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Messe Gewinnspielseite",
       "url": "https://www.proaurum.de/gewinnspiel/messe/",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gutschein",
       "url": "https://www.12gewinn.de/gewinnspiel/72613-eat-club-tchibo-gutschein-im-wert-von-100-euro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Notebook",
       "url": "https://www.12gewinn.de/gewinnspiel/72997-mediamarkt-gewinnspiel-surface-laptop-und-microsoft-365-family-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "FUNKE FUN Gewinnspiel: Nikon Z5IIC Kamera-Kit gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72954-funke-fun-gewinnspiel-nikon-z5iic-kamera-kit-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72969-funke-fun-verlost-geschirr-set-von-villeroy-boch",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/72349-cad-t-solutions-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72192-aida-verlost-vip-tickets-fur-die-handball-wm-2027",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gutschein",
       "url": "https://www.12gewinn.de/gewinnspiel/72619-wmn-verlost-einen-tchibo-gutschein-jetzt-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Kurier Gewinnspiel: Luxusurlaub in den Alpen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68591-kurier-gewinnspiel-luxusurlaub-in-den-alpen-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Mountainbike",
       "url": "https://www.12gewinn.de/gewinnspiel/69821-bike-magazin-leserumfrage-mountainbike-und-rennrad-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Auto · Smartphone",
       "url": "https://www.12gewinn.de/gewinnspiel/68832-lingener-sterntaler-gewinnspiel-ein-jahr-mietwagen-im-seat-ibiza-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Spezi Haus Gewinnspiel: Wochenende in München gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72959-spezi-haus-gewinnspiel-wochenende-in-munchen-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Metal Hammer Leserpoll 2026: signierte Amon-Amarth-Gitarre gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72958-metal-hammer-leserpoll-2026-signierte-amon-amarth-gitarre-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Deutsches Weininstitut Gewinnspiel: 100-Euro-Gutschein von Jacques' Wein-Depot",
       "url": "https://www.12gewinn.de/gewinnspiel/69501-deutsches-weininstitut-gewinnspiel-100-euro-gutschein-von-jacques-wein-depot",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/69551-ingame-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Geld · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/70791-yellowchair-adventskalender",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Konzertkarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72799-gewinnspiel-2-karten-fur-das-sombr-konzert-bei-raiffeisen-niederosterreich-wien",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Bau-Welt Gewinnspiel: 200-Euro-tado-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71023-bau-welt-gewinnspiel-200-euro-tado-gutschein-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Notebook",
       "url": "https://www.12gewinn.de/gewinnspiel/70700-homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72964-knax-weihnachtsgewinnspiel-carrera-rennbahn-und-lernspiele-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Gewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     },
     {
       "title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
-      "pruefstatus": "version_6_ausstehend",
+      "pruefstatus": "version_7_ausstehend",
       "bisherige_parser_version": null
     }
   ]
