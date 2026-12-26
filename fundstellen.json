@@ -12,11 +12,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "ausgeschlossen_werbung",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "werbeeinwilligung": "pflicht",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
-      "last_checked_at": "2026-12-25T23:31:07.387885+00:00"
+      "last_checked_at": "2026-12-25T23:31:07.387885+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "20.000 € Bargeld gewinnen",
@@ -30,11 +31,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "ausgeschlossen_werbung",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "werbeeinwilligung": "pflicht",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
-      "last_checked_at": "2026-12-25T23:31:09.382202+00:00"
+      "last_checked_at": "2026-12-25T23:31:09.382202+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Samsung Galaxy S25 gewinnen",
@@ -48,11 +50,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "ausgeschlossen_werbung",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
       "werbeeinwilligung": "pflicht",
-      "last_checked_at": "2026-12-25T23:31:11.379101+00:00"
+      "last_checked_at": "2026-12-25T23:31:11.379101+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Ferrero Adventskalender: BMW 330e xDrive Touring gewinnen",
@@ -74,7 +77,8 @@
       "primary_prize_value": "330",
       "prize_value_euro": 330.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:13.289961+00:00"
+      "last_checked_at": "2026-12-25T23:31:13.289961+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "tesa Adventskalender: iPhone 18 Pro Max und Überraschungsboxen gewinnen",
@@ -86,11 +90,12 @@
       "money_mentions": [],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "18",
       "prize_value_euro": 18.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:15.321317+00:00"
+      "last_checked_at": "2026-12-25T23:31:15.321317+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Interliving Gewinnspiel: 10.000 Euro Einkaufsgutschein gewinnen",
@@ -107,11 +112,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "10",
       "prize_value_euro": 10.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:17.235263+00:00"
+      "last_checked_at": "2026-12-25T23:31:17.235263+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Guinness Adventskalender: OLED-Fernseher und Guinness-Fanartikel gewinnen",
@@ -123,11 +129,12 @@
       "money_mentions": [],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "26",
       "prize_value_euro": 26.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:18.993881+00:00"
+      "last_checked_at": "2026-12-25T23:31:18.993881+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "ERGO Gewinnspiel 2026: 20 iPhone 18 Pro Max gewinnen",
@@ -145,7 +152,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:20.885552+00:00"
+      "last_checked_at": "2026-12-25T23:31:20.885552+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Handyhase Adventskalender 2026: iPhone 18 Pro Max gewinnen",
@@ -165,7 +173,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:22.950527+00:00"
+      "last_checked_at": "2026-12-25T23:31:22.950527+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Sonnenklar.TV Adventskalender: Indienreise und drei weitere Reisen gewinnen",
@@ -186,7 +195,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "pflicht",
-      "last_checked_at": "2026-12-25T23:31:24.948001+00:00"
+      "last_checked_at": "2026-12-25T23:31:24.948001+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Lidl Weihnachtsgewinnspiel 2026: BMW X3 gewinnen",
@@ -204,7 +214,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "pflicht",
-      "last_checked_at": "2026-12-25T23:31:26.714787+00:00"
+      "last_checked_at": "2026-12-25T23:31:26.714787+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Ferrero Gewinnspiel: VW T-Roc und Schokopakete gewinnen",
@@ -219,11 +230,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:28.680131+00:00"
+      "last_checked_at": "2026-12-25T23:31:28.680131+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "EWE Gewinnspiel: iPhone 18 Pro mit 256 GB gewinnen",
@@ -235,11 +247,12 @@
       "money_mentions": [],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "18",
       "prize_value_euro": 18.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:30.670654+00:00"
+      "last_checked_at": "2026-12-25T23:31:30.670654+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "congstar Wintergewinnspiel: Google Pixel 11 Pro und Technikgewinne",
@@ -258,11 +271,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "11",
       "prize_value_euro": 11.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:32.451497+00:00"
+      "last_checked_at": "2026-12-25T23:31:32.451497+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "REWE Reisen Gewinnspiel: 1.000 Euro Reisegutschein gewinnen",
@@ -278,11 +292,12 @@
         "Einsendeschluss ist der 31.01.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:34.232752+00:00"
+      "last_checked_at": "2026-12-25T23:31:34.232752+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "BRISANT Adventskalender-Gewinnspiel: Überraschungspakete gewinnen",
@@ -296,11 +311,12 @@
         "Einsendeschluss war am 25.12.2026 . Laufende Gewinnspiele anzeigen → Das war zu gewinnen Hauptg"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:36.540242+00:00"
+      "last_checked_at": "2026-12-25T23:31:36.540242+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Velomotion Weihnachtsverlosung: Santa Cruz Vala AL E-Bike gewinnen",
@@ -321,7 +337,8 @@
       "primary_prize_value": "6200",
       "prize_value_euro": 6200.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:38.341632+00:00"
+      "last_checked_at": "2026-12-25T23:31:38.341632+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "HÖRZU Adventskalender 2026",
@@ -343,7 +360,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:40.111856+00:00"
+      "last_checked_at": "2026-12-25T23:31:40.111856+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "GQ Adventskalender Türchen 17: Gardasee-Reise gewinnen",
@@ -360,11 +378,12 @@
         "Einsendeschluss ist der 17.01.2027. Zum Gewinnspiel ↗ Reise · Adventskalender Das können Sie ge"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "17",
       "prize_value_euro": 17.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:42.037333+00:00"
+      "last_checked_at": "2026-12-25T23:31:42.037333+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "WDR 4 Gewinnspiel: 15 Geldgewinne im Wert von rund 50.000 Euro",
@@ -384,11 +403,12 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "primary_prize_value": "4",
       "prize_value_euro": 4.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:31:43.788199+00:00"
+      "last_checked_at": "2026-12-25T23:31:43.788199+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "famila Gewinnspiel: Rudergerät, iPhones und FIBO-Tickets gewinnen",
@@ -406,7 +426,7 @@
         "Einsendeschluss ist der 23.01.2027. Zum Gewinnspiel ↗ Smartphone Das können Sie gewinnen Hauptg"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.famila-nordost.de/gewinnspiel/sport/",
@@ -419,7 +439,8 @@
       "primary_prize_value": "2",
       "prize_value_euro": 2.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:16.192514+00:00"
+      "last_checked_at": "2026-12-25T23:36:16.192514+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Constantin Entertainment Comedy Adventskalender: 75.000 Euro Geldgewinn gewinnen",
@@ -446,7 +467,8 @@
       "primary_prize_value": "75",
       "prize_value_euro": 75.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:18.183967+00:00"
+      "last_checked_at": "2026-12-25T23:36:18.183967+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Deutschland macht Rente: 15-mal 10.000 Euro gewinnen",
@@ -460,7 +482,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.deutschland-macht-rente.de/",
@@ -473,7 +495,8 @@
       "primary_prize_value": "15",
       "prize_value_euro": 15.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:20.080839+00:00"
+      "last_checked_at": "2026-12-25T23:36:20.080839+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "WetterOnline Wintergewinnspiel: Reise im Wert von 5.000 Euro gewinnen",
@@ -490,7 +513,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.wetteronline.de/wetterticker/filmreife-momente-gesucht-mach-mit-beim-wintergewinnspiel--6c64021b-b8d9-4c45-9eb8-44676bd46621",
@@ -503,7 +526,8 @@
       "primary_prize_value": "5",
       "prize_value_euro": 5.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:21.853285+00:00"
+      "last_checked_at": "2026-12-25T23:36:21.853285+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Melitta X-Mas-Gewinnspiel: Kaffeevollautomaten gewinnen",
@@ -519,7 +543,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "ausgeschlossen_werbung",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.melitta.de/gewinnspiele",
@@ -532,7 +556,8 @@
       "primary_prize_value": "15",
       "prize_value_euro": 15.0,
       "werbeeinwilligung": "pflicht",
-      "last_checked_at": "2026-12-25T23:36:23.812850+00:00"
+      "last_checked_at": "2026-12-25T23:36:23.812850+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "AUTO BILD Markencheck: zwei Neuwagen im Wert von fast 70.000 Euro gewinnen",
@@ -563,7 +588,8 @@
       "primary_prize_value": "70",
       "prize_value_euro": 70.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:25.804385+00:00"
+      "last_checked_at": "2026-12-25T23:36:25.804385+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "BNN News-App Gewinnspiel: Apple iPhone duo gewinnen",
@@ -579,7 +605,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://service.bnn.de/gewinnspiel-news-app",
@@ -592,7 +618,8 @@
       "primary_prize_value": "11",
       "prize_value_euro": 11.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:27.724568+00:00"
+      "last_checked_at": "2026-12-25T23:36:27.724568+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Bonita Adventsgewinnspiel: Einkaufsgutschein über 500 Euro gewinnen",
@@ -623,7 +650,8 @@
       "primary_prize_value": "500",
       "prize_value_euro": 500.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:29.505798+00:00"
+      "last_checked_at": "2026-12-25T23:36:29.505798+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "CannaZen Adventskalender: PlayStation 5 mit GTA 6 und iPhone gewinnen",
@@ -638,7 +666,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://cannazen.de/xmas-gewinnspiel-ps5-gta-6-gewinnen-weihnachtskalender/",
@@ -651,7 +679,8 @@
       "primary_prize_value": "5",
       "prize_value_euro": 5.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:31.408579+00:00"
+      "last_checked_at": "2026-12-25T23:36:31.408579+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "GaultMillau Adventskalender 2026: Reise und Gourmet-Dinner gewinnen",
@@ -673,7 +702,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:33.613908+00:00"
+      "last_checked_at": "2026-12-25T23:36:33.613908+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Adventskalender vom BT Verlag: Espressomaschine gewinnen",
@@ -689,7 +719,7 @@
         "Teilnahmeschluss per Zufall ermittelt und per E-Mail benachrichtigt. Zum Gewinnspiel ↗ Adventska"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.cremagazin.de/hohoho/",
@@ -702,7 +732,8 @@
       "primary_prize_value": "1",
       "prize_value_euro": 1.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:35.650697+00:00"
+      "last_checked_at": "2026-12-25T23:36:35.650697+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Penny verlost Eishockey-Tickets für die PENNY DEL",
@@ -716,7 +747,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.penny.de/eishockey/tickets",
@@ -729,7 +760,8 @@
       "primary_prize_value": "2",
       "prize_value_euro": 2.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:37.309361+00:00"
+      "last_checked_at": "2026-12-25T23:36:37.309361+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Sport Conrad Gewinnspiel: Freeride-Reise nach Kanada für zwei",
@@ -758,7 +790,8 @@
       "primary_prize_value": "2028",
       "prize_value_euro": 2028.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:39.055240+00:00"
+      "last_checked_at": "2026-12-25T23:36:39.055240+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "RENNSTEIG Adventskalender 2026: 4 Werkzeugpakete gewinnen",
@@ -785,7 +818,8 @@
       "primary_prize_value": "2026",
       "prize_value_euro": 2026.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:40.818418+00:00"
+      "last_checked_at": "2026-12-25T23:36:40.818418+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen",
@@ -803,7 +837,7 @@
         "Teilnahmeschluss ist Mitternacht. Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit "
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
@@ -816,7 +850,8 @@
       "primary_prize_value": "40",
       "prize_value_euro": 40.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:42.719323+00:00"
+      "last_checked_at": "2026-12-25T23:36:42.719323+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "MediMax Adventsgewinnspiel: 55-Zoll-QLED-Fernseher gewinnen",
@@ -843,7 +878,8 @@
       "primary_prize_value": "55",
       "prize_value_euro": 55.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:44.708792+00:00"
+      "last_checked_at": "2026-12-25T23:36:44.708792+00:00",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "EscapeGame München verlost iPhone 18 Pro Max und weitere Apple-Preise",
@@ -863,7 +899,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://escapegame-muenchen.de/gewinnspiel/",
@@ -876,7 +912,8 @@
       "primary_prize_value": "18",
       "prize_value_euro": 18.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:46.483371+00:00"
+      "last_checked_at": "2026-12-25T23:36:46.483371+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Lecker-Gewinnspiel: Wellness-Reise im Hotel Lindenwirt gewinnen",
@@ -893,7 +930,7 @@
         "Einsendeschluss ist der 30.01.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
@@ -906,7 +943,8 @@
       "primary_prize_value": "4",
       "prize_value_euro": 4.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:48.252037+00:00"
+      "last_checked_at": "2026-12-25T23:36:48.252037+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Gigasport verlost Winterurlaub in Osttirol mit Skitourenfestival",
@@ -922,7 +960,7 @@
         "Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn"
       ],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.gigasport.at/gewinnspiel/gewinnspiel-4/",
@@ -935,7 +973,8 @@
       "primary_prize_value": "4",
       "prize_value_euro": 4.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:50.029316+00:00"
+      "last_checked_at": "2026-12-25T23:36:50.029316+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "TUI MAGIC LIFE Adventskalender: Clubreise und Merchandise-Pakete gewinnen",
@@ -953,7 +992,7 @@
       ],
       "deadline_mentions": [],
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [
         {
           "url": "https://www.magiclife.com/de/de/gewinnspiele/advent/",
@@ -966,7 +1005,8 @@
       "primary_prize_value": "7",
       "prize_value_euro": 7.0,
       "werbeeinwilligung": "unklar",
-      "last_checked_at": "2026-12-25T23:36:51.784901+00:00"
+      "last_checked_at": "2026-12-25T23:36:51.784901+00:00",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Freikarten für die CMT 2027 bei Reisemobil International",
@@ -974,7 +1014,7 @@
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "detail_title": "Freikarten für die CMT 2027 bei Reisemobil International | 12Gewinn",
       "detail_text": "Freikarten für die CMT 2027 bei Reisemobil International | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Freikarten 5x 2 Tageskarten (Freikarten) für die CMT 2027 auf der Messe Stuttgart mit geschätztem Wert von 31,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Reisemobil International. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
       "money_mentions": [
@@ -1003,7 +1043,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen",
@@ -1011,7 +1052,7 @@
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_checked": true,
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "detail_title": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen | 12Gewinn",
       "detail_text": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Pflegeset 5x sebamed Wohlfühl-Set mit Wellness Dusche 200 ml, Body-Milk 200 ml, Intensiver Handcreme Panthenol-Complex 75 ml, Creme mit 2 % Vitamin E 50 ml, sebamed Trinkflasche und sebamed Duschtuch mit geschätztem Wert von 35,00€ 10x sebamed Wohlfühl-Set mit Wellness Dusche 200 ml, Body-Milk 200 ml, Intensiver Handcreme Panthenol-Complex 75 ml, Creme mit 2 % Vitamin E 50 ml mit geschätztem Wert von 17,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Sebamed. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Adventstürchen, unabhängig vom jeweiligen Folgetürchen × Kostenlos die Gewinner-Mail 100 % kostenlos · Jederzeit abbestellbar Mit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach. Website Ihre E-Mail-Adresse Ich möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen. Datenschutzhinweise . Ihre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab. Anmelden & zum Gewinnspiel Direkt zum Gewinnspiel",
       "money_mentions": [
@@ -1047,7 +1088,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "N-JOY Gewinnspiel: iPhone 17 oder Galaxy S26 Ultra gewinnen",
@@ -1082,7 +1124,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Kaufhaus Stolz Gewinnspiel: iPhone 18 Pro und PS5 gewinnen",
@@ -1107,7 +1150,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "DBN Wintergewinnspiel: Aral-Tankgutscheine zu 500 Euro gewinnen",
@@ -1143,7 +1187,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Frag Mutti Adventsgewinnspiel: Allesschneider MYtiny von GRAEF gewinnen",
@@ -1178,7 +1223,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Ameropa Adventskalender 2026: Hotelgutschein für Berlin gewinnen",
@@ -1203,7 +1249,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Schrot&Korn Weihnachtsrätsel: Hotelurlaub in den Dolomiten gewinnen",
@@ -1254,7 +1301,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Bergwelten verlost einen CamperDays-Reisegutschein im Wert von 300 Euro",
@@ -1292,7 +1340,8 @@
       "deadline": "25.12.2026",
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Beat Adventskalender 2026: Plattenspieler und Gear gewinnen",
@@ -1462,7 +1511,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "AUDIO+stereoplay Leserwahl 2027: Verstärker gewinnen",
@@ -1589,7 +1639,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Wohnmobil-Gewinnspiel bei Crabstone: Luxus-Wohnmobil gewinnen",
@@ -1616,7 +1667,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Sport Conrad Gewinnspiel: Salomon Skischuh mit Bootfitting gewinnen",
@@ -1656,7 +1708,8 @@
       "deadline": "25.12.2026",
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "GÜMA verlost einen fabrikneuen Dethleffs Wohnwagen",
@@ -1691,7 +1744,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Best Western Weihnachtsgewinnspiel: Hotelgutschein für zwei Personen gewinnen",
@@ -1716,7 +1770,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Auto Motor Sport Adventskalender 2026 mit täglichen Gewinnen",
@@ -1741,7 +1796,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Fender Gewinnspiel: American Professional Bundle mit E-Gitarre",
@@ -1783,7 +1839,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Lecker Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
@@ -1820,7 +1877,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "ADAC Reisen Adventskalender 2026: Mittelmeer-Kreuzfahrt und Reisegutscheine gewinnen",
@@ -1855,7 +1913,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "MEDIMAX Adventsgewinnspiel 4. Advent: Lenovo Tablet gewinnen",
@@ -1890,7 +1949,8 @@
       "deadline": null,
       "organizer_link_candidates": [],
       "organizer_url": null,
-      "organizer_link_status": "kein_link_gefunden"
+      "organizer_link_status": "kein_link_gefunden",
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "wisotel Wintergewinnspiel: Aral-Tankgutscheine im Wert von 500 Euro gewinnen",
@@ -1903,7 +1963,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne",
@@ -1916,7 +1977,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
@@ -1950,7 +2012,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "HANSA-FLEX Gewinnspiel: 5 Media-Markt-Gutscheine zu je 200 Euro",
@@ -1965,7 +2028,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit Kaffeevollautomat und 24 Gewinnen",
@@ -1993,7 +2057,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen 1.000-Euro-LEGO-Paket tauschen",
@@ -2008,7 +2073,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei gewinnen",
@@ -2023,7 +2089,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
@@ -2038,7 +2105,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Caravaning Gewinnspiel: Wohnmobil gewinnen",
@@ -2053,7 +2121,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "sôltē Studios verlost Hochzeitslocation im Wert von 6.930 Euro",
@@ -2068,7 +2137,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutschein gewinnen",
@@ -2083,7 +2153,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "BikeX Adventskalender 2026: ABUS Bügelschloss und Fahrradpreise gewinnen",
@@ -2105,7 +2176,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "TV Movie Adventskalender 2026: täglich Technik-, Genuss- und Reisepreise gewinnen",
@@ -2120,7 +2192,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
@@ -2133,7 +2206,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Astrowoche Gewinnspiel: 3 Übernachtungen im Wellnesshotel Lindenwirt",
@@ -2150,7 +2224,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "AW Magazin: Aufenthalt im Designer Motel glockna gewinnen",
@@ -2167,7 +2242,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Tesdorpf Gewinnspiel: Sammlerbox Château Les Carmes Haut-Brion gewinnen",
@@ -2183,7 +2259,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Crabstone Gewinnspiel: Tesla Model 3 Performance gewinnen",
@@ -2200,7 +2277,8 @@
       ],
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Nordkurier verlost Mercedes-Benz CLA 200 Shooting Brake",
@@ -2215,7 +2293,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "COMPUTER BILD Adventskalender: Smart Ring gewinnen",
@@ -2232,7 +2311,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Hiphop.de Awards Voting: PlayStation 5 mit GTA VI gewinnen",
@@ -2247,7 +2327,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos Elektroauto fahren",
@@ -2262,7 +2343,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "GQ Magazin Adventskalender 2026: täglich hochwertige Preise gewinnen",
@@ -2280,7 +2362,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "SWR Ticketgewinnspiel: Benjamin von Stuckrad-Barre liest „Udo Fröhliche“",
@@ -2295,7 +2378,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "FAZEmag Adventskalender 2026: DJ-Set und Festival-Tickets gewinnen",
@@ -2308,7 +2392,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Vogue Adventskalender 2026: Türchen öffnen und Gewinne entdecken",
@@ -2326,7 +2411,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Thüringer Allgemeine Adventskalender: VIP-Pakete gewinnen",
@@ -2339,7 +2425,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "LandIDEE-Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
@@ -2356,7 +2443,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Kraut und Rüben Adventskalender 2026 mit Gartenpreisen gewinnen",
@@ -2369,7 +2457,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Spieletester.de verlost das JBL Quantum 250 Gaming-Headset",
@@ -2384,7 +2473,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Astrowoche Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
@@ -2402,7 +2492,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Bayern Digital Radio verlost 111 DAB+-Radios",
@@ -2417,7 +2508,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EP Gewinnspiel: JURA A8 Kaffeevollautomat gewinnen",
@@ -2430,7 +2522,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Sweet Stories Adventskalender Gewinnspiel: iPhone und Kaugummiautomaten gewinnen",
@@ -2443,7 +2536,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Auto Motor Sport Leserwahl BEST CARS 2027: Drei Elektroautos gewinnen",
@@ -2458,7 +2552,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Biowein Lenhart Adventskalender: 12 Flaschen Bio-Wein gewinnen",
@@ -2471,7 +2566,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "H@LL9000 Adventskalender 2026: Brettspiele gewinnen",
@@ -2497,7 +2593,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Personalshop Gewinnspiel: Rodel-WM-Reise für zwei Personen gewinnen",
@@ -2518,7 +2615,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Rot-Weiss Essen Adventskalender: Spirituosen-Paket gewinnen",
@@ -2539,7 +2637,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "AIDA Adventskalender 2026: Reisegutscheine gewinnen",
@@ -2557,7 +2656,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs und Wellness gewinnen",
@@ -2583,7 +2683,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im Weihnachtsgewinnspiel",
@@ -2602,7 +2703,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "TV Movie verlost Aufenthalt im Europa-Park für 4 Personen",
@@ -2622,7 +2724,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Spielbanken Bayern Adventskalender 2026: GoPro-Zubehör und Dinner gewinnen",
@@ -2639,7 +2742,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe Wien",
@@ -2657,8 +2761,9 @@
         "Einsendeschluss ist der 10.01.2027. Zum Gewinnspiel ↗ Reise Das können Sie gewinnen Hauptgewinn Messe-Tickets 10x 2"
       ],
       "werbeeinwilligung": "pflicht",
-      "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Bosch-Gewinnspiel Live & Blau: Schlaghammer und Akku-Werkzeuge gewinnen",
@@ -2677,7 +2782,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
@@ -2696,7 +2802,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner Mineralwasser gewinnen",
@@ -2715,7 +2822,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und Reisegutschein gewinnen",
@@ -2735,7 +2843,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen",
@@ -2752,7 +2861,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen",
@@ -2771,7 +2881,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "SpieleVZ.de Adventskalender 2026 – täglich Gaming-Gewinne gewinnen",
@@ -2788,7 +2899,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops und Spielzeugpaket gewinnen",
@@ -2805,7 +2917,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen",
@@ -2824,7 +2937,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027",
@@ -2842,7 +2956,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Home Company Gewinnspiel: Städtereise nach Sevilla und Möbelgutscheine gewinnen",
@@ -2864,7 +2979,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Paulaner verlost signierten Bortoleto-Helm mit Kunstdruck",
@@ -2882,7 +2998,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "TOUR-Leserumfrage-Gewinnspiel: Mountainbike und Rad gewinnen",
@@ -2905,7 +3022,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "TUI BLUE Gewinnspiel: 7 Nächte Sardinien All Inclusive für zwei gewinnen",
@@ -2920,7 +3038,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Lecker Gewinnspiel: Molinari Kaffee-Sets mit Tchibo Zubehör gewinnen",
@@ -2939,7 +3058,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Bergsteiger Wintergewinnspiel 2026: Skiurlaub für zwei gewinnen",
@@ -2977,7 +3097,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Sagasser Weihnachtsgewinnspiel: Gasgrill, PS5 und Gutscheine gewinnen",
@@ -2995,8 +3116,9 @@
         "Teilnahmeschluss wird per Zufall ausgelost, Gewinner müssen sich innerhalb von drei Tagen per E-Mail melden und erha"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "TAG24 Gewinnspiel: Veganes 4-Gänge-Menü für zwei im HECK-ART Chemnitz",
@@ -3016,7 +3138,8 @@
       ],
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Tour verlost 5 x 2 Tageskarten für die CMT Stuttgart",
@@ -3034,8 +3157,9 @@
         "Einsendeschluss ist der 31.12.2026. Zum Gewinnspiel ↗ Freikarten Das können Sie gewinnen Hauptgewinn Tageskarten 5x"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "bienen&natur Adventskalender 2026: Gartengeräte-Set und mehr gewinnen",
@@ -3050,7 +3174,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Dein Franz Kurzurlaub Gewinnspiel",
@@ -3065,7 +3190,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "SplashGames Weihnachtsgewinnspiel: LEGO Strandhaus und Disney-Preise gewinnen",
@@ -3088,7 +3214,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "REWE Gewinnspiel: VIP-Tickets für Preußen Münster gewinnen",
@@ -3107,7 +3234,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "famila Gewinnspiel: zehn Marathon-Startplätze für Hamburg gewinnen",
@@ -3126,7 +3254,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "NN.de Gewinnspiel: Tageskarten für die Franken-Therme",
@@ -3145,7 +3274,8 @@
       ],
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Billabong verlost 500 € Gutschein für Adventure Division",
@@ -3162,7 +3292,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Land und Forst Gewinnspiel: JCB Teleskoplader jetzt gewinnen",
@@ -3184,7 +3315,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "LizzyNet Adventskalender 2026: Bücherkiste und täglich Preise gewinnen",
@@ -3201,7 +3333,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "BMW M Special 2026: BMW M Modell für sechs Monate gewinnen",
@@ -3219,8 +3352,9 @@
         "Teilnahmeschluss ist der 27.12.2026, 23:59 Uhr. Voraussetzung sind Volljährigkeit, ein Wohnsitz oder gewöhnlicher Au"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "EWE hallo nachbar: iPhone 17 beim Kreuzworträtsel-Gewinnspiel gewinnen",
@@ -3237,7 +3371,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
@@ -3256,8 +3391,9 @@
         "Einsendeschluss ist der 27.01.2027. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Haupt"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Lindt Gewinnspiel: Europa-Park Familienreise für 4 Personen gewinnen",
@@ -3277,8 +3413,9 @@
         "Teilnahmeschluss am 31.01.2027, die Auslosung erfolgt am 01.02.2027 per Zufallsprinzip. Teilnahm"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Wärmewende Burgenland verlost Wärmepumpe im Wert von 20.000 Euro",
@@ -3300,8 +3437,9 @@
       "prize_value_euro": 20.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "pflicht",
-      "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "AIDA Adventskalender 2026: 34 Reisegutscheine zu 1.000 Euro gewinnen",
@@ -3319,7 +3457,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
@@ -3338,8 +3477,9 @@
         "Teilnahmeschluss ist der 26.12.2026, die Auslosung findet am Folgetag statt; die Gewinner werden"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Bild der Wissenschaft Neujahrsrätsel: Erlebnisgutschein und Musical-Tickets gewinnen",
@@ -3365,7 +3505,8 @@
       ],
       "werbeeinwilligung": "pflicht",
       "review_status": "ausgeschlossen_werbung",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
@@ -3379,8 +3520,9 @@
       "prize_value_euro": 2.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24 Türchen",
@@ -3397,7 +3539,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Penninger Gewinnspiel: Wellnesswochenende und Genießer-Preise gewinnen",
@@ -3416,7 +3559,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Fischer Sports Gewinnspiel: Ski-Paket und Zillertal-Skiurlaub",
@@ -3433,8 +3577,9 @@
       "prize_value_euro": 2.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Geocaching Magazin Adventskalender 2026: Reise gewinnen",
@@ -3462,7 +3607,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "ingame Adventskalender 2026: täglich Gaming-Preise gewinnen",
@@ -3479,7 +3625,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein gewinnen",
@@ -3497,7 +3644,8 @@
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Grazia Magazin verlost 2 PERLWEISS Sets mit 50-Euro-dm-Gutschein",
@@ -3516,8 +3664,9 @@
         "Einsendeschluss ist der 11.01.2027. Zum Gewinnspiel ↗ Produkt-Paket Das können Sie gewinnen Hau"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
@@ -3537,8 +3686,9 @@
         "Einsendeschluss ist der 31. März 2027, die Ziehung erfolgt ab April 2027 unter allen richtigen "
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Finkbeiner Dezember-Gewinnspiel: Warengutscheine für den Getränkeeinkauf gewinnen",
@@ -3558,7 +3708,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Vebego Adventskalender 2026: Erlebnisgutscheine gewinnen",
@@ -3578,7 +3729,8 @@
       ],
       "werbeeinwilligung": "unklar",
       "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "AIDA Gewinnspiel: 5.000-Euro-Reisegutschein für die Karibik gewinnen",
@@ -3595,8 +3747,9 @@
       "prize_value_euro": 5.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen",
@@ -3614,8 +3767,9 @@
       "prize_value_euro": 15.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
@@ -3633,8 +3787,9 @@
         "Einsendeschluss ist der 31.12.2026 um 23:59 Uhr; eine Barauszahlung der Preise ist ausgeschloss"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
-      "detail_checked": true
+      "review_status": "ausgeschlossen_unter_mindestwert",
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Leipzig Gewinnspiel: Reise mit Weinwanderung gewinnen",
@@ -3682,7 +3837,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Stilpalast Adventskalender 2026: täglich gewinnen, Reise zum Auftakt",
@@ -3718,7 +3874,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
@@ -3766,7 +3923,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Gameswelt verlost eine GeForce RTX 5080 im Fortnite-Design",
@@ -3800,7 +3958,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "MeteoNews Adventskalender-Gewinnspiel: Reisegutschein gewinnen",
@@ -3824,7 +3983,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Adventskalender 2026: Bei der Frankfurter Rundschau die Atari 2600+ Pac-Man Edition gewinnen",
@@ -3858,7 +4018,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos E-Auto fahren",
@@ -3892,7 +4053,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Cosmopolitan verlost Nintendo Switch 2 mit Zelda Ocarina of Time",
@@ -3926,7 +4088,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "YogaWorld Adventskalender 2026: Los-Pakete für Traumhausverlosung gewinnen",
@@ -3950,7 +4113,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "ARMBANDUHREN-Gewinnspiel: Viribus Unitis Triest Armbanduhr gewinnen",
@@ -3984,7 +4148,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Gesund ist bunt Gewinnspiel: Tropical-Islands-Reise gewinnen",
@@ -4008,7 +4173,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "SOKRATIV Gewinnspiel: Costa-Rica-Reise für zwei Personen zu JUMANJI: OPEN WORLD",
@@ -4063,7 +4229,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Express-Gewinnspiel: 10 × 2 Tickets für China Lights im Kölner Zoo",
@@ -4097,7 +4264,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Urlaub Tipps Gewinnspiel: Wellnessurlaub im Haslinger Hof gewinnen",
@@ -4121,7 +4289,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Müller verlost eine Reise für bis zu 4 Personen nach Disneyland Paris",
@@ -4145,7 +4314,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Homeplaza Gewinnspiel: Apple iPhone 18 Pro gewinnen",
@@ -4179,7 +4349,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Queer Gewinnspiel: Jumanji-Freikarten und Fanpakete gewinnen",
@@ -4217,7 +4388,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Duracell Gewinnspiel: Fußballtrikots von Real Madrid und FC Barcelona gewinnen",
@@ -4258,7 +4430,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_erkannt"
     },
     {
       "title": "Beyondpixels verlost ein Tray mit 24 Dosen Radlberger",
@@ -4295,7 +4468,8 @@
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Speedlink CONUX Gaming-Headset bei NextGenGamersNet gewinnen",
@@ -4325,382 +4499,404 @@
       "prize_item_count": 1,
       "deadline": null,
       "werbeeinwilligung": "unklar",
-      "review_status": "manuell_pruefen",
+      "review_status": "ausgeschlossen_unter_mindestwert",
       "organizer_link_candidates": [],
       "organizer_url": null,
       "organizer_link_status": "kein_link_gefunden",
-      "detail_checked": true
+      "detail_checked": true,
+      "quality_status": "unter_mindestwert"
     },
     {
       "title": "Hallo München Gewinnspiel: Tickets für König der Löwen und Mamma Mia!",
       "url": "https://www.12gewinn.de/gewinnspiel/72025-hallo-munchen-gewinnspiel-tickets-fur-konig-der-lowen-und-mamma-mia",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und Matcha",
       "url": "https://www.12gewinn.de/gewinnspiel/69614-myself-verlost-5-pukka-wohlfuhl-sets-mit-bio-tee-und-matcha",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Autozeitung Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71433-autozeitung-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/71566-emp-gewinnspiel-2x2-tickets-fur-rock-im-park-2027",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72309-rossmann-gewinnspiel-wellnessurlaub-in-bad-fussing-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71414-myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Entertainment-Base verlost 2 DVDs von WASTEMAN",
       "url": "https://www.12gewinn.de/gewinnspiel/72740-entertainment-base-verlost-2-dvds-von-wasteman",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen",
       "url": "https://www.12gewinn.de/gewinnspiel/72284-eatsmarter-verlost-13-weinpakete-mit-deutschen-weinen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72918-spieletester-de-gewinnspiel-turtle-beach-mc7-gaming-maus-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69936-hardwareluxx-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Faber-Castell Malwettbewerb: Künstlerpaket, Familienurlaub und mehr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68183-faber-castell-malwettbewerb-kunstlerpaket-familienurlaub-und-mehr-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof",
       "url": "https://www.12gewinn.de/gewinnspiel/71317-wellnessfinder-verlost-wellnessurlaub-im-hotel-furstenhof",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit Frankia",
       "url": "https://www.12gewinn.de/gewinnspiel/70510-auto-motor-sport-verlost-zweiwochige-wohnmobilreise-mit-frankia",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "TV Movie verlost Hotelurlaub im Bayerischen Wald",
       "url": "https://www.12gewinn.de/gewinnspiel/72408-tv-movie-verlost-hotelurlaub-im-bayerischen-wald",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68857-ep-adventsgewinnspiel-jbl-tour-pro-2-kopfhorer-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72805-myself-gewinnspiel-zwei-schweppes-genusspakete-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschein für eine Kreuzfahrt gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68480-hapag-lloyd-cruises-gewinnspiel-5-000-euro-reisegutschein-fur-eine-kreuzfahrt-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro Controller gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72582-autozeitung-gewinnspiel-donkey-kong-bananza-und-pro-controller-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71521-the-watchmaker-neujahrsgewinnspiel-sicura-taucheruhr-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/61724-crabstone-gewinnspiel-vw-golf-r-line-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor",
       "url": "https://www.12gewinn.de/gewinnspiel/71924-radio3-verlost-die-cd-winter-tales-vom-rias-kammerchor",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
       "url": "https://www.12gewinn.de/gewinnspiel/65016-citti-markt-verlost-reise-nach-irland-nintendo-switch-2-und-mehr",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72875-myself-honor-watch-6-pro-smartwatch-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein Hagnau",
       "url": "https://www.12gewinn.de/gewinnspiel/72543-essen-trinken-gewinnspiel-weinpaket-vom-winzerverein-hagnau",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71970-ndr-buttenwarder-quiz-hoodies-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Daily Media Adventskalender 2026: Videospiele und Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69700-daily-media-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/69943-adac-verlost-tickets-fur-den-hallen-trial-ingolstadt-2027",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger und Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69025-agravis-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtung in Emden gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68492-nordseekrimiwelt-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Krone verlost Tickets für das Galakonzert zum Neujahr im Musikverein",
       "url": "https://www.12gewinn.de/gewinnspiel/72546-krone-verlost-tickets-fur-das-galakonzert-zum-neujahr-im-musikverein",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67777-lavazza-gewinnspiel-drei-assoluta-kaffeevollautomaten-plus-espresso-maestro-bohnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64563-audi-gewinnspiel-ski-wm-erlebnisreise-nach-crans-montana-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "PISA Adventskalender 2026: täglich Gewinne mit Games, Spielsachen und Filmpaketen",
       "url": "https://www.12gewinn.de/gewinnspiel/71680-pisa-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72093-turismo-de-canarias-kanarische-geschenkkorbe-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2 Familienkalender",
       "url": "https://www.12gewinn.de/gewinnspiel/72807-gewinnspiel-bei-beyondpixels-cozyla-calendar-plus-2-familienkalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Thule Aeroe Gewinnspiel: Fahrradträger und Kinderfahrradanhänger gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72228-thule-aeroe-gewinnspiel-fahrradtrager-und-kinderfahrradanhanger-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/62892-crabstone-gewinnspiel-makita-werkzeugpaket-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Wochenspiegel verlost: Gewinnen Sie 2 × 2 Tickets für die Show „Beat it!\"",
       "url": "https://www.12gewinn.de/gewinnspiel/68847-wochenspiegel-verlost-gewinnen-sie-2-x-2-tickets-fur-die-show-beat-it",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72094-radfahren-leserumfrage-2026-fahrrader-und-weitere-gewinne-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72352-argon-weihnachts-gewinnspiel-signierte-horbuch-cds-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "The Newchurch Summit Gewinnspiel: Wochenende für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64205-the-newchurch-summit-gewinnspiel-wochenende-fur-zwei-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Hitchecker verlost zweimal das Notizbuch „Mein Filmplaner“",
       "url": "https://www.12gewinn.de/gewinnspiel/68235-hitchecker-verlost-zweimal-das-notizbuch-mein-filmplaner",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MEINE LIEBLINGE verlost Familienurlaub im Familotel",
       "url": "https://www.12gewinn.de/gewinnspiel/59412-meine-lieblinge-verlost-familienurlaub-im-familotel",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "ETO-Gewinnspiel: Balkonkraftwerk gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72930-eto-gewinnspiel-balkonkraftwerk-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Re:think München Adventskalender 2026 – Fairphone Smartphone gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70783-re-think-munchen-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Staatsschauspiel Dresden Adventskalender: Theaterkarten und Theatercard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69577-staatsschauspiel-dresden-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
       "url": "https://www.12gewinn.de/gewinnspiel/69144-blick-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72931-gameswelt-most-wanted-2027-kopfhorer-rc-car-und-figuren-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71460-myself-gewinnspiel-kitchenaid-kuchenmaschine-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72341-literaturcafe-gewinnspiel-eurotrash-buchpakete-mit-kinokarten",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65029-medical-beauty-for-cosmetics-gewinnspiel-2-wertgutscheine-zu-je-100-eur-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70065-tante-fanny-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
+      "status": "ungeprueft",
+      "quality_status": "preis_manuell_pruefen"
     },
     {
       "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/60783-eatsmarter-verlost-5-ahornsirup-genusspakete-im-wert-von-850-euro",
       "source": "12Gewinn – Ohne alle Pflichten",
-      "status": "ungeprueft"
-    },
-    {
-      "title": "Zum Hauptinhalt springen",
-      "url": "https://www.proaurum.de/gewinnspiel/#maincontent",
-      "source": "pro aurum",
       "status": "ungeprueft",
-      "detail_checked": false
-    },
-    {
-      "title": "Zur Suche springen",
-      "url": "https://www.proaurum.de/gewinnspiel/#search",
-      "source": "pro aurum",
-      "status": "ungeprueft",
-      "detail_checked": false
-    },
-    {
-      "title": "Social Media Gewinnspielseite",
-      "url": "https://www.proaurum.de/gewinnspiel/social-media/",
-      "source": "pro aurum",
-      "status": "ungeprueft",
-      "detail_checked": false
-    },
-    {
-      "title": "Newsroom Gewinnspielseite",
-      "url": "https://www.proaurum.de/gewinnspiel/newsroom/",
-      "source": "pro aurum",
-      "status": "ungeprueft",
-      "detail_checked": false
-    },
-    {
-      "title": "Messe Gewinnspielseite",
-      "url": "https://www.proaurum.de/gewinnspiel/messe/",
-      "source": "pro aurum",
-      "status": "ungeprueft",
-      "detail_checked": false
+      "quality_status": "preis_manuell_pruefen"
     }
   ]
 }
