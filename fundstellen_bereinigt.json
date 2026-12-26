@@ -1,10 +1,10 @@
 {
   "meta": {
     "referenzdatum": "2026-12-26",
-    "eingang_anzahl": 253,
+    "eingang_anzahl": 270,
     "freigegeben": 0,
-    "manuell_pruefen": 193,
-    "ausgeschlossen": 60,
+    "manuell_pruefen": 151,
+    "ausgeschlossen": 119,
     "fehlende_quellen_aus_quellen_json": [
       "GewinnArena",
       "pro aurum",
@@ -174,15 +174,13 @@
       "detail_text_bereinigt": "Smartphone · Adventskalender tesa Adventskalender: iPhone 18 Pro Max und Überraschungsboxen gewinnen Gewinnspiel von tesa Der Adventskalender von tesa besteht aus 24 Türchen mit jeweils einer weihnachtlichen Frage, die täglich ab 8 Uhr geöffnet werden können. Die Anfangsbuchstaben der Antworten ergeben den 24-stelligen Lösungssatz, der ab dem 24.12. bis zum 31.12. über das Teilnahmeformular auf der Kalenderseite eingereicht wird. Als Gewinne sind ein iPhone 18 als Hauptgewinn sowie 24 Überraschungsboxen mit tesa Produktpaketen rund ums Kleben und Befestigen ausgelobt. Der Teilnahmeweg erfordert die Eingabe einer E-Mail-Adresse im Formular, die Bestätigung über den Link in der eingehenden E-Mail, die Sicherheitsabfrage sowie die Confirmation von Teilnahmebedingungen und Datenschutzangaben; die Newsletter-Anmeldung im Formular ist eine freiwillige Zusatzoption. Ein Kauf, ein Nutzerkonto oder eine Social-Media-Aktion sind nicht erforderlich. Zum Gewinnspiel ↗ Smartphone · Adventskalender Das können Sie gewinnen Hauptgewinn Smartphone 1x Apple iPhone 18 Pro Max mit 256 GB Speicher 24x tesa Überraschungsbox mit Produktpaket rund ums Kleben und Befestigen Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von tesa. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: ein Türchen pro Tag und Person, Lösungssatz bis 31.12. einreichen",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -237,15 +235,13 @@
       "detail_text_bereinigt": "Adventskalender Guinness Adventskalender: OLED-Fernseher und Guinness-Fanartikel gewinnen Gewinnspiel von Guinness Beim Guinness Adventskalender-Gewinnspiel verlost die Radeberger Gruppe KG in sechs Runden zwischen dem 26. November und dem 31. Dezember 2026 insgesamt 353 Preise, darunter 100 GUINNESS Duffle Bags, 100 GUINNESS Shut-the-Box-Würfelspiele, 100 GUINNESS Weihnachtskugeln, 50 GUINNESS Kuscheldecken, zwei mit GUINNESS und GUINNESS 0.0 Dosen halb befüllte Kühlschränke sowie ein Samsung OLED Fernseher mit 65 Zoll inklusive Soundbar. Zur Teilnahme wird auf der Gewinnspielseite eine Quizfrage zur Brauerei Guinness beantwortet und das Formular mit Vorname, Nachname und E-Mail-Adresse abgesendet; dabei sind die Teilnahmebedingungen sowie der Datenschutz- und Cookie-Hinweis zu bestätigen. Teilnehmen können Personen ab 18 Jahren mit Wohnsitz in Deutschland, pro Gewinner ist höchstens ein Gewinn möglich. Die Preise werden per Los ermittelt, die Weihnachtskugeln am 9. Dezember 2026, die übrigen Runden am 11. Januar 2027; die Gewinner werden per E-Mail kontaktiert und müssen innerhalb von fünf Tagen ihre Anschrift übermitteln. Zum Gewinnspiel ↗ Adventskalender Das können Sie gewinnen Hauptgewinn Fernseher 100x GUINNESS Duffle Bag (1. Adventsrunde) 100x GUINNESS Shut the Box Würfelspiel (2. Adventsrunde) 100x GUINNESS Weihnachtskugel (Nikolaus-Runde) 50x GUINNESS Kuscheldecke (3. Adventsrunde) 2x GUINNESS Kühlschrank, je zur Hälfte befüllt mit GUINNESS Draught und GUINNESS 0.0 Dosen 1x Samsung OLED Fernseher 65 Zoll inklusive Soundbar Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Guinness. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Gewinnrunde (sechs Runden), maximal ein Gewinn pro Person",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -557,13 +553,13 @@
       "detail_text_bereinigt": "E-Bike Velomotion Weihnachtsverlosung: Santa Cruz Vala AL E-Bike gewinnen Gewinnspiel von Velomotion Bei der Velomotion Weihnachtsverlosung wird ein Santa Cruz Vala AL Deore 6200 verlost, ein E-Mountainbike mit Aluminiumrahmen, Bosch Performance Line CX, 600-Wh-Akku und 160/150 mm Federweg, das die Redaktion mit einem Wert von 5.000 Euro angibt. Teilgenommen wird über das in den Artikel eingebettete Gewinnspielformular, anschließend verifiziert die eigene E-Mail-Adresse die Teilnahme. Der Newsletter ist freiwillig und keine Teilnahmevoraussetzung; die Mailadresse wird nach Abschluss der Verlosung gelöscht und nur an Santa Cruz weitergegeben. Zugelassen sind Teilnehmer ab 18 Jahren, ausgenommen Redaktionsmitglieder und deren Angehörige; ausgeliefert wird nur nach Deutschland oder Österreich und der Gewinner muss innerhalb von zehn Tagen auf die Benachrichtigung antworten. Einsendeschluss ist der 18.01.2027. Zum Gewinnspiel ↗ E-Bike Das können Sie gewinnen Hauptgewinn E-Bike 1x Santa Cruz Vala AL Deore 6200 E-Mountainbike, Aluminiumrahmen, Bosch Performance Line CX, 600 Wh im Wert von 5000,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Velomotion. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2027-01-18",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "freiwillig",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "wert_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -591,14 +587,13 @@
       "detail_text_bereinigt": "Adventskalender HÖRZU Adventskalender 2026 Gewinnspiel von HÖRZU Der HÖRZU Adventskalender der FUNKE Mediengruppe bietet 24 nummerierte Türchen mit täglichen Gewinnchancen, präsentiert auf der Plattform funke.fun. Zu den ausgelobten Preisen zählen eine Nikon Z5IIC mit NIKKOR Z 24-50 mm im Gesamtwert von 1.978 Euro, ein SANDISK Creator Phone SSD 1 TB sowie Kaffeevorräte von Tchibo. Nach dem Öffnen eines Türchens wird ein kleines Puzzle gelöst, danach füllt man das Teilnahmeformular mit Name, Anschrift, E-Mail-Adresse und teils weiteren Kontaktdaten aus und schickt es ab. Die Teilnahme ist kostenlos, nur aus Deutschland und ab 18 Jahren möglich; Mehrfachteilnahmen sind erlaubt, die Gewinner werden per Los ermittelt und per E-Mail benachrichtigt. Für das Türchen mit der Nikon-Kamera ist der Teilnahmeschluss der 27.01.2027, 23:59 Uhr. Zum Gewinnspiel ↗ Adventskalender Das können Sie gewinnen Hauptgewinn Kamera 01.12.: 1 × Nikon Z5IIC mit NIKKOR Z 24–50 mm (1.978 €) 02.12.: 2 × Tchibo Molinari Kaffeevorrat mit Zubehör (je ca. 125 €) 03.12.: 1 × SANDISK Creator Phone SSD 1 TB (249,99 €) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von HÖRZU. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme je Türchen möglich",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2027-01-27",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -625,14 +620,13 @@
       "detail_text_bereinigt": "Reise · Adventskalender GQ Adventskalender Türchen 17: Gardasee-Reise gewinnen Gewinnspiel von GQ GQ verlost im Türchen 17 seines Adventskalenders einen Gutschein im Wert von 2.250 Euro: 3 Übernachtungen für 2 Personen inklusive Halbpension im Fünf-Sterne-Resort STROBLHOF Lake Garda oberhalb von Gargnano am Westufer des Gardasees, mit Wellnessbereich, Sky Pool, Restaurantterrasse und Padel-Court. Teilnehmen kann, wer über 18 Jahre alt ist und einen Wohnsitz in Deutschland hat; die Reiseabwicklung und Terminfestlegung erfolgen direkt über den Preissponsor. Die Teilnahme ist kostenlos und läuft über das Formular auf der GQ-Seite, in dem Vorname, Nachname und E-Mail-Adresse angegeben sowie die Teilnahmebedingungen und die Datenschutzerklärung bestätigt werden müssen. Ein Newsletter-Abo ist freiwillig, mehrfache Einsendungen derselben Person werden nicht berücksichtigt. Einsendeschluss ist der 17.01.2027. Zum Gewinnspiel ↗ Reise · Adventskalender Das können Sie gewinnen Hauptgewinn Reise 1x Reisegutschein für 3 Übernachtungen für 2 Personen inklusive Halbpension im STROBLHOF Lake Garda (Fünf-Sterne-Resort in Gargnano am Gardasee) mit Wellnessbereich und Sky Pool im Wert von 2250,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von GQ. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2027-01-17",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -745,15 +739,13 @@
       "detail_text_bereinigt": "Geld · Adventskalender Constantin Entertainment Comedy Adventskalender: 75.000 Euro Geldgewinn gewinnen Gewinnspiel von Constantin Entertainment Der Comedy Adventskalender 2026 ist ein Online-Gewinnspiel der Constantin Entertainment GmbH. Vom 1. bis 24. Dezember 2026 öffnet sich täglich ein Türchen mit einem weihnachtlichen Kurzfilm, in dem eine dreistellige Tageszahl versteckt ist; am 24. Dezember wird erklärt, wie die Zahlen in Buchstaben umgewandelt werden, die dann selbstständig zum finalen Lösungswort angeordnet werden müssen. Zu gewinnen ist ein Geldgewinn von 75.000 Euro, der per Los am 2. Januar 2027 unter allen berechtigten Teilnehmern ermittelt und an genau eine Person ausgezahlt wird. Für die Verlosung muss zwischen dem 24. Dezember 2026, 00:00 Uhr, und dem 1. Januar 2027, 23:59 Uhr, das korrekte Lösungswort zusammen mit Name, E-Mail-Adresse und Telefonnummer über das Kontaktformular auf der Webseite übermittelt werden; teilnehmen können Personen ab 18 Jahren mit dauerhaftem Wohnsitz in Deutschland, Österreich oder der Schweiz. Freiwillig lässt sich zusätzlich an jedem Veröffentlichungstag die Tageszahl auf der Landingpage eintragen, was je Tag einen weiteren Los-Eintrag ergibt, höchstens 24; die Teilnahme ist unabhängig von einem Einkauf oder Abonnement bei Amazon. Zum Gewinnspiel ↗ Geld · Adventskalender Das können Sie gewinnen Hauptgewinn Geldgewinn 1x Geldgewinn 75.000 Euro (einmalige Auszahlung an eine Gewinnerin bzw. einen Gewinner) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Constantin Entertainment. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person; Türchen täglich, pro Tag ein freiwilliges Zusatzlos (max. 24)",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1001,13 +993,13 @@
       "detail_text_bereinigt": "Gutschein Bonita Adventsgewinnspiel: Einkaufsgutschein über 500 Euro gewinnen Gewinnspiel von Bonita Bonita verlost im Adventsgewinnspiel „Adventszauber“ sechs Einkaufsgutscheine: einen über 500 Euro, zwei über je 250 Euro und drei über je 100 Euro, einlösbar ausschließlich in Bonita-Filialen und nicht im Onlineshop. Die Teilnahme erfolgt über das Online-Formular auf bonita.de mit Angaben zu Name, Anschrift, E-Mail, Telefonnummer und Geburtsdatum. Eine Newsletter-Anmeldung ist freiwillig, teilnahmeberechtigt sind nur volljährige Personen, Mitarbeitende der Bonita GmbH und deren Angehörige sind ausgeschlossen. Die Gewinner werden nach Teilnahmeschluss ausgelost und bis zum 06.01.2027 per E-Mail benachrichtigt; meldet man sich nicht innerhalb von 5 Werktagen, verfällt der Gewinn. Teilnahme vom 20.12.2026 bis zum 26.12.2026. Zum Gewinnspiel ↗ Gutschein Das können Sie gewinnen Hauptgewinn Einkaufsgutschein 1x Bonita-Einkaufsgutschein über 500 Euro, einlösbar in Bonita-Filialen 2x Bonita-Einkaufsgutschein über 250 Euro, einlösbar in Bonita-Filialen 3x Bonita-Einkaufsgutschein über 100 Euro, einlösbar in Bonita-Filialen Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Bonita. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren.",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2027-01-06",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "freiwillig",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "wert_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -1116,15 +1108,13 @@
       "detail_text_bereinigt": "Adventskalender Adventskalender vom BT Verlag: Espressomaschine gewinnen Gewinnspiel von BT Verlag Der BT Verlag verlost im crema Magazin Adventskalender „Ho Ho Ho“ vom 1. bis 31. Dezember 2026 an jedem der 24 Türchen einen Preis. Genannt sind unter anderem eine Gastroback Design Espressomaschine Advanced Urban Duo (Tag 1), ein Kabo Kaffee-Jahresabo mit vier Lieferungen im Wert von 350 Euro (Tag 3), die Siebträgermaschine Gaggia Classic Up (Tag 4) und der Kaffeevollautomat De'Longhi Eletta Ultra (Tag 5). Teilgenommen wird kostenlos über das Formular am jeweiligen Türchen mit Vorname, Nachname, Straße und Hausnummer, PLZ, Ort sowie E-Mail-Adresse. Pro Person ist je Türchen genau eine Teilnahme erlaubt; alle geöffneten Türchen bleiben bis zum 31. Dezember 2026, 23:59 Uhr deutscher Zeit offen. Teilnahmeberechtigt sind volljährige Personen mit Wohnsitz in Deutschland, die Gewinner werden nach Teilnahmeschluss per Zufall ermittelt und per E-Mail benachrichtigt. Zum Gewinnspiel ↗ Adventskalender Das können Sie gewinnen Hauptgewinn Espressomaschine 1x Gastroback Design Espressomaschine Advanced Urban Duo (01.12.) 1x Kabo Kaffee Jahresabo mit vier Lieferungen (03.12.) im Wert von 350 € 1x Gaggia Classic Up Siebträgermaschine (04.12.) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BT Verlag. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Türchen",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1280,15 +1270,13 @@
       "detail_text_bereinigt": "Reise · Adventskalender Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen Gewinnspiel von Welt Beim vierteiligen Adventsrätsel von WELT AM SONNTAG, durchgeführt von der Axel Springer Deutschland GmbH mit Kooperationspartnern und Preissponsoren, gibt es an jedem Advents-Wochenende Preise im Gesamtwert von 40.000 Euro zu gewinnen. In der Runde zum 1. Advent werden eine sechstägige nicko-cruises-Flusskreuzfahrt für zwei Personen auf der RHEIN SYMPHONIE von Köln über Rotterdam und Amsterdam im Wert von 2.500 Euro, ein Hotelgutschein über 2.500 Euro für das Romantik Hotel Jagdhaus Eiden am Zwischenahner Meer, drei Breville-Kaffeevollautomaten Prima Latte AutoLuxe im Set mit Contigo-Thermobechern sowie ein dreitägiger Aufenthalt im Chalet superior für vier Personen im Gradonna Mountain Resort verlost. Zum Mitmachen wird das Rätselbild gelöst und das Lösungswort kostenlos über das Online-Formular oder per Telefon/SMS eingereicht; die Teilnahme ist nur einmal pro Person möglich. Für die erste Runde läuft die Aktion vom 28. November bis zum 6. Dezember 2026, Teilnahmeschluss ist Mitternacht. Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Hauptwohnsitz in Deutschland; die Gewinner werden ausgelost und per E-Mail oder Post benachrichtigt, eine Barauszahlung oder Übertragung des Preisanspruchs ist ausgeschlossen. Zum Gewinnspiel ↗ Reise · Adventskalender Das können Sie gewinnen Hauptgewinn Reise 1x 6-tägige Flusskreuzfahrt für 2 Personen mit nicko cruises auf der RHEIN SYMPHONIE (Köln–Rotterdam–Amsterdam, Vollpension, Kabine Oberdeck) im Wert von 2500,00€ 1x Hotel-Gutschein über 2.500 € für das Romantik Hotel Jagdhaus Eiden am Zwischenahner Meer 3x Breville Prima Latte AutoLuxe Kaffeevollautomat im Set mit Contigo-Thermobechern 1x 3 Nächte im Chalet superior für 4 Personen im Gradonna Mountain Resort inklusive Frühstückskorb und Wellnessbereich Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Welt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal pro Person Zeitaufwand: ca. 5 Minuten.",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1600,14 +1588,13 @@
       "detail_text_bereinigt": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Pflegeset 5x sebamed Wohlfühl-Set mit Wellness Dusche 200 ml, Body-Milk 200 ml, Intensiver Handcreme Panthenol-Complex 75 ml, Creme mit 2 % Vitamin E 50 ml, sebamed Trinkflasche und sebamed Duschtuch mit geschätztem Wert von 35,00€ 10x sebamed Wohlfühl-Set mit Wellness Dusche 200 ml, Body-Milk 200 ml, Intensiver Handcreme Panthenol-Complex 75 ml, Creme mit 2 % Vitamin E 50 ml mit geschätztem Wert von 17,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Sebamed. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Adventstürchen, unabhängig vom jeweiligen Folgetürchen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 345.0,
       "gesamtwert_euro": 345.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1784,14 +1771,13 @@
       "detail_text_bereinigt": "Frag Mutti Adventsgewinnspiel: Allesschneider MYtiny von… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Allesschneider 2x Klappbarer Allesschneider MYtiny von GRAEF inklusive Restehalter im Wert von 280,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Frag Mutti. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 560.0,
       "gesamtwert_euro": 560.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1822,15 +1808,13 @@
       "detail_text_bereinigt": "Ameropa Adventskalender 2026: Hotelgutscheine | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Hotelgutschein 1x Hotelgutschein NH Berlin Alexanderplatz, 2 Nächte für 2 Personen inklusive Frühstück Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Ameropa. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Adventswoche, Teilnahme von Sonntag bis Samstag ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -1887,14 +1871,13 @@
       "detail_text_bereinigt": "Schrot&Korn Weihnachtsrätsel: Hotelurlaub in den Dolomiten | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x Boutique Biohotel Gitschberg (Dolomiten): 2 Übernachtungen für 2 Personen im Doppelzimmer inkl. ¾-Bio-Kulinarium und 2 Massagen zu je 50 Minuten im Wert von 1000,00€ 5x Tictoys Binabo, extra großes Set mit 240 Chips auf Zuckerbasis im Wert von 90,00€ 9x Warmies Slippies Boots (erwärmbar, Hirsekorn-Lavendel-Füllung) mit Neck Warmer Delux in Beige im Wert von 50,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Schrot&Korn. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person Zeitaufwand: ca. 3 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 1900.0,
       "gesamtwert_euro": 1900.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2440,15 +2423,13 @@
       "detail_text_bereinigt": "Best Western Weihnachtsgewinnspiel: Hotelgutschein für… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Hotelgutschein 1x Hotelgutschein: 2 Übernachtungen inkl. Frühstück für 2 Personen im Best Western Plus Hotel Dresden City 1x Hotelgutschein: 2 Übernachtungen inkl. Frühstück für 2 Personen im Best Western Premier Castanea Resort Hotel (Lüneburg/Adendorf) 1x Hotelgutschein: 2 Übernachtungen inkl. Frühstück für 2 Personen im Best Western Plus Ostseehotel Waldschlösschen (Ostseebad Prerow) 1x Hotelgutschein: 2 Übernachtungen inkl. Frühstück für 2 Personen im b'mine Düsseldorf, WorldHotels Crafted Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Best Western Hotels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: nur einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2479,15 +2460,13 @@
       "detail_text_bereinigt": "Auto Motor Sport Adventskalender 2026 mit täglichen… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Wallbox 1x Teufel ULTIMA 25 AKTIV 2 (1.12.) 1x CITIZEN Promaster Marine Eco-Drive (2.12.) 1x Wallbox go-e Charger CORE (3.12.) 1x Sonos Era 300 (4.12.) 1x CITIZEN Tsuyosa 60 Automatic (5.12.) 1x Nintendo-Spielepaket (6.12.) 1x CITIZEN Promaster Wave Tracker (7.12.) 1x KPM & Bugatti To-Drive Cup (8.12.) 1x Jochen Schweizer Tourenwagen Racing im Winter (9.12.) 2x METROPOLITAN ACCESSOIRES Taschen-Set (10.12.) 1x Mattel Spieleset (11.12.) 1x Carrera DIGITAL 132 Set und Oracle Red Bull Racing RB22 (12.12.) 1x AMS+ Jahresabo (13.12.) 1x KPM & Bugatti Aviator Cup Tall (14.12.) 1x LEGO Ideas Godzilla Bauset (15.12.) 1x CITIZEN TSUYOSA Shore Navy (16.12.) 1x Emporio Armani Sea Explorer (17.12.) 1x CITIZEN TSUYOSA Shore Limited Edition 2026 (18.12.) 1x Mattel Spieleset (19.12.) 1x BULOVA Marine Star B Automatikuhr (20.12.) 1x McLaren MCL39 Click System (21.12.) 1x CITIZEN Automatikuhr TSUYOSA (22.12.) 1x Mattel Spieleset (23.12.) 1x MENNEKES AMTRON 4You 560 11 C2 Wallbox (24.12.) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Auto Motor Sport. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Türchen, täglich ein Türchen; Antwort binnen einer Woche einreichen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2633,15 +2612,13 @@
       "detail_text_bereinigt": "ADAC Reisen Adventskalender 2026: Mittelmeer-Kreuzfahrt… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kreuzfahrt 1x 500-Euro-Reisegutschein von AIDA Cruises 2x Lufthansa-Koffer in Handgepäckgröße 1x 250-Euro-Reisegutschein der DERTOUR Group 1x HX Ocean-Bottle-Paket mit Trinkflasche, Tasche und Heißgetränkbehälter 1x 500-Euro-Reisegutschein von alltours 1x Plantours Adventszauber-Flusskreuzfahrt für 2 Personen, 2 Nächte auf dem Rhein (Außenkabine, Vollpension) 1x Amadeus Wellnesspaket mit Rituals-Set und Bademantel 1x 150-Euro-Mietwagengutschein von SIXT 1x Irland-Rucksack mit Goodies (Trinkflasche, Mütze, Whisky-Fläschchen, Kofferanhänger, Notizbuch, Stift) 1x 200-Euro-Online-Reisegutschein von ADAC Reisen 1x ANA-Koffer in Handgepäckgröße 1x Romantik Hotels Kleine-Auszeit-Gutschein über 599 Euro (2 Übernachtungen für 2 Personen inkl. Frühstück und Menü) 1x Swiss Travel Pass für 3 Tage (2. Klasse) von bahnurlaub.de 1x 150-Euro-Reisegutschein von Chamäleon 1x ADAC Reisen Goodiepaket (UrlaubsMatch-Spiel, Kofferanhänger, Kofferband, Turnbeutel, Strandball, Mappe, Wetbag) 1x 200-Euro-Reisegutschein von Explorer 1x Studiosus-Rucksack mit Goodies (Regenschirm, Schlüsselanhänger, Heißgetränkbehälter, Wagenchip) 1x 100-Euro-Reisegutschein von nicko cruises 1x 2 Übernachtungen im Superior-Doppelzimmer im MAREBALTIC Boltenhagen für 2 Personen inkl. Frühstück (TUI) 1x 7 Nächte im Hotel Atlantis**** auf Kos für 2 Personen, Doppelzimmer All Inclusive ohne Flug (schauinsland-reisen) 1x 250-Euro-Mietwagengutschein von Sunny Cars 1x 7-tägige Mittelmeer-Kreuzfahrt für 2 Personen auf Costa Smeralda oder Costa Toscana, Balkonkabine inkl. MyItalian-Genusspaket Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von ADAC Reisen. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: je Türchen einmal per Website-Formular und einmal über Instagram ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2682,14 +2659,13 @@
       "detail_text_bereinigt": "MEDIMAX Adventsgewinnspiel 4. Advent: Lenovo Tablet | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tablet 1x Lenovo Tab Plus Gen 2 Tablet-PC inklusive Clear Case mit geschätztem Wert von 429,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MediMax. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person im Aktionszeitraum ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 429.0,
       "gesamtwert_euro": 429.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2770,15 +2746,13 @@
       "detail_text_bereinigt": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen 37 Tagespreise: Gutscheine, Eintritts- und VIP-Karten, Familienjahreskarten, Wellness-Arrangements, Elektrogeräte, Trikots, Koffer und Rucksäcke Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von OP Online. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -2923,12 +2897,13 @@
       "detail_text_bereinigt": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gaming-Hardware Türchen 1 (bis 01.12., 23:59 Uhr): DualSense Wireless-Controller Chroma Teal mit Astro-Bot-Merchpaket (79,99 €, geschätzt) Türchen 2 (bis 02.12., 23:59 Uhr): 2x Bluey's Quest For The Gold Pen, Nintendo Switch 2 (je 49,99 €) Türchen 3 (bis 03.12., 23:59 Uhr): World of Tanks HEAT Code 1 (51 €) Türchen 3 (bis 03.12., 23:59 Uhr): 2x World of Tanks HEAT Code 2 (je 27 €) Türchen 4 (bis 04.12., 23:59 Uhr): Hunting Simulator 3, PS5 (39,90 €) Türchen 5 (bis 05.12., 23:59 Uhr): Kingdom Come Deliverance I und II plus Hot Wheels Infinite Rush, PS5-Paket (150 €, geschätzt) Türchen 5 (bis 05.12., 23:59 Uhr): identisches Xbox-Paket (150 €, geschätzt) Türchen 6 (bis 06.12., 23:59 Uhr): CHERRY XTRFY K63W Pro Compact Ultra-Wideband (179,99 €) Türchen 7 (bis 07.12., 23:59 Uhr): 5x Warding Witches, PC (je 12,99 €, geschätzt) Türchen 8 (bis 08.12., 23:59 Uhr): Scapade MagCard Pro (49,99 €) Türchen 9 (bis 09.12., 23:59 Uhr): 2x Sesame Street: Freunde und Spaß, Nintendo Switch (je 29,99 €) Türchen 10 (bis 10.12., 23:59 Uhr): 5x World of Warships PC-Key (je 20 €) Türchen 11 (bis 11.12., 23:59 Uhr): Gear.Club Unlimited 3, PS5 (49,99 €, geschätzt) Türchen 12 (bis 12.12., 23:59 Uhr): Laifen Wave Pro elektrische Zahnbürste, Stainless Steel (120 €, geschätzt) Türchen 13 (bis 13.12., 23:59 Uhr): 7x Indie-Spiele einzeln verlost: Lacuna, Sticky Business und Orbital Bullet je Nintendo Switch, ENCODYA, Leisure Suit Larry Das komplette Vergnügen, Pizza Connection Box und Pizza Connection 3 je PC (je 15 bis 25 €, geschätzt) Türchen 14 (bis 14.12., 23:59 Uhr): 3x ZURU XSHOT Insanity Blitz Hammer Dartblaster (je 30 €, geschätzt) Türchen 15 (bis 15.12., 23:59 Uhr): 2x Sudden Strike 5, Steam Key (je 49,99 €, geschätzt) Türchen 16 (bis 16.12., 23:59 Uhr): World of Tanks PC-Code mit Tier-X-Panzer M60, 5.000 Gold, 3D-Stil Hellraiser, 3D-Aufsatz Thunderstrike und 30 Tagen Premium Account (129 €, geschätzt, vom Veranstalter mit 140 US-Dollar angegeben) Türchen 17 (bis 17.12., 23:59 Uhr): 2x Solarpunk, Nintendo Switch 2 (je 39,99 €, geschätzt) Türchen 18 (bis 18.12., 23:59 Uhr): RENPHO MorphoScan Nova Körperanalysewaage (200 €, geschätzt) Türchen 19 (bis 19.12., 23:59 Uhr): 6x HORSE CLUB Ride West, je 3 für PS5 und Nintendo Switch 2 (je 39,99 €, geschätzt) Türchen 21 (bis 21.12., 23:59 Uhr): 3x ProFuse Premium Software-Key mit lebenslanger Lizenz (je 50 €, geschätzt) Türchen 22 (bis 22.12., 23:59 Uhr): Thomas Kinkade Studios Harry Potter Hagrid's Hut, 1.000-Teile-Puzzle (15 €, geschätzt) Türchen 23 (bis 23.12., 23:59 Uhr): 2x Nintendo-Paket mit Nintendo Switch Sports Resort, Orbitals und Merch (je 90 €, geschätzt) Türchen 24 (bis 24.12., 23:59 Uhr): Audio-Technica ATH-M50xBT2 kabelloser Kopfhörer (199 €, geschätzt) Türchen 25 (bis 25.12., 23:59 Uhr): Carrera GO!!! Formula Track Attack Rennbahn (99 €, geschätzt) Türchen 26 (bis 26.12., 23:59 Uhr): Dying Light 2 Stay Human Collector's Edition (200 €, geschätzt) Türchen 27 (bis 27.12., 23:59 Uhr): WWE 2K26 Monday Night War Edition, PS5 (100 €, geschätzt) Türchen 28 (bis 28.12., 23:59 Uhr): NACON Gaming-Maus GM-105 Urban Camo (15 €, geschätzt) Türchen 29 (bis 29.12., 23:59 Uhr): Train Sim World 7, Steam (40 €, geschätzt) Türchen 30 (bis 30.12., 23:59 Uhr): Yu-Gi-Oh! Sammelkarten-Bundle mit 5x Beyond the Brave Booster Pack, 2x Magnificent Maestros, 5x Glorious Victors Booster Pack, 1x Jaden und Yubel Game Mat und 2x The Chronicles Card Sleeves (60 €, geschätzt) Türchen 31 (bis 31.12., 23:59 Uhr): Victrix Pro BFG Reloaded Wireless Controller (200 €, geschätzt) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von TestingBuddies. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 12 Jahren. Teilnahme: einmal je Person und Türchen, Mehrfachteilnahmen führen zum Ausschluss ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 49.99,
       "gesamtwert_euro": null,
       "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
+        "adventskalender_abgelaufen",
         "unter_mindestwert_50eur"
       ]
     },
@@ -3134,13 +3109,13 @@
       "detail_text_bereinigt": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kaffeevollautomat 1x PlayStation 5 (1 TB) mit Spiel „GTA 6“ im Wert von 700,00€ 1x Genusszeit-Box Havelland mit regionalen Produkten im Wert von 59,00€ 1x Pittiplatsch-Weihnachtslicht aus dem Erzgebirge (limitiert) 1x Näh- und Quiltmaschine SINGER 9960 mit Zubehör im Wert von 516,00€ 1x 2 Konzertkarten Herbert Grönemeyer, Waldbühne Berlin, 16.06.2027 1x Stollenpaket mit 4 Laiben vom Bäckermeister Holger Schüren im Wert von 60,00€ 1x Kaffeevollautomat Siemens EQ700 classic im Wert von 949,00€ 1x Tankgutschein im Wert von 100,00€ 1x Sandmännchen-Gartenzwerg, 40 cm 1x 2 Konzertkarten Ralf Schmitz „Schmitzmän“, Uber Arena Berlin, 12.02.2027 1x Lama- und Alpaka-Zeit auf dem Freizeithof Tigermotte für bis zu 5 Personen im Wert von 80,00€ 1x Fensterputzroboter ECOVACS WINBOT W2S Omni im Wert von 319,00€ 1x 6 Flaschen Fläminger Genussöle im Wert von 30,00€ 1x 2 Konzertkarten James Blunt, Uber Arena Berlin, 20.03.2027 1x Präsentbox der Klosterfelder Senfmühle (Gewürze, Öle, Senf) im Wert von 75,00€ 1x 1 Nacht Ferienwohnung auf dem Muli-Hof Lychen mit Kremserfahrt für 2 Personen im Wert von 180,00€ 1x Intersport-Gutschein im Wert von 100,00€ 1x Pralinen der Confiserie Felicitas im Wert von 75,00€ 1x 2 Tageskarten Kristall-Therme Bad Wilsnack im Wert von 90,00€ 1x Annaberger Faltstern, rot, 70 cm im Wert von 51,00€ 1x 2 Karten „Unser Blauer Planet III“ live in Concert, Uber Arena Berlin, 09.05.2027 1x Gasgrill BURNHARD FRED Deluxe, 3-Brenner im Wert von 900,00€ 1x 2 Konzertkarten Take That, Waldbühne Berlin, 12.06.2027 1x Fressnapf-Gutschein im Wert von 100,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Antenne Brandenburg. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme pro Person möglich, höchstens ein Preis pro Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2027-06-16",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 700.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "werbeeinwilligung_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -3182,14 +3157,13 @@
       "detail_text_bereinigt": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn LEGO-Paket 20x LEGO-Überraschungspaket mit neun Sets (u. a. Passagierflugzeug, Eisenbahn, Schloss Hogwarts, Gremlins Gizzmo, Snoopys Hundehütte, Chrysantheme, Pferdestall, Ferrari SF-24, Baumhaus), 1.000 € Warenwert Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von SWR3. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 16 Jahren. Zeitaufwand: ca. 5 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 20000.0,
       "gesamtwert_euro": 20000.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -3223,15 +3197,13 @@
       "detail_text_bereinigt": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kreuzfahrt Tagesgewinne noch nicht bekannt Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Ahoi-Schiff. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen über die Aktionsseite, zusätzlich je einmal über Instagram und TikTok ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -3413,14 +3385,13 @@
       "detail_text_bereinigt": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutsch… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Einkaufsgutschein 1x Einkaufsgutschein im Wert von 300 € für die Scheck-in-Märkte Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Scheck-in Center. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 300.0,
       "gesamtwert_euro": 300.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -3499,13 +3470,13 @@
       "detail_text_bereinigt": "BikeX Adventskalender 2026: ABUS Bügelschloss und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Fahrradbremse 1x TRP EVO PRO 40/20 Limited Edition Fahrradbremsen-Set im Wert von 799,00€ 1x ELITE Rivo Rollentrainer im Wert von 539,00€ 1x ABUS GRANIT Super Extreme 2500 Bügelschloss im Wert von 299,95€ 1x Busch + Müller Core Highbeam Akku-Scheinwerfer 1x Bryton Rider S510 GPS-Radcomputer 1x Hope Tubeless Ventile (ein Paar) 1x Swisseye Flow Sportbrille 1x Blackroll Fascia Gun Massagepistole 1x by.schulz G.2 ST Federsattelstütze 1x Teufel Airy Sports TWS 2 Sportkopfhörer 1x Deuter Attack 16 Mountainbike-Rucksack 1x kommit-Paket mit Bike-Zugsystem im Wert von 109,85€ 1x Endura Hoodie und Hose 1x Topeak E-Booster Digital Mini Fahrradpumpe im Wert von 109,95€ 1x Kapitän Ohlsen Pflege-Set im Wert von 100,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BikeX. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: Teilnahme an jedem Türchen möglich, für alle Türchen bis 31.12.2026 ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": "2026-12-31",
-      "status_zeit": "laufend_oder_offen",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 799.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "werbeeinwilligung_unklar"
+        "beendet_vor_2026-12-26"
       ]
     },
     {
@@ -3925,14 +3896,13 @@
       "detail_text_bereinigt": "COMPUTER BILD Adventskalender: Smart Ring gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Smart Ring 1x 1 × RingConn Gen 3 Smart Ring inklusive Lade-Etui und Größen-Kit mit geschätztem Wert von 349,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von COMPUTER BILD. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 349.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -4200,15 +4170,13 @@
       "detail_text_bereinigt": "FAZEmag Adventskalender 2026: DJ-Set und Festival-Tickets | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn DJ-Set 1x AlphaTheta XDJ-AN All-in-One-DJ-System inklusive Kopfhörer HDJ-F9 1x DJ-Mischpult Ecler NUO4.0F 1x Ortofon Concorde Elite MKII Twinset (2 DJ-Tonabnehmer) 1x Audio-Software Steinberg Cubase 16 1x Kaffeemaschine Ninja Luxe Café Mini 2026-12-03: 1x Kopfhörer beyerdynamic DT 700 PRO X 1x Kabellose Kopfhörer AIAIAI TMA-2 DJ Wireless 1x Smart-Lautsprecher Sonos Play 1x DJ-Kopfhörer Technics EAH-DJ1200 2026-12-02: 1x Jahrespass 2027 für 2 Personen, Fusion Club 1x Bootshaus-Show für 2 Personen inklusive Hotelübernachtung 1x Jahrespass für 2 Personen, Dockland Open Air 2x Sea You Festival Full Weekend Ticket inklusive Camping 2x Nibirii Festival Full Weekend Ticket inklusive Camping 1x 2 Tickets Wurzelfestival 1x 2 Tickets Docklands Festival 1x 2 Tickets 3000Grad Festival 1x Kiesgrube Season-Pass 2027 1x Lautstärke-Normalisierungs-Software waveAlign (Einmalkauf-Lizenz) 1x Sonnenbrille Neubau Milo 2026-12-04: 4x Hydro Flask Travel Mug with Flip Sip Cap (355 ml) 4x OHROPAX Raver-Bundle (Ohrstöpsel-Paket) 2026-12-01: 1x Decksaver Black Edition Schutzabdeckung 1x TOI TOI & DIXI Fan-Paket Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von FAZEmag. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich, insgesamt bis zu 24 Teilnahmen Zeitaufwand: ca. 5 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -4305,15 +4273,13 @@
       "detail_text_bereinigt": "Thüringer Allgemeine Adventskalender: VIP-Pakete gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn VIP-Paket 5x VIP-Paket für das Große Weihnachtssingen 2026 in Jena (2 Sitzplätze, Parkplatz, Verzehrgutschein) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Thüringer Allgemeine. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Türchen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -4411,15 +4377,13 @@
       "detail_text_bereinigt": "Kraut und Rüben Adventskalender 2026: Regenfass | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Regenfass 1x Regenfass von Beckmann 1x Handgeschmiedetes Gartenwerkzeug von KRUMPHOLZ 1x Gutschein für ein Back-Seminar der Manz Backakademie 1x Bio-Wein-Abo von Delinat 1x Einkaufsgutschein von Graen Biologische Baustoffe 1x Einkaufsgutschein von VITALA 1x Futterhäuschen von WARD Gartenbedarf 1x Buchpaket vom Ravensburger Verlag 1x Hunde-Genusspaket von GREEN PETFOOD 1x Glühwein-Winterpaket von WINZZ 1x Genuss-Paket von Sonnentor 1x Honig-Geschenke-Set von Honig Reinmuth 1x Tickets für den Lichterzauber auf den Baumwipfelpfaden der Erlebnis-Akademie 1x Pflanzenstärkungsmittel von deNatura 1x Tickets für die IGA Ruhrgebiet 2027 1x Kräuteröle von Soliform 1x Senfprodukte der Historischen Senfmühle Monschau 1x Getränke-Winterspezialitäten von Wolfra Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Kraut und Rüben. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Gewinnspieltag pro Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -4660,15 +4624,13 @@
       "detail_text_bereinigt": "Sweet Stories Adventskalender Gewinnspiel: iPhone und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Smartphone 1x iPhone der neuesten Generation 4x Kaugummiautomat von Sweet Stories® inklusive Kaugummi-Nachfüllpackung 10x Überraschungspaket mit Produkten aus dem Sweet-Stories®-Sortiment Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Sweet Stories. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person während des gesamten Adventskalenders ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -4749,15 +4711,13 @@
       "detail_text_bereinigt": "Biowein Lenhart Adventskalender: 12 Flaschen Bio-Wein | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Weinpaket 1x 12 Flaschen Bio-Wein (eine Flasche pro Monat, Auswahl durch das Weingut), versandkostenfrei AT/DE oder Abholung ab Hof Wien 3x Überraschungsmagnum Bio-Wein (1,5 l) aus den Instagram-Türchen 10 und 21 Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Biowein Lenhart. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal pro Person am Kalender; je Instagram-Verlosung einmal pro Person und Spiel ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -5254,14 +5214,13 @@
       "detail_text_bereinigt": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Yu-Gi-Oh!-Paket 1x Großes Yu-Gi-Oh!-TCG-Paket (5 Beyond-the-Brave-Booster, 2 Magnificent Maestros, 5 Glorious-Victors-Booster, Jaden-&-Yubel-Spielmatte, 50 Card Sleeves) mit geschätztem Wert von 95,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Beyond Pixels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 95.0,
       "gesamtwert_euro": 95.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -5737,14 +5696,13 @@
       "detail_text_bereinigt": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tablet 1x Apple iPad Air (Tablet) mit geschätztem Wert von 699,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von VR-Bank Ellwangen. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 14 Jahren. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 699.0,
       "gesamtwert_euro": 699.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -5940,15 +5898,13 @@
       "detail_text_bereinigt": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Spielzeugpaket 2x „The Mandalorian – Das ist der Weg\" (Panini Comics, Taschenbuch) 3x „Berlinoir – City of Blood\" (Carlsen Comics, Hardcover) 1x „Avatar – Der Herr der Elemente: Das offizielle Zeichenbuch\" (Cross Cult) 3x Funko-Pop-Figurenset „Dandadan\" mit Okarun, Momo Ayase, Seiko Ayase und Turbo Granny 1x Disney-Magie-Paket mit 6 Artikeln (singende Anna-Puppe Die Eiskönigin/Mattel, interaktives Stitch-Plüschtier/Just Play, Cars Piston Cup Stunt-Speedway-Set/Mattel, Toy Story 5 Plüschfigur Buzz Lightyear/Simba, Pop! Jumbo Spider-Man Brand New Day/Funko, Star Wars AERO Trinkflasche und Brotzeitdose/Scoolii) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Seriesly Awesome. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich je Person, pro Türchen eine Einsendung ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -6869,12 +6825,13 @@
       "detail_text_bereinigt": "Sagasser Weihnachtsgewinnspiel: Gasgrill, PS5 und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gasgrill 1x Napoleon Gasgrill – Special Edition 1x PlayStation 5 Wolverine Bundle – SAGASSER Edition 1x Gastro-Kühlschrank – SAGASSER Edition 97x SAGASSER Einkaufsgutschein im Wert von 30 Euro Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Sagasser. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 30.0,
       "gesamtwert_euro": null,
       "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
+        "adventskalender_abgelaufen",
         "unter_mindestwert_50eur"
       ]
     },
@@ -7028,15 +6985,13 @@
       "detail_text_bereinigt": "bienen&natur Adventskalender 2026: Gartengeräte-Set und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gartengeräte-Set 1x Einkaufsgutschein von VITALA 1x Honig-Geschenke-Set von Honig Reinmuth 1x Gartengeräte-Set von Krumpholz 1x Getränke-Winterspezialitäten von Wolfram Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von bienen&natur. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Adventstürchen bzw. Gewinnspieltag pro Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -7165,14 +7120,13 @@
       "detail_text_bereinigt": "SplashGames Weihnachtsgewinnspiel: LEGO Strandhaus und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn LEGO-Bausatz 1x LEGO Disney Strandhaus aus „Lilo und Stitch\" (Set 43268, 834 Teile, 5 Minifiguren) mit geschätztem Wert von 65,00€ 1x Squishmallows Star Wars 2er Set Mandalorianer (30 cm) und Grogu (9 cm) von Jazwares mit geschätztem Wert von 25,00€ 1x Winnie Puuh Weekender von Undercover (Sport-/Schultertasche, 40 × 36 × 18 cm) mit geschätztem Wert von 20,00€ 1x Funko POP! Marvel Avengers: Doomsday – Thor (Vinylfigur, 16,2 cm) mit geschätztem Wert von 15,00€ 1x Funko POP! Marvel Avengers: Doomsday – Mister Fantastic (Vinylfigur, 16,2 cm) mit geschätztem Wert von 14,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von SplashGames. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 65.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -7384,15 +7338,13 @@
       "detail_text_bereinigt": "Billabong verlost 500 € Gutschein für Adventure Division | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 1x 500-€-Gutschein für die Adventure Division Kollektion Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Billabong. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person (gleicher Name, gleiche Adresse) ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -7528,15 +7480,13 @@
       "detail_text_bereinigt": "LizzyNet Adventskalender 2026: Bücherkiste und täglich… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Bücherkiste 3x Set mit 3 Weihnachtskerzen von Pink Stories 3x Set mit 14 Acrylmarkern von edding 3x Buch „FREI – Bester Anfang“ von Sarah Welk 5x Buch „Die Ballade von Ronan McCoy“ von Colin Morgan 1x GOTS-zertifizierter Strickschal von Nordlicht 3x 50-Euro-Gutschein für einen Fotokalender bei MyPoster 3x Blu-ray „Die Snoopy Show“ (PEANUTS, mit Booklet) 3x 50-Euro-Genussgutschein für den Online-Shop von LaSelva 5x Kartenspiel „Panika“ von Amigo 3x Buch „Die Schule der Fabelhaften – Das Erbe des Phönix“ von M. J. Brandon 1x Faires GEPA-Nikolauspaket (zwei Kaffees, Trinkschokolade, Kerze, Schokonikolaus) 3x Buch „Das verfluchte Gold von Hell Gate“ von Davide Morosinotto 3x Bilderbuch „Willy Werkel und der Schneeschweber“ 3x Nintendo-Switch-2-Spiel „The Legend of Zelda: Ocarina of Time“ 2x Weihnachtliches Sonnentor-Genusspaket (Punsch, Tees, Gewürze, Duftöl) 2x 30-Euro-Einkaufsgutschein für Fair-Fashion von ThokkThokk 1x Grobstrickmütze „Nola“ von Nordlicht 3x 25-Euro-Gutschein für Wandkunst von Dekoora 1x Buchpaket „Cassandra Morgan“, Bände 1–3 von Skye McKenna 3x Handgewebter Baumwollbeutel „Rotkehlchen natur“ von Hirschkind 3x Hörbuch-Download von Der Audio Verlag (je nach Wahl) 3x Kartenspiel „Thron der Lügen“ von arsEdition 3x 50-Euro-Gutschein für den Shop von i+m Naturkosmetik Berlin 1x Überraschungs- und Bücherkiste für eine gemeinnützige Kinder- oder Jugendeinrichtung Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von LizzyNet. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 16 Jahren. Teilnahme: einmal je E-Mail-Adresse pro Türchen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -7874,14 +7824,13 @@
       "detail_text_bereinigt": "AIDA Adventskalender 2026: 34 Reisegutscheine | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reisegutschein 26x AIDA-Reisegutschein über 1.000 Euro (Türchen 01–05, 07–12, 14–19, 21–23 und 25–30) 8x AIDA-Reisegutschein über 1.000 Euro (je 2 Gutscheine in Türchen 06, 13, 20 und 24) 1x AIDA-Reisegutschein über 3.000 Euro bei Teilnahme an allen 30 Türchen Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Aida. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Türchen, 30 Türchen bis zum 30.12. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 37000.0,
       "gesamtwert_euro": 37000.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -8119,15 +8068,13 @@
       "detail_text_bereinigt": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Buch 450 Gewinne: Bücher zu je 20 Exemplaren je Türchen sowie Kartensets aus Tarot- und Orakelbereich Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Buchszene. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Türchen und Person, Teilnahmen über alle Kanäle zählen zusammen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -8344,14 +8291,13 @@
       "detail_text_bereinigt": "Geocaching Magazin Adventskalender 2026: Reise gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x Arrangement „Frühlingserwachen“ der LODGE REINSEHLEN: 2 Übernachtungen im Doppelzimmer für 2 Personen inkl. Frühstück, 3-Gang-Abendessen und Sauna-/Dampfbadnutzung im Wert von 478,00€ 1x Ein Paar Winterstiefel Icebug ALNE NT in Laurel Green mit geschätztem Wert von 200,00€ 1x Multisport-Sonnenbrille adidas Sport Eyewear KLEON SP0125 97C im Wert von 135,00€ 1x Ein Paar Trailrunning-Schuhe KEEN SEEK (Damen- oder Herrenmodell) mit geschätztem Wert von 180,00€ 1x X-Over Bag Kreuztragetasche für Geocaching-Ausrüstung mit geschätztem Wert von 70,00€ 1x Skijacke von Maier Sports: Damen WHITEGLAM W (UVP 350 Euro) oder Herren GOLTE M (UVP 250 Euro), alternativ ähnliches Modell 1x Hemdjacke Royal Robbins El Cap Canvas Shacket (Damen- oder Herrenmodell) mit geschätztem Wert von 220,00€ 1x Isomatte Therm-a-Rest NeoLoft (UVP ab 275 Euro) 1x Stirnlampe Ledlenser H9R im Wert von 149,00€ 1x BLACKROLL RECOVERY BLANKET All Year Ganzjahresbettdecke inkl. Reisetasche mit geschätztem Wert von 180,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Geocaching Magazin (Christian Gallus Verlag). Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen und E-Mail-Adresse ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 478.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -8444,14 +8390,13 @@
       "detail_text_bereinigt": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 3x Gutschein für den aunts & uncles Webshop im Wert von 100 Euro Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von aunts & uncles. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 16 Jahren. Teilnahme: einmal je Person Zeitaufwand: ca. 15 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 300.0,
       "gesamtwert_euro": 300.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -8674,15 +8619,13 @@
       "detail_text_bereinigt": "Vebego Adventskalender 2026: Erlebnisgutscheine gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 1x 300-EUR-Wertgutschein für Eventim-Tickets (1. Hauptpreis) 1x 200-EUR-Wertgutschein für einen Freizeitpark nach Wahl (2. Hauptpreis) 1x 100-EUR-Wertgutschein von Jochen Schweizer (3. Hauptpreis) 4x Vebego-Winterpaket (Sonderverlosung an jedem der vier Adventssonntage) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Vebego. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person; pro Tag eine Antwort zum jeweiligen Türchen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -8747,29 +8690,54 @@
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen | 12Gewinn",
-      "detail_text": "Gewinnspiel Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen Gewinnspiel von Andechser Molkerei Die Andechser Molkerei verlost im Rahmen ihrer Aktion „Snack Check\" 15 ANDECHSER NATUR Genusspakete im Wert von je 30 Euro. Teilnehmen können Personen ab 18 Jahren mit Wohnsitz in Deutschland, die im Aktionszeitraum im Rahmen des Kefir Samplings ein Bio-Kefir erhalten und an der zugehörigen Online-Umfrage teilgenommen haben. Nach Abschluss der Umfrage gelangt man über einen Button zum Gewinnspiel und nimmt dort durch die Angabe von Anrede, Vorname, Nachname und E-Mail-Adresse teil. Erforderlich ist lediglich die Zustimmung zu Datenschutzbestimmungen und Teilnahmebedingungen, die Daten werden nicht für Werbezwecke genutzt. Teilnahme vom 10.12.2026 bis zum 26.12.2026. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Genusspaket 15x ANDECHSER NATUR Genusspaket (Probierpaket mit Molkereiprodukten) im Wert von 30,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Andechser Molkerei. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Zeitaufwand: ca. 3 Minuten.",
+      "detail_text": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGenusspaket\n15x ANDECHSER NATUR Genusspaket (Probierpaket mit Molkereiprodukten) im Wert von 30,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Andechser Molkerei. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nZeitaufwand: ca. 3 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
       "money_mentions": [
-        "30 Eur",
-        "12.202",
-        "30,00€"
+        "30,00"
       ],
-      "primary_prize_value": "15",
-      "prize_value_euro": 15.0,
+      "primary_prize_value": 30.0,
+      "prize_value_euro": 30.0,
       "deadline_mentions": [],
       "werbeeinwilligung": "unklar",
-      "review_status": "ausgeschlossen_unter_mindestwert",
+      "review_status": "ausgeschlossen_einzelpreis_unter_50",
       "detail_checked": true,
       "quality_status": "unter_mindestwert",
-      "detail_text_bereinigt": "Gewinnspiel Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen Gewinnspiel von Andechser Molkerei Die Andechser Molkerei verlost im Rahmen ihrer Aktion „Snack Check\" 15 ANDECHSER NATUR Genusspakete im Wert von je 30 Euro. Teilnehmen können Personen ab 18 Jahren mit Wohnsitz in Deutschland, die im Aktionszeitraum im Rahmen des Kefir Samplings ein Bio-Kefir erhalten und an der zugehörigen Online-Umfrage teilgenommen haben. Nach Abschluss der Umfrage gelangt man über einen Button zum Gewinnspiel und nimmt dort durch die Angabe von Anrede, Vorname, Nachname und E-Mail-Adresse teil. Erforderlich ist lediglich die Zustimmung zu Datenschutzbestimmungen und Teilnahmebedingungen, die Daten werden nicht für Werbezwecke genutzt. Teilnahme vom 10.12.2026 bis zum 26.12.2026. Zum Gewinnspiel ↗ Gewinnspiel Das können Sie gewinnen Hauptgewinn Genusspaket 15x ANDECHSER NATUR Genusspaket (Probierpaket mit Molkereiprodukten) im Wert von 30,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Andechser Molkerei. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Zeitaufwand: ca. 3 Minuten.",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70703-andechser-natur-gewinnspiel-15-genusspakete-gewinnen",
+      "archived": false,
+      "prize_items": [
+        {
+          "quantity": 15,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 450.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        30.0
+      ],
+      "total_prize_value_euro": 450.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 15,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Genusspaket 15x ANDECHSER NATUR Genusspaket (Probierpaket mit Molkereiprodukten) im Wert von 30,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Andechser Molkerei. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Zeitaufwand: ca. 3 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
-      "deadline_parsed": "2026-12-10",
-      "status_zeit": "beendet",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
-      "gesamtwert_euro": null,
-      "filter_entscheidung": "ausgeschlossen",
+      "max_einzelwert_euro": 450.0,
+      "gesamtwert_euro": 450.0,
+      "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
-        "beendet_vor_2026-12-26"
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
       ]
     },
     {
@@ -8778,28 +8746,44 @@
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen | 12Gewinn",
-      "detail_text": "Geld Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen Gewinnspiel von Aurimentum Beim Goldquiz von Aurimentum, einer Marke der R&R Consulting GmbH aus Kulmbach, werden drei 1-Gramm-Goldbarren verlost, je einer unter allen korrekten Einsendungen. Zum Mitmachen gilt es, das Online-Kreuzworträtsel zum Thema Gold zu lösen, dessen Fragen im Aurimentum Magazin behandelt werden, und das Lösungswort über das Formular auf der Gewinnspielseite einzureichen. Das Formular verlangt das Lösungswort, eine E-Mail-Adresse sowie die bestätigte Einwilligung zur Datenverwendung laut Datenschutzerklärung, während der Newsletter-Link freiwillig ist. Bei einem Formularfehler kann das Lösungswort stattdessen direkt an goldquiz@aurimentum.de gesendet werden. Einsendeschluss ist der 31.12.2026 um 23:59 Uhr; eine Barauszahlung der Preise ist ausgeschlossen und Mitarbeiter von Aurimentum dürfen nicht teilnehmen. Zum Gewinnspiel ↗ Geld Das können Sie gewinnen Hauptgewinn Goldbarren 3x 1-Gramm-Goldbarren Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Aurimentum. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 10 Minuten.",
-      "money_mentions": [
-        "12.202"
-      ],
-      "primary_prize_value": "1",
-      "prize_value_euro": 1.0,
+      "detail_text": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGoldbarren\n3x 1-Gramm-Goldbarren\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Aurimentum. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nZeitaufwand: ca. 10 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "money_mentions": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
       "deadline_mentions": [
         "Einsendeschluss ist der 31.12.2026 um 23:59 Uhr; eine Barauszahlung der Preise ist ausgeschloss"
       ],
       "werbeeinwilligung": "unklar",
-      "review_status": "ausgeschlossen_unter_mindestwert",
+      "review_status": "manuell_pruefen",
       "detail_checked": true,
       "quality_status": "unter_mindestwert",
-      "detail_text_bereinigt": "Geld Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen Gewinnspiel von Aurimentum Beim Goldquiz von Aurimentum, einer Marke der R&R Consulting GmbH aus Kulmbach, werden drei 1-Gramm-Goldbarren verlost, je einer unter allen korrekten Einsendungen. Zum Mitmachen gilt es, das Online-Kreuzworträtsel zum Thema Gold zu lösen, dessen Fragen im Aurimentum Magazin behandelt werden, und das Lösungswort über das Formular auf der Gewinnspielseite einzureichen. Das Formular verlangt das Lösungswort, eine E-Mail-Adresse sowie die bestätigte Einwilligung zur Datenverwendung laut Datenschutzerklärung, während der Newsletter-Link freiwillig ist. Bei einem Formularfehler kann das Lösungswort stattdessen direkt an goldquiz@aurimentum.de gesendet werden. Einsendeschluss ist der 31.12.2026 um 23:59 Uhr; eine Barauszahlung der Preise ist ausgeschlossen und Mitarbeiter von Aurimentum dürfen nicht teilnehmen. Zum Gewinnspiel ↗ Geld Das können Sie gewinnen Hauptgewinn Goldbarren 3x 1-Gramm-Goldbarren Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Aurimentum. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 10 Minuten.",
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
+      "archived": false,
+      "prize_items": [],
+      "prize_values_euro": [],
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Goldbarren 3x 1-Gramm-Goldbarren Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Aurimentum. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 10 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
-      "deadline_parsed": "2026-12-31",
-      "status_zeit": "laufend_oder_offen",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
       "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
+        "deadline_fehlt",
         "werbeeinwilligung_unklar",
         "wert_unklar"
       ]
@@ -9049,15 +9033,13 @@
       "detail_text_bereinigt": "MeteoNews Adventskalender-Gewinnspiel: Reisegutschein | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reisegutschein 4x Reisegutschein von ITS Coop Travel (wöchentliche Verlosung im Adventszeitraum) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von MeteoNews. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal täglich je Person, jede richtige Tagesfrage zählt ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -9097,14 +9079,13 @@
       "detail_text_bereinigt": "Adventskalender 2026: Bei der Frankfurter Rundschau die… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Retro-Konsole 1x 1× Atari 2600+ Pac-Man Edition, Retro-Konsole mit kabellosem Joystick CX40+ und Spielmodul „Pac-Man Double Feature“ mit geschätztem Wert von 150,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Frankfurter Rundschau. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: eine Teilnahme pro Person und Türchen ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 150.0,
       "gesamtwert_euro": 150.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -9228,15 +9209,13 @@
       "detail_text_bereinigt": "YogaWorld Adventskalender 2026: Los-Pakete für… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 4x Los-Paket für die Traumhausverlosung mit je 40 Gratis-Losen (1.12.) 1x Woche Ayurveda-Auszeit im Spirit of Life Resort in Sri Lanka (2.12.) 1x SONETT Körperpflege-Set mit Body Lotion sowie Körper- und Massageöl (3.12.) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von YogaWorld. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen und Person, Mehrfachteilnahme über weitere E-Mail-Adressen untersagt ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -10493,14 +10472,13 @@
       "detail_text_bereinigt": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kopfhörer 1x Kabellose In-Ear-Kopfhörer JBL Tour Pro 2 mit Touchscreen-Ladecase und aktiver Geräuschunterdrückung 29.11.: Kopfhörer (ca. 180 €) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von EP. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Teilnahmezeitraum, vier Zeiträume über die Adventszeit ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 180.0,
       "gesamtwert_euro": 180.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -11050,12 +11028,13 @@
       "detail_text_bereinigt": "Daily Media Adventskalender 2026: Videospiele und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Videogame 1x Bluey's Quest for The Gold Pen, Videospiel für PlayStation 5, physische Edition im Wert von 49,99€ 1x Bubsy 4D – Pawsome Edition, Videospiel für Nintendo Switch 2 mit Poster, Handbuch und Artbook im Wert von 49,99€ 1x 1923 Cotton Club, Brettspiel von Biberstein Spiele 1x 1998 ISS, Brettspiel von Biberstein Spiele Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Daily Media. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Türchen, Teilnahme an mehreren Türchen möglich ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 49.99,
       "gesamtwert_euro": null,
       "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
+        "adventskalender_abgelaufen",
         "unter_mindestwert_50eur"
       ]
     },
@@ -11135,15 +11114,13 @@
       "detail_text_bereinigt": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gasgrill 1x Gasgrill Napoleon TravelQ TQ285X mit klappbarem Wagen (Hauptpreis Woche 3) 1x Elektro-Hochdruckreiniger Stihl RE 90 (Preis Woche 1) 1x Zwei Tickets für die Grüne Woche Berlin (Preis Woche 4, für 2 Personen) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von AGRAVIS. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal täglich eine Frage; je Adventswoche Teilnahme bis Samstag 23:59 Uhr ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -11191,14 +11168,13 @@
       "detail_text_bereinigt": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtun… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x 2 Übernachtungen für 2 Personen in der Ferienwohnung Fewo + Zimmer Bruns in Emden, inklusive Wäschepaket, Endreinigung und Übernachtungssteuer im Wert von 250,00€ 1x Namenspatenschaft: eigener Vorname als Figur im 4. Band der Jantje-Janßen-Reihe 1x Amazon-Gutschein im Wert von 25,00€ 4x E-Book aus der Jantje-Janßen-Krimireihe nach Wahl Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Nordseekrimiwelt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen, maximal 24 Lose ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 250.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -11493,14 +11469,13 @@
       "detail_text_bereinigt": "PISA Adventskalender 2026: täglich Gewinne mit Games… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gaming-Zubehör 1x Polyband DVD-/Blu-ray-Paket mit Der Doktor und das liebe Vieh (Staffeln 1–5), ANNA, Mozart (Mediabook) und Legacy mit geschätztem Wert von 120,00€ 2x Star-Wars-Comic-Paket mit Star Wars – Legacy of Vader 1 mit geschätztem Wert von 20,00€ 2x Star Wars – Die Hohe Republik – Die Gejagten (Panini-Comic) mit geschätztem Wert von 20,00€ 4x Super Mario Galaxy Movie Battle Pinball Game (Epoch) im Wert von 29,99€ 1x Transformers Cyberworld Paket mit Power Spark Bumblebee und Überraschungspaket mit geschätztem Wert von 55,00€ 1x Carrera 2,4-GHz-Rennset Mario Kart World mit geschätztem Wert von 50,00€ 1x Play-Doh Brutzelspaß-Küche mit Überraschungspaket mit geschätztem Wert von 40,00€ 1x 24'er Ramen Special Paket von Yummy Eats mit geschätztem Wert von 90,00€ 1x Polyband DVD-/Blu-ray-Paket mit The Responder (Staffel 1+2), Guilt, Class und Reyka mit geschätztem Wert von 75,00€ 1x Manga-Paket Batman Justice Buster Bände 1–4 mit geschätztem Wert von 45,00€ 1x Manga-Paket Lockdown Zone Level X Bände 1+2 mit geschätztem Wert von 30,00€ 2x Manga-Paket They're still being shaken this morning Band 1 mit geschätztem Wert von 18,00€ 1x Turtle Beach Nintendo Switch 2 Minecraft Equipment Bundle (Controller, Headset, Reisetasche) im Wert von 164,97€ 1x NACON/BigBen Gaming-Paket mit Animal Hospital, Ambulance Life und ANC-Kopfhörern mit geschätztem Wert von 120,00€ 4x Aquabeads Barbie Bastelkoffer (Epoch) im Wert von 27,99€ 3x Mini Brands Disney Schneekugel Series 1 (Zuru) im Wert von 12,99€ 3x Starbox Popcons Legends Sammelfiguren-Blindbox im Wert von 17,99€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von PISA. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Tagesrunde und Person, doppelte Teilnahmen werden gelöscht ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 1230.83,
       "gesamtwert_euro": 1230.83,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -11896,14 +11871,13 @@
       "detail_text_bereinigt": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Hörbuch-Paket 2x Stapel signierter Hörbuch-CDs der Wahl (Romy Fölck – Die Regenschwimmerin oder Sebastian Fitzek – Der Nachtzug) mit geschätztem Wert von 25,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Argon Verlag. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 50.0,
       "gesamtwert_euro": 50.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -12140,14 +12114,13 @@
       "detail_text_bereinigt": "Re: think München Adventskalender 2026 – Fairphone… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Smartphone 1x Fairphone Gen. 6 plus Smartphone mit geschätztem Wert von 649,00€ 1x Fairphone Fairbuds XL Kopfhörer mit geschätztem Wert von 249,00€ 2x Megaholz Hochbeet Modulo M aus europäischer Lärche inklusive Pflanzvlies mit geschätztem Wert von 130,00€ 3x Eschenfelder Sprossen Starter-Set aus Edelstahl, Glas und Keramik mit geschätztem Wert von 30,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Re:think München. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und E-Mail-Adresse ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 1248.0,
       "gesamtwert_euro": 1248.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -12307,14 +12280,13 @@
       "detail_text_bereinigt": "Blick Adventskalender: täglich Gewinne, Hauptpreis… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Tickets 1x Privates Fish-Spa-Erlebnis für 4 Personen im Wert von 139,00€ 1x 2 Tickets für das Musical „Disney-Hits – Dreams on Ice“ am 3. Januar 1x 2 Freikarten für den 8. Plauener Weihnachtszirkus 1x Gutschein der Einsiedler Brauhaus GmbH über 3 Kästen Bier plus 1 Kasten Alkoholfrei nach Wahl 1x 2 Tickets für „Schwanensee – United Classic Ballet“ am 10. Januar 2027 1x Paket aus 1 Flasche EDITION Cuvée Blanc (0,75 l) vom Weingut Schloss Affaltrach und 2 Weingläsern Edition 2026 „Moderne in Chemnitz“ 1x 1000-Teile-Kunstpuzzle eigener Wahl von Puzzelo 1x 2 Stehplatz-Tickets für das gesamte Rennwochenende am Sachsenring (9.–11. Juli 2027) 1x 2 Tickets für „ABBA Gold – The Concert Show #Emotion“ am 13. Januar 2027 1x 50-Euro-Gutschein für die Weinstube Chemnitz 1x 25-Euro-Gutschein für Yummy Sushi & Grill 1x 1 Stunde Schnuppergolf für 2 Personen im GOLFHUB (all inclusive) im Wert von 65,00€ 1x 2 Tickets für „Das Phantom der Oper – Originalproduktion von Sasson/Sautter“ am 20. Januar 1x Familienkarte Winterzauber 2026/2027 im Sonnenlandpark 1x Gewinnpaket vom Vita Center Chemnitz für die ganze Familie 1x 2 Tickets für „Loriot – Die Ente bleibt draußen“ in Chemnitz am 10. Februar 2027 1x 2 Tickets für „Beyond the Horizon – The Sounds of Vangelis“ am 20. Februar 2027 1x 2 Tickets für eine Show von „Holiday on Ice“ nach Wahl 1x 50-Euro-Gutschein für das Schloßgasthaus Lichtenwalde 1x 50-Euro-Gutschein für das bruno banani Outlet in Mittelbach 1x 2 Freikarten für „Loriot – Die Ente bleibt draußen“ in Zwickau am 9. Februar 2027 1x Kaffee-Maschinen-Reinigungs-Set mit 250 g Kaffee vom Kaffeekombinat Mario Kösler 1x 2 Freikarten für „Lars Eidinger liest und singt Bertolt Brechts Hauspostille“ 1x 2 Freikarten für die „Nacht der Musical“ am 17. Februar 2027 1x 50-Euro-Gutschein für das griechische Restaurant Akropolis in Chemnitz 1x 50-Euro-Gutschein für Jump'n Play in Chemnitz 1x 50-Euro-Gutschein für Fun'n Play in Chemnitz 4.12.: Gutschein für drei Kästen Bier und einen Kasten Alkoholfrei nach Wahl 1.12.: täglich gewinnen, unter anderem Sachsenring-Tickets (ca. 2.044 €) 2.12.: 2 Tickets für Musical Dreams on Ice (ca. 110 €) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Blick. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Türchen, Mehrfachsendungen erhöhen die Gewinnchance nicht ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 139.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -12667,14 +12639,13 @@
       "detail_text_bereinigt": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Heubedampfer 1x Bucas Show-Line Stable Rug Pferdedecke (01.12.) im Wert von 125,00€ 1x Hillbury Lederzügel (02.12.) 1x iWEST Mineralfutter- und Bürstenset (03.12.) im Wert von 164,00€ 1x Haygain ONE Heubedampfer (04.12.) im Wert von 1100,00€ 1x Swiss FX Pferdeöl (05.12.) im Wert von 59,95€ 3x Josera HELP MOBILITY+ 1 l (06.12.) im Wert von 79,99€ 1x Roeckl Warwick 2 Reithandschuhe (07.12.) im Wert von 34,95€ 1x eQ7 Alpha-Premium Ergänzungsfutter (08.12.) im Wert von 99,00€ 1x Covalliero WinterBoots Grande (09.12.) im Wert von 34,99€ 1x Equinatura Pflegeset (10.12.) im Wert von 150,00€ 1x AGROBS Fit & Vital-Paket (11.12.) im Wert von 132,00€ 1x hooved-Gutschein (12.12.) im Wert von 100,00€ 1x ZEDAN Pflegepaket (13.12.) im Wert von 146,65€ 1x BERGSIEGEL Huf- und Atemwegspaket (14.12.) im Wert von 76,30€ 1x Mountain Horse Stable Winter Jodhpur Stiefeletten (15.12.) im Wert von 129,00€ 1x Cavallo CAVALANZA Stiefeletten (16.12.) im Wert von 149,90€ 1x leovet Winterset (17.12.) im Wert von 150,00€ 1x Covalliero Therm Fleecedecke (18.12.) im Wert von 99,99€ 1x MASTERHORSE Winter-Futter-Paket (19.12.) im Wert von 110,00€ 1x Mühldorfer Verdauungs-Paket (20.12.) im Wert von 119,00€ 1x Vier Wochen TensionCARE-System zur Leihe (21.12.) im Wert von 495,00€ 1x uvex ixxo active Reithelm (22.12.) im Wert von 170,00€ 1x hu’care DAILY Bundle (23.12.) im Wert von 130,00€ 1x St. Hippolyt Mucolyt-Atemwegskur und Niemöl-Shampoo (24.12.) im Wert von 109,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von CAVALLO. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: je Türchen einmal per Gewinnspielfrage und Teilnahmeformular ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 125.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -12753,15 +12724,13 @@
       "detail_text_bereinigt": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Kontaktgrill 1x Tefal OptiGrill XL Kontaktgrill (Türchen 8) 1x WellCard Gutscheinkarte für Thermen, Day Spas und Wellnesshotels (Türchen 24) 1x Tefal Raclette-Grill (Türchen 16) 1x Tante Fanny Kekse-Back-Paket inklusive Pickerd (Türchen 2) 2x Bonne Maman Gewinnpaket (Türchen 5 und Türchen 14) 1x Drink POLLY Getränkepaket (Türchen 20) 1x Tante Fanny Teigpaket (Türchen 11) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Tante Fanny. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -13110,14 +13079,13 @@
       "detail_text_bereinigt": "CAD+T Solutions Adventskalender: Interior-Softwarepaket… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Softwarepaket 1x CAD+T Visualize AI, 1 Jahreslizenz für fotorealistische Renderings aus Planungen mit geschätztem Wert von 1000,00€ 1x Zweitägige CAD+T-Gruppenschulung für 1 Person im Haus Ansfelden mit geschätztem Wert von 1200,00€ 1x EVI Cockpit, 1 Jahreslizenz für Produktionsdaten und Maschinen-Auslastung mit geschätztem Wert von 1500,00€ 1x Interior-Paket als 1 Jahreslizenz: Design Classic, Engineer Classic und OEM mit geschätztem Wert von 3500,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von CAD+T Solutions. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Adventswoche, jede Woche neue Teilnahme ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": 7200.0,
       "gesamtwert_euro": 7200.0,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -13479,20 +13447,61 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72959-spezi-haus-gewinnspiel-wochenende-in-munchen-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72959-spezi-haus-gewinnspiel-wochenende-in-munchen-gewinnen",
+      "detail_title": "Spezi Haus Gewinnspiel: Wochenende in München gewinnen | 12Gewinn",
+      "detail_text": "Spezi Haus Gewinnspiel: Wochenende in München gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nReise\n1x Ein Wochenende in München für zwei Personen mit geschätztem Wert von 500,00€\n25x Warengutschein über 50 Euro für das Spezialitäten-Haus\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Spezi Haus. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "500,00",
+        "50"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 25,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 1250.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        500.0,
+        50.0
+      ],
+      "primary_prize_value": 500.0,
+      "prize_value_euro": 500.0,
+      "total_prize_value_euro": 1750.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 26,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Spezi Haus Gewinnspiel: Wochenende in München gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x Ein Wochenende in München für zwei Personen mit geschätztem Wert von 500,00€ 25x Warengutschein über 50 Euro für das Spezialitäten-Haus Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Spezi Haus. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
       "status_zeit": "unbekannt",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
-      "gesamtwert_euro": null,
+      "max_einzelwert_euro": 1750.0,
+      "gesamtwert_euro": 1750.0,
       "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
         "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "werbeeinwilligung_unklar"
       ]
     },
     {
@@ -13500,20 +13509,212 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72958-metal-hammer-leserpoll-2026-signierte-amon-amarth-gitarre-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72958-metal-hammer-leserpoll-2026-signierte-amon-amarth-gitarre-gewinnen",
+      "detail_title": "Metal Hammer Leserpoll 2026: signierte Amon-Amarth-Gitarre | 12Gewinn",
+      "detail_text": "Metal Hammer Leserpoll 2026: signierte Amon-Amarth-Gitarre | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGitarre\n1x Signierte ESP LTD EXL-200 Gitarre (Johan Söderberg Signature, unterschrieben von Amon Amarth) mit geschätztem Wert von 789,00€\n1x 2 VIP-Tickets Rockharz Festival 2027 mit geschätztem Wert von 600,00€\n1x Loewe Bluetooth-Lautsprecher mit geschätztem Wert von 250,00€\n2x 2 Tages-Tickets Summer Breeze Open Air 2027 mit geschätztem Wert von 200,00€\n1x 2 Nächte im Doppelzimmer im Hotel Falter mit geschätztem Wert von 200,00€\n1x Fender x Teufel Rockster Cross 2 Bluetooth-Speaker mit geschätztem Wert von 300,00€\n1x 2 Tickets Desertfest Berlin 2027 mit geschätztem Wert von 300,00€\n1x Sonos Roam 2 Bluetooth-Lautsprecher mit geschätztem Wert von 199,00€\n1x Wacken-Fan-Paket (Rucksack, Beanie, Sonnenbrille, T-Shirt, Adventskalender, Wacken-Edition Hitster) mit geschätztem Wert von 150,00€\n1x Kerry King Super Deluxe Earbook „From Hell I Rise“ (1 von 666, Vinyl, CD, Blu-ray) mit geschätztem Wert von 130,00€\n1x Palladium Pampa Zip Lth Legacy Stiefel (1 Paar) mit geschätztem Wert von 130,00€\n1x 2 Tickets Rock in Rautheim 2027 mit geschätztem Wert von 120,00€\n3x Bücherpaket: Bildband „Infinite Dreams“, Autobiografie „Hello Boys And Girls“, „Burning Ambition“ mit geschätztem Wert von 90,00€\n1x Nightwish „The Greatest 30 Years On Earth“ (Nuclear Blast) mit geschätztem Wert von 90,00€\n1x Vinyl-Paket mit 3 LPs: Axel Rudi Pell „Ghost Town“, Rage „A New World Rising“, Lacrimas Profundere „Lay Me Down O Silent Fear“ mit geschätztem Wert von 90,00€\n1x Amorphis Deluxe Boxset „Borderland“ mit geschätztem Wert von 70,00€\n1x Agalloch Deluxe Boxset „Marrow of the Spirit“ mit geschätztem Wert von 60,00€\n1x Kneipenabend für 2 Personen mit Depressive Age im „Brutz & Brakel“ Berlin inkl. Getränke (ohne Anreise) mit geschätztem Wert von 66,00€\n1x Samako PowerClean Pro Fleckenreiniger mit geschätztem Wert von 50,00€\n6x Vinyl (Kärbholz, Godslave, Lion's Share, Sweet, The Quill, Seraina Telli – je 1 LP, Metalville) mit geschätztem Wert von 28,00€\n1x Powerwolf x EMP Bademantel mit geschätztem Wert von 40,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Metal Hammer. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: einmal je Person\nZeitaufwand: ca. 15 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "789,00",
+        "600,00",
+        "250,00",
+        "200,00",
+        "200,00",
+        "300,00",
+        "300,00",
+        "199,00",
+        "150,00",
+        "130,00",
+        "130,00",
+        "120,00",
+        "90,00",
+        "90,00",
+        "90,00",
+        "70,00",
+        "60,00",
+        "66,00",
+        "50,00",
+        "28,00",
+        "40,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 789.0,
+          "subtotal_euro": 789.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 600.0,
+          "subtotal_euro": 600.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 400.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 199.0,
+          "subtotal_euro": 199.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 130.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 130.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 270.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 70.0,
+          "subtotal_euro": 70.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 60.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 66.0,
+          "subtotal_euro": 66.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 50.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 6,
+          "unit_value_euro": 28.0,
+          "subtotal_euro": 168.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 40.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        789.0,
+        600.0,
+        250.0,
+        200.0,
+        200.0,
+        300.0,
+        300.0,
+        199.0,
+        150.0,
+        130.0,
+        130.0,
+        120.0,
+        90.0,
+        90.0,
+        90.0,
+        70.0,
+        60.0,
+        66.0,
+        50.0,
+        28.0,
+        40.0
+      ],
+      "primary_prize_value": 789.0,
+      "prize_value_euro": 789.0,
+      "total_prize_value_euro": 4472.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 29,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "ausgeschlossen_einzelpreis_unter_50",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Metal Hammer Leserpoll 2026: signierte Amon-Amarth-Gitarre | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gitarre 1x Signierte ESP LTD EXL-200 Gitarre (Johan Söderberg Signature, unterschrieben von Amon Amarth) mit geschätztem Wert von 789,00€ 1x 2 VIP-Tickets Rockharz Festival 2027 mit geschätztem Wert von 600,00€ 1x Loewe Bluetooth-Lautsprecher mit geschätztem Wert von 250,00€ 2x 2 Tages-Tickets Summer Breeze Open Air 2027 mit geschätztem Wert von 200,00€ 1x 2 Nächte im Doppelzimmer im Hotel Falter mit geschätztem Wert von 200,00€ 1x Fender x Teufel Rockster Cross 2 Bluetooth-Speaker mit geschätztem Wert von 300,00€ 1x 2 Tickets Desertfest Berlin 2027 mit geschätztem Wert von 300,00€ 1x Sonos Roam 2 Bluetooth-Lautsprecher mit geschätztem Wert von 199,00€ 1x Wacken-Fan-Paket (Rucksack, Beanie, Sonnenbrille, T-Shirt, Adventskalender, Wacken-Edition Hitster) mit geschätztem Wert von 150,00€ 1x Kerry King Super Deluxe Earbook „From Hell I Rise“ (1 von 666, Vinyl, CD, Blu-ray) mit geschätztem Wert von 130,00€ 1x Palladium Pampa Zip Lth Legacy Stiefel (1 Paar) mit geschätztem Wert von 130,00€ 1x 2 Tickets Rock in Rautheim 2027 mit geschätztem Wert von 120,00€ 3x Bücherpaket: Bildband „Infinite Dreams“, Autobiografie „Hello Boys And Girls“, „Burning Ambition“ mit geschätztem Wert von 90,00€ 1x Nightwish „The Greatest 30 Years On Earth“ (Nuclear Blast) mit geschätztem Wert von 90,00€ 1x Vinyl-Paket mit 3 LPs: Axel Rudi Pell „Ghost Town“, Rage „A New World Rising“, Lacrimas Profundere „Lay Me Down O Silent Fear“ mit geschätztem Wert von 90,00€ 1x Amorphis Deluxe Boxset „Borderland“ mit geschätztem Wert von 70,00€ 1x Agalloch Deluxe Boxset „Marrow of the Spirit“ mit geschätztem Wert von 60,00€ 1x Kneipenabend für 2 Personen mit Depressive Age im „Brutz & Brakel“ Berlin inkl. Getränke (ohne Anreise) mit geschätztem Wert von 66,00€ 1x Samako PowerClean Pro Fleckenreiniger mit geschätztem Wert von 50,00€ 6x Vinyl (Kärbholz, Godslave, Lion's Share, Sweet, The Quill, Seraina Telli – je 1 LP, Metalville) mit geschätztem Wert von 28,00€ 1x Powerwolf x EMP Bademantel mit geschätztem Wert von 40,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Metal Hammer. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person Zeitaufwand: ca. 15 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
-      "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "max_einzelwert_euro": 4472.0,
+      "gesamtwert_euro": 4472.0,
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -13521,20 +13722,53 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69501-deutsches-weininstitut-gewinnspiel-100-euro-gutschein-von-jacques-wein-depot",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69501-deutsches-weininstitut-gewinnspiel-100-euro-gutschein-von-jacques-wein-depot",
+      "detail_title": "Deutsches Weininstitut Gewinnspiel: 100-Euro-Gutschein… | 12Gewinn",
+      "detail_text": "Deutsches Weininstitut Gewinnspiel: 100-Euro-Gutschein… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGutschein\n1x 100-Euro-Gutschein von Jacques' Wein-Depot (1. Preis)\n1x Weinpaket Deutsche Weine mit vier Flaschen Wein und zwei Gläsern (2. Preis) im Wert von 50,20€\n10x 10-Euro-Gutschein für einen deutschen Wein nach Wahl bei Jacques' Wein-Depot (Preise 3.–12.)\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Deutsches Weininstitut. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: einmal je Person\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "50,20"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.2,
+          "subtotal_euro": 50.2,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        50.2
+      ],
+      "primary_prize_value": 50.2,
+      "prize_value_euro": 50.2,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Deutsches Weininstitut Gewinnspiel: 100-Euro-Gutschein… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 1x 100-Euro-Gutschein von Jacques' Wein-Depot (1. Preis) 1x Weinpaket Deutsche Weine mit vier Flaschen Wein und zwei Gläsern (2. Preis) im Wert von 50,20€ 10x 10-Euro-Gutschein für einen deutschen Wein nach Wahl bei Jacques' Wein-Depot (Preise 3.–12.) Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Deutsches Weininstitut. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
       "status_zeit": "unbekannt",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
+      "max_einzelwert_euro": 50.2,
       "gesamtwert_euro": null,
       "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
         "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "werbeeinwilligung_unklar"
       ]
     },
     {
@@ -13542,20 +13776,41 @@
       "url": "https://www.12gewinn.de/gewinnspiel/69551-ingame-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69551-ingame-adventskalender",
+      "detail_title": "ingame Adventskalender 2026: 27 Türchen mit LEGO und… | 12Gewinn",
+      "detail_text": "ingame Adventskalender 2026: 27 Türchen mit LEGO und… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nLEGO-Bausatz\n1x 1× LEGO Harry Potter Bücherstütze „Dumbledores Büro\" (Set 76478, 1.182 Teile)\nTeil der Adventskalender-Gewinnspiele 2026\n→\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Ingame. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: eine Teilnahme pro Person, je Türchen bis 23:59 Uhr des Tages\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "ingame Adventskalender 2026: 27 Türchen mit LEGO und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn LEGO-Bausatz 1x 1× LEGO Harry Potter Bücherstütze „Dumbledores Büro\" (Set 76478, 1.182 Teile) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Ingame. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: eine Teilnahme pro Person, je Türchen bis 23:59 Uhr des Tages ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
       "max_einzelwert_euro": null,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen"
       ]
     },
     {
@@ -13563,20 +13818,141 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70791-yellowchair-adventskalender",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70791-yellowchair-adventskalender",
+      "detail_title": "Yellowchair Adventskalender 2026: täglich gewinnen… | 12Gewinn",
+      "detail_text": "Yellowchair Adventskalender 2026: täglich gewinnen… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGutschein\n1x Yellowchair Starterset: 2×100 ml Kreidefarbe in Wunschfarben plus Pinsel mit geschätztem Wert von 34,00€\n1x Yellowchair Flächenstreicher-Pinsel mit geschätztem Wert von 20,00€\n1x Handgestrichene Yellowchair Farbkarte plus personalisierter Pinsel mit Namen mit geschätztem Wert von 30,00€\n1x Yellowchair Starterset: 3×100 ml Kreidefarbe plus Klarwachs und Pinsel mit geschätztem Wert von 48,00€\n1x Yellowchair Klarwachs plus Schwamm mit geschätztem Wert von 18,00€\n1x Yellowchair Farbduo: zwei Dosen Kreidefarbe à 100 ml (zwei wählbare Farbkombinationen) mit geschätztem Wert von 21,00€\n1x Yellowchair Pinselset plus personalisierter Pinsel mit Namen mit geschätztem Wert von 35,00€\n1x 1 Liter Yellowchair Kreidefarbe in Wunschfarbe mit geschätztem Wert von 99,00€\n1x 20-Euro-Gutschein für den Shop (per E-Mail)\n1x 250 ml Yellowchair Klarlack plus Decoupage-Papier „Azure Aviator“ im A1-Format mit geschätztem Wert von 23,00€\n1x Yellowchair Upcycling-Paket: 1 l Kreidefarbe plus Klarwachs und Pinsel mit geschätztem Wert von 125,00€\n1x 30-Euro-Gutschein für den Shop (per E-Mail)\n1x Yellowchair Wachs-Set: Klarwachs plus Farbwachs nach Wahl mit geschätztem Wert von 30,00€\n1x 3 Monate Zugang zu „Dagis Upcycling Kosmos“ (Gutschein per E-Mail) mit geschätztem Wert von 45,00€\n1x 100-Euro-Gutschein für den Shop, Hauptgewinn an Heiligabend (per E-Mail)\nTeil der Adventskalender-Gewinnspiele 2026\n→\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Yellowchair. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: einmal je Person und Türchen, auch bei Mehrfachnutzung nur eine gültige Teilnahme\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "34,00",
+        "20,00",
+        "30,00",
+        "48,00",
+        "18,00",
+        "21,00",
+        "35,00",
+        "99,00",
+        "23,00",
+        "125,00",
+        "30,00",
+        "45,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 34.0,
+          "subtotal_euro": 68.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 20.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 48.0,
+          "subtotal_euro": 144.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 18.0,
+          "subtotal_euro": 18.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 21.0,
+          "subtotal_euro": 21.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 35.0,
+          "subtotal_euro": 35.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 99.0,
+          "subtotal_euro": 99.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 23.0,
+          "subtotal_euro": 23.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 125.0,
+          "subtotal_euro": 125.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 45.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        34.0,
+        20.0,
+        30.0,
+        48.0,
+        18.0,
+        21.0,
+        35.0,
+        99.0,
+        23.0,
+        125.0,
+        30.0,
+        45.0
+      ],
+      "primary_prize_value": 34.0,
+      "prize_value_euro": 34.0,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "unvollstaendig_oder_mehrdeutig",
+      "prize_item_count": 15,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Yellowchair Adventskalender 2026: täglich gewinnen… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 1x Yellowchair Starterset: 2×100 ml Kreidefarbe in Wunschfarben plus Pinsel mit geschätztem Wert von 34,00€ 1x Yellowchair Flächenstreicher-Pinsel mit geschätztem Wert von 20,00€ 1x Handgestrichene Yellowchair Farbkarte plus personalisierter Pinsel mit Namen mit geschätztem Wert von 30,00€ 1x Yellowchair Starterset: 3×100 ml Kreidefarbe plus Klarwachs und Pinsel mit geschätztem Wert von 48,00€ 1x Yellowchair Klarwachs plus Schwamm mit geschätztem Wert von 18,00€ 1x Yellowchair Farbduo: zwei Dosen Kreidefarbe à 100 ml (zwei wählbare Farbkombinationen) mit geschätztem Wert von 21,00€ 1x Yellowchair Pinselset plus personalisierter Pinsel mit Namen mit geschätztem Wert von 35,00€ 1x 1 Liter Yellowchair Kreidefarbe in Wunschfarbe mit geschätztem Wert von 99,00€ 1x 20-Euro-Gutschein für den Shop (per E-Mail) 1x 250 ml Yellowchair Klarlack plus Decoupage-Papier „Azure Aviator“ im A1-Format mit geschätztem Wert von 23,00€ 1x Yellowchair Upcycling-Paket: 1 l Kreidefarbe plus Klarwachs und Pinsel mit geschätztem Wert von 125,00€ 1x 30-Euro-Gutschein für den Shop (per E-Mail) 1x Yellowchair Wachs-Set: Klarwachs plus Farbwachs nach Wahl mit geschätztem Wert von 30,00€ 1x 3 Monate Zugang zu „Dagis Upcycling Kosmos“ (Gutschein per E-Mail) mit geschätztem Wert von 45,00€ 1x 100-Euro-Gutschein für den Shop, Hauptgewinn an Heiligabend (per E-Mail) Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Yellowchair. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person und Türchen, auch bei Mehrfachnutzung nur eine gültige Teilnahme ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "status_zeit": "beendet",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
+      "max_einzelwert_euro": 34.0,
       "gesamtwert_euro": null,
-      "filter_entscheidung": "manuell_pruefen",
+      "filter_entscheidung": "ausgeschlossen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "adventskalender_abgelaufen",
+        "unter_mindestwert_50eur"
       ]
     },
     {
@@ -13584,20 +13960,52 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72799-gewinnspiel-2-karten-fur-das-sombr-konzert-bei-raiffeisen-niederosterreich-wien",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72799-gewinnspiel-2-karten-fur-das-sombr-konzert-bei-raiffeisen-niederosterreich-wien",
+      "detail_title": "Gewinnspiel: 2 Karten für das SOMBR-Konzert bei… | 12Gewinn",
+      "detail_text": "Gewinnspiel: 2 Karten für das SOMBR-Konzert bei… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nKonzertkarten\n1x 2 Karten für das SOMBR-Konzert am 29.05.2027 in der Wiener Stadthalle mit geschätztem Wert von 200,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Raiffeisen Niederösterreich-Wien. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "200,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        200.0
+      ],
+      "primary_prize_value": 200.0,
+      "prize_value_euro": 200.0,
+      "total_prize_value_euro": 200.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Gewinnspiel: 2 Karten für das SOMBR-Konzert bei… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Konzertkarten 1x 2 Karten für das SOMBR-Konzert am 29.05.2027 in der Wiener Stadthalle mit geschätztem Wert von 200,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Raiffeisen Niederösterreich-Wien. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. ×",
       "kategorie_normalisiert": "Sonstiges",
-      "deadline_parsed": null,
-      "status_zeit": "unbekannt",
+      "deadline_parsed": "2027-05-29",
+      "status_zeit": "laufend_oder_offen",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
-      "gesamtwert_euro": null,
+      "max_einzelwert_euro": 200.0,
+      "gesamtwert_euro": 200.0,
       "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
-        "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "werbeeinwilligung_unklar"
       ]
     },
     {
@@ -13605,9 +14013,32 @@
       "url": "https://www.12gewinn.de/gewinnspiel/71023-bau-welt-gewinnspiel-200-euro-tado-gutschein-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71023-bau-welt-gewinnspiel-200-euro-tado-gutschein-gewinnen",
+      "detail_title": "Bau-Welt Gewinnspiel: 200-Euro-tado-Gutschein gewinnen | 12Gewinn",
+      "detail_text": "Bau-Welt Gewinnspiel: 200-Euro-tado-Gutschein gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nGutschein\n1x 200-Euro-Gutschein für den tado°-Webshop (1 Gewinn)\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Bau-Welt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme: einmal je Person\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Bau-Welt Gewinnspiel: 200-Euro-tado-Gutschein gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Gutschein 1x 200-Euro-Gutschein für den tado°-Webshop (1 Gewinn) Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Bau-Welt. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: einmal je Person ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
       "status_zeit": "unbekannt",
@@ -13626,20 +14057,53 @@
       "url": "https://www.12gewinn.de/gewinnspiel/70700-homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70700-homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
+      "detail_title": "Homeplaza Gewinnspiel: Apple MacBook Air M5 gewinnen | 12Gewinn",
+      "detail_text": "Homeplaza Gewinnspiel: Apple MacBook Air M5 gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nNotebook\n1x Apple MacBook Air 15,3 Zoll mit M5-Chip mit geschätztem Wert von 1499,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Homeplaza. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme: mehrfache Teilnahme je Person möglich\nZeitaufwand: ca. 5 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "1499,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1499.0,
+          "subtotal_euro": 1499.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        1499.0
+      ],
+      "primary_prize_value": 1499.0,
+      "prize_value_euro": 1499.0,
+      "total_prize_value_euro": 1499.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Homeplaza Gewinnspiel: Apple MacBook Air M5 gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Notebook 1x Apple MacBook Air 15,3 Zoll mit M5-Chip mit geschätztem Wert von 1499,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Homeplaza. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme: mehrfache Teilnahme je Person möglich Zeitaufwand: ca. 5 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
       "status_zeit": "unbekannt",
       "werbeeinwilligung_parsed": "unklar",
-      "max_einzelwert_euro": null,
-      "gesamtwert_euro": null,
+      "max_einzelwert_euro": 1499.0,
+      "gesamtwert_euro": 1499.0,
       "filter_entscheidung": "manuell_pruefen",
       "filter_gruende": [
         "deadline_fehlt",
-        "werbeeinwilligung_unklar",
-        "wert_unklar"
+        "werbeeinwilligung_unklar"
       ]
     },
     {
@@ -13647,9 +14111,386 @@
       "url": "https://www.12gewinn.de/gewinnspiel/72964-knax-weihnachtsgewinnspiel-carrera-rennbahn-und-lernspiele-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
-      "detail_checked": false,
-      "detail_check_attempts": 0,
-      "detail_text_bereinigt": "",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72964-knax-weihnachtsgewinnspiel-carrera-rennbahn-und-lernspiele-gewinnen",
+      "detail_title": "KNAX Weihnachtsgewinnspiel: Carrera-Rennbahn und… | 12Gewinn",
+      "detail_text": "KNAX Weihnachtsgewinnspiel: Carrera-Rennbahn und… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nRennbahn\n5x Carrera GO!!! Mario Kart World – Autorennbahn-Set mit geschätztem Wert von 90,00€\n5x KOSMOS Robotic Flower – Experimentierkasten Roboter-Blume mit geschätztem Wert von 30,00€\n5x Ravensburger tiptoi interaktiver Wissens-Globus mit tiptoi-Stift mit geschätztem Wert von 85,00€\nTeil der Adventskalender-Gewinnspiele 2026\n→\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von KNAX. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 6 Jahren.\nZeitaufwand: ca. 3 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "90,00",
+        "30,00",
+        "85,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 450.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 150.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 85.0,
+          "subtotal_euro": 425.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        90.0,
+        30.0,
+        85.0
+      ],
+      "primary_prize_value": 90.0,
+      "prize_value_euro": 90.0,
+      "total_prize_value_euro": 1025.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 15,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "ausgeschlossen_einzelpreis_unter_50",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "KNAX Weihnachtsgewinnspiel: Carrera-Rennbahn und… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Rennbahn 5x Carrera GO!!! Mario Kart World – Autorennbahn-Set mit geschätztem Wert von 90,00€ 5x KOSMOS Robotic Flower – Experimentierkasten Roboter-Blume mit geschätztem Wert von 30,00€ 5x Ravensburger tiptoi interaktiver Wissens-Globus mit tiptoi-Stift mit geschätztem Wert von 85,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von KNAX. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 6 Jahren. Zeitaufwand: ca. 3 Minuten. ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "beendet",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 1025.0,
+      "gesamtwert_euro": 1025.0,
+      "filter_entscheidung": "ausgeschlossen",
+      "filter_gruende": [
+        "adventskalender_abgelaufen"
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "detail_title": "FUNKE FUN Gewinnspiel: 5× FRITZ!Box 5690 Pro gewinnen | 12Gewinn",
+      "detail_text": "FUNKE FUN Gewinnspiel: 5× FRITZ!Box 5690 Pro gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nRouter\n5x FRITZ!Box 5690 Pro (WLAN-Router für DSL und Glasfaser) im Wert von 479,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von FUNKE FUN. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: mehrfache Teilnahme je Person möglich\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "479,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 479.0,
+          "subtotal_euro": 2395.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        479.0
+      ],
+      "primary_prize_value": 479.0,
+      "prize_value_euro": 479.0,
+      "total_prize_value_euro": 2395.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 5,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "FUNKE FUN Gewinnspiel: 5× FRITZ!Box 5690 Pro gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Router 5x FRITZ!Box 5690 Pro (WLAN-Router für DSL und Glasfaser) im Wert von 479,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von FUNKE FUN. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrfache Teilnahme je Person möglich ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 2395.0,
+      "gesamtwert_euro": 2395.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "detail_title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen | 12Gewinn",
+      "detail_text": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nSkiurlaub\n1x Skiurlaub in Flachau im Wert von 1.000 Euro inklusive zweier 3-Tagesskipässe für Snow Space Salzburg und Zauchensee\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Flachau Tourismus. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "1.000"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        1000.0
+      ],
+      "primary_prize_value": 1000.0,
+      "prize_value_euro": 1000.0,
+      "total_prize_value_euro": 1000.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Skiurlaub 1x Skiurlaub in Flachau im Wert von 1.000 Euro inklusive zweier 3-Tagesskipässe für Snow Space Salzburg und Zauchensee Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Flachau Tourismus. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 1000.0,
+      "gesamtwert_euro": 1000.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "BMW Winter Special 2026: BMW M Modell für sechs Monate gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73052-bmw-winter-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73052-bmw-winter-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "detail_title": "BMW Winter Special 2026: BMW M Modell für sechs Monate | 12Gewinn",
+      "detail_text": "BMW Winter Special 2026: BMW M Modell für sechs Monate | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nAuto\n1x BMW M Modell (BMW M5 Touring oder BMW M4 Coupé) für sechs Monate inkl. Versicherung und 12.000 Freikilometern mit geschätztem Wert von 8000,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BMW. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nZeitaufwand: ca. 3 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "8000,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 8000.0,
+          "subtotal_euro": 8000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        8000.0
+      ],
+      "primary_prize_value": 8000.0,
+      "prize_value_euro": 8000.0,
+      "total_prize_value_euro": 8000.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "BMW Winter Special 2026: BMW M Modell für sechs Monate | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Auto 1x BMW M Modell (BMW M5 Touring oder BMW M4 Coupé) für sechs Monate inkl. Versicherung und 12.000 Freikilometern mit geschätztem Wert von 8000,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von BMW. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Zeitaufwand: ca. 3 Minuten. ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 8000.0,
+      "gesamtwert_euro": 8000.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Lecker Gewinnspiel: Aufenthalt im Europa-Park gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73035-lecker-gewinnspiel-aufenthalt-im-europa-park-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73035-lecker-gewinnspiel-aufenthalt-im-europa-park-gewinnen",
+      "detail_title": "Lecker Gewinnspiel: Aufenthalt im Europa-Park gewinnen | 12Gewinn",
+      "detail_text": "Lecker Gewinnspiel: Aufenthalt im Europa-Park gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nReise\n1x 2 Nächte im Erlebnishotel des Europa-Park Erlebnis-Resorts plus 2 Tage Europa-Park-Eintritt und 1 Tag Rulantica-Eintritt für 4 Personen im Wert von 1650,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Lecker. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "1650,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1650.0,
+          "subtotal_euro": 1650.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        1650.0
+      ],
+      "primary_prize_value": 1650.0,
+      "prize_value_euro": 1650.0,
+      "total_prize_value_euro": 1650.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Lecker Gewinnspiel: Aufenthalt im Europa-Park gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Reise 1x 2 Nächte im Erlebnishotel des Europa-Park Erlebnis-Resorts plus 2 Tage Europa-Park-Eintritt und 1 Tag Rulantica-Eintritt für 4 Personen im Wert von 1650,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Lecker. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 1650.0,
+      "gesamtwert_euro": 1650.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/72947-tortys-welt-de-adventskalender",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72947-tortys-welt-de-adventskalender",
+      "detail_title": "Adventskalender bei tortys-welt.de: Schneidebrett gewinnen | 12Gewinn",
+      "detail_text": "Adventskalender bei tortys-welt.de: Schneidebrett gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nSchneidebrett\n1x Schneide- bzw. Servierbrett (vom Betreiber graviert) plus 10-Euro-Amazon-Gutschein mit geschätztem Wert von 40,00€\n1x Vorrats-Starter-Set für den Haushalt mit geschätztem Wert von 25,00€\n1x Kleine Überraschung aus der Küche mit geschätztem Wert von 10,00€\nTeil der Adventskalender-Gewinnspiele 2026\n→\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von tortys-welt.de. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: einmalige Teilnahme am Kalender\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "40,00",
+        "25,00",
+        "10,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 40.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 25.0,
+          "subtotal_euro": 25.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 10.0,
+          "subtotal_euro": 10.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        40.0,
+        25.0,
+        10.0
+      ],
+      "primary_prize_value": 40.0,
+      "prize_value_euro": 40.0,
+      "total_prize_value_euro": 75.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "ausgeschlossen_einzelpreis_unter_50",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Adventskalender bei tortys-welt.de: Schneidebrett gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Schneidebrett 1x Schneide- bzw. Servierbrett (vom Betreiber graviert) plus 10-Euro-Amazon-Gutschein mit geschätztem Wert von 40,00€ 1x Vorrats-Starter-Set für den Haushalt mit geschätztem Wert von 25,00€ 1x Kleine Überraschung aus der Küche mit geschätztem Wert von 10,00€ Teil der Adventskalender-Gewinnspiele 2026 → Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von tortys-welt.de. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmalige Teilnahme am Kalender ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "beendet",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 75.0,
+      "gesamtwert_euro": 75.0,
+      "filter_entscheidung": "ausgeschlossen",
+      "filter_gruende": [
+        "adventskalender_abgelaufen"
+      ]
+    },
+    {
+      "title": "Smartphone",
+      "url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
+      "detail_title": "TeeFee Gewinnspiel: iPhone 17 Pro gewinnen | 12Gewinn",
+      "detail_text": "TeeFee Gewinnspiel: iPhone 17 Pro gewinnen | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nSmartphone\n1x 1× Apple iPhone 17 Pro\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von TeeFee. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 16 Jahren.\nZeitaufwand: ca. 5 Minuten.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [],
+      "prize_items": [],
+      "prize_values_euro": [],
+      "primary_prize_value": null,
+      "prize_value_euro": null,
+      "total_prize_value_euro": null,
+      "total_prize_value_status": "keine_preise_erkannt",
+      "prize_item_count": null,
+      "all_individual_prizes_at_least_50": false,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "TeeFee Gewinnspiel: iPhone 17 Pro gewinnen | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Smartphone 1x 1× Apple iPhone 17 Pro Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von TeeFee. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 16 Jahren. Zeitaufwand: ca. 5 Minuten. ×",
       "kategorie_normalisiert": "Sonstiges",
       "deadline_parsed": null,
       "status_zeit": "unbekannt",
@@ -13665,7 +14506,205 @@
     },
     {
       "title": "Gewinnspiel",
-      "url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73007-beyond-pixels-gewinnspiel-drei-smarte-ezviz-kameras-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73007-beyond-pixels-gewinnspiel-drei-smarte-ezviz-kameras-gewinnen",
+      "detail_title": "Beyond Pixels Gewinnspiel: Drei smarte EZVIZ-Kameras | 12Gewinn",
+      "detail_text": "Beyond Pixels Gewinnspiel: Drei smarte EZVIZ-Kameras | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nVideotürklingel\n1x EZVIZ CP8 Akku-Videotürklingel-Set (5 MP, abnehmbarer 9.600-mAh-Akku, inkl. Gong für drinnen) mit geschätztem Wert von 200,00€\n1x EZVIZ C8c 4K Außenkamera (wetterfest, schwenk-/neigbar, Personenerkennung, Sirene und Licht) mit geschätztem Wert von 120,00€\n1x EZVIZ C6N G1 4K Innenkamera (schwenk-/neigbar, Farb-Nachtsicht, Gegensprechfunktion, Privatsphäre-Abdeckung) mit geschätztem Wert von 50,00€\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Beyond Pixels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "200,00",
+        "120,00",
+        "50,00"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 50.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        200.0,
+        120.0,
+        50.0
+      ],
+      "primary_prize_value": 200.0,
+      "prize_value_euro": 200.0,
+      "total_prize_value_euro": 370.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 3,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Beyond Pixels Gewinnspiel: Drei smarte EZVIZ-Kameras | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Videotürklingel 1x EZVIZ CP8 Akku-Videotürklingel-Set (5 MP, abnehmbarer 9.600-mAh-Akku, inkl. Gong für drinnen) mit geschätztem Wert von 200,00€ 1x EZVIZ C8c 4K Außenkamera (wetterfest, schwenk-/neigbar, Personenerkennung, Sirene und Licht) mit geschätztem Wert von 120,00€ 1x EZVIZ C6N G1 4K Innenkamera (schwenk-/neigbar, Farb-Nachtsicht, Gegensprechfunktion, Privatsphäre-Abdeckung) mit geschätztem Wert von 50,00€ Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Beyond Pixels. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 370.0,
+      "gesamtwert_euro": 370.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72985-funke-fun-verlost-funf-dm-gutscheine-zu-50-euro-plus-perlweiss-pakete",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72985-funke-fun-verlost-funf-dm-gutscheine-zu-50-euro-plus-perlweiss-pakete",
+      "detail_title": "FUNKE FUN verlost fünf dm-Gutscheine zu 50 Euro plus… | 12Gewinn",
+      "detail_text": "FUNKE FUN verlost fünf dm-Gutscheine zu 50 Euro plus… | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\ndm-Gutschein\n5x dm-Gutschein über 50 Euro plus PERLWEISS-Produktpaket\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von FUNKE FUN. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: mehrere Teilnahmen je Person möglich\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "50",
+        "50"
+      ],
+      "prize_items": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "prize_values_euro": [
+        50.0
+      ],
+      "primary_prize_value": 50.0,
+      "prize_value_euro": 50.0,
+      "total_prize_value_euro": 250.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 5,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "FUNKE FUN verlost fünf dm-Gutscheine zu 50 Euro plus… | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn dm-Gutschein 5x dm-Gutschein über 50 Euro plus PERLWEISS-Produktpaket Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von FUNKE FUN. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: mehrere Teilnahmen je Person möglich ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 250.0,
+      "gesamtwert_euro": 250.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72132-actu-padel-verlost-den-padelschlager-von-leo-augsburger",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": true,
+      "detail_check_attempts": 1,
+      "last_checked_at": "2026-12-26T16:23:41.910476+00:00",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72132-actu-padel-verlost-den-padelschlager-von-leo-augsburger",
+      "detail_title": "Actu Padel verlost den Padelschläger von Leo Augsburger | 12Gewinn",
+      "detail_text": "Actu Padel verlost den Padelschläger von Leo Augsburger | 12Gewinn\nDirekt zum Inhalt\nDas können Sie gewinnen\nHauptgewinn\nPadelschläger\n1x Padelschläger Siux Fenix Pro 5 Black (Kollektion 2025), Modell von Leo Augsburger (325 €)\nWichtig vor der Teilnahme\n12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Actu Padel. Prüfen Sie diese auf der verlinkten Veranstalter-Seite.\nTeilnahme erst ab 18 Jahren.\nTeilnahme: einmal je Person über alle vier Sprachversionen, die erste Einsendung zählt\n×\nKostenlos die Gewinner-Mail\n100 % kostenlos · Jederzeit abbestellbar\nMit der Gewinner-Mail verpassen Sie kein neues Gewinnspiel mehr: Es kommt täglich, kostenlos und mit einem Klick widerruflich in Ihr Postfach.\nWebsite\nIhre E-Mail-Adresse\nIch möchte die Gewinner-Mail von 12Gewinn.de mit neuen Gewinnspielen erhalten und kann sie jederzeit widerrufen.\nDatenschutzhinweise\n.\nIhre Anmeldung kam zu schnell an. Bitte senden Sie etwas später noch einmal ab.\nAnmelden & zum Gewinnspiel\nDirekt zum Gewinnspiel",
+      "archived": false,
+      "money_mentions": [
+        "325"
+      ],
+      "prize_items": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 325.0,
+          "subtotal_euro": 325.0,
+          "value_status": "einzelbetrag"
+        }
+      ],
+      "prize_values_euro": [
+        325.0
+      ],
+      "primary_prize_value": 325.0,
+      "prize_value_euro": 325.0,
+      "total_prize_value_euro": 325.0,
+      "total_prize_value_status": "vollstaendig_berechnet",
+      "prize_item_count": 1,
+      "all_individual_prizes_at_least_50": true,
+      "deadline": null,
+      "deadline_status": "unbekannt",
+      "teilnahmegebiet_status": "nicht_bestaetigt",
+      "werbeeinwilligung": "unklar",
+      "review_status": "manuell_pruefen",
+      "organizer_link_candidates": [],
+      "organizer_url": null,
+      "organizer_link_status": "kein_link_gefunden",
+      "parser_version": 7,
+      "detail_text_bereinigt": "Actu Padel verlost den Padelschläger von Leo Augsburger | 12Gewinn Direkt zum Inhalt Das können Sie gewinnen Hauptgewinn Padelschläger 1x Padelschläger Siux Fenix Pro 5 Black (Kollektion 2025), Modell von Leo Augsburger (325 €) Wichtig vor der Teilnahme 12Gewinn.de stellt dieses Gewinnspiel vor, ist aber nicht der Veranstalter. Es gelten ausschließlich die Teilnahmebedingungen und Datenschutzhinweise von Actu Padel. Prüfen Sie diese auf der verlinkten Veranstalter-Seite. Teilnahme erst ab 18 Jahren. Teilnahme: einmal je Person über alle vier Sprachversionen, die erste Einsendung zählt ×",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": 325.0,
+      "gesamtwert_euro": 325.0,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar"
+      ]
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/71650-einenhabichnoch-adventskalender",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "beendet",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "ausgeschlossen",
+      "filter_gruende": [
+        "adventskalender_abgelaufen"
+      ]
+    },
+    {
+      "title": "Rewe Gewinnspiel: Reise nach Disneyland Paris für 4 Personen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65158-rewe-gewinnspiel-reise-nach-disneyland-paris-fur-4-personen-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_checked": false,
@@ -13685,8 +14724,155 @@
       ]
     },
     {
-      "title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "title": "Tennis Magazin Große Verlosung 2026: Tennisreise und VIP-Tickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/64576-tennis-magazin-grosse-verlosung-2026-tennisreise-und-vip-tickets-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Gewinnspiel bei ARMBANDUHREN: Jacob Jensen Aekvator 1006 Uhr gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68679-gewinnspiel-bei-armbanduhren-jacob-jensen-aekvator-1006-uhr-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/70159-gefako-gewinnspiel-2-tickets-fur-das-vfb-heimspiel-gegen-mainz-05",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "SWR Deutscher Dokumentarfilmpreis: 20.000 Euro Preisgeld gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73061-swr-deutscher-dokumentarfilmpreis-20-000-euro-preisgeld-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Familyflair verlost zwei Exemplare des Buches Die Kunst stark zu bleiben",
+      "url": "https://www.12gewinn.de/gewinnspiel/73045-familyflair-verlost-zwei-exemplare-des-buches-die-kunst-stark-zu-bleiben",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/70038-rindchen-kreuzwortratsel-gewinnspiel-weinpaket-gewinnen",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Queer.de verlost fünf Gedichtbände „Jungsfriedhof\" von Lukas Röder",
+      "url": "https://www.12gewinn.de/gewinnspiel/72902-queer-de-verlost-funf-gedichtbande-jungsfriedhof-von-lukas-roder",
+      "source": "12Gewinn – Ohne alle Pflichten",
+      "status": "ungeprueft",
+      "detail_checked": false,
+      "detail_check_attempts": 0,
+      "detail_text_bereinigt": "",
+      "kategorie_normalisiert": "Sonstiges",
+      "deadline_parsed": null,
+      "status_zeit": "unbekannt",
+      "werbeeinwilligung_parsed": "unklar",
+      "max_einzelwert_euro": null,
+      "gesamtwert_euro": null,
+      "filter_entscheidung": "manuell_pruefen",
+      "filter_gruende": [
+        "deadline_fehlt",
+        "werbeeinwilligung_unklar",
+        "wert_unklar"
+      ]
+    },
+    {
+      "title": "Toni Kaiser Skiurlaub in Tux-Finkenberg gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/71102-toni-kaiser-skiurlaub-in-tux-finkenberg-gewinnen",
       "source": "12Gewinn – Ohne alle Pflichten",
       "status": "ungeprueft",
       "detail_checked": false,
