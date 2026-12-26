@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-26T11:23:11.157997+00:00",
+  "erstellt": "2026-12-26T16:23:41.910476+00:00",
   "parser_version": 7,
   "hinweis": "Automatisch ausgelesen. Einzelpreise und Bedingungen manuell kontrollieren.",
   "korrekturen": [
@@ -3361,26 +3361,33 @@
     {
       "title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70703-andechser-natur-gewinnspiel-15-genusspakete-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 15.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70703-andechser-natur-gewinnspiel-15-genusspakete-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 30.0,
+      "gesamtwert_euro": 450.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 15,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 450.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": 1.0,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Leipzig Gewinnspiel: Reise mit Weinwanderung gewinnen",
@@ -5279,102 +5286,591 @@
     {
       "title": "Spezi Haus Gewinnspiel: Wochenende in München gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72959-spezi-haus-gewinnspiel-wochenende-in-munchen-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72959-spezi-haus-gewinnspiel-wochenende-in-munchen-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 500.0,
+      "gesamtwert_euro": 1750.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 25,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 1250.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Metal Hammer Leserpoll 2026: signierte Amon-Amarth-Gitarre gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72958-metal-hammer-leserpoll-2026-signierte-amon-amarth-gitarre-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72958-metal-hammer-leserpoll-2026-signierte-amon-amarth-gitarre-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 789.0,
+      "gesamtwert_euro": 4472.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 789.0,
+          "subtotal_euro": 789.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 600.0,
+          "subtotal_euro": 600.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 2,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 400.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 199.0,
+          "subtotal_euro": 199.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 130.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 130.0,
+          "subtotal_euro": 130.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 270.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 90.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 70.0,
+          "subtotal_euro": 70.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 60.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 66.0,
+          "subtotal_euro": 66.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 50.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 6,
+          "unit_value_euro": 28.0,
+          "subtotal_euro": 168.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 40.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Deutsches Weininstitut Gewinnspiel: 100-Euro-Gutschein von Jacques' Wein-Depot",
       "url": "https://www.12gewinn.de/gewinnspiel/69501-deutsches-weininstitut-gewinnspiel-100-euro-gutschein-von-jacques-wein-depot",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69501-deutsches-weininstitut-gewinnspiel-100-euro-gutschein-von-jacques-wein-depot",
+      "archived": false,
+      "hauptpreis_euro": 50.2,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.2,
+          "subtotal_euro": 50.2,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/69551-ingame-adventskalender",
-      "final_url": null,
-      "archived": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/69551-ingame-adventskalender",
+      "archived": false,
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Geld · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/70791-yellowchair-adventskalender",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70791-yellowchair-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": 34.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 34.0,
+          "subtotal_euro": 68.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20.0,
+          "subtotal_euro": 20.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 48.0,
+          "subtotal_euro": 144.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 18.0,
+          "subtotal_euro": 18.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 21.0,
+          "subtotal_euro": 21.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 35.0,
+          "subtotal_euro": 35.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 99.0,
+          "subtotal_euro": 99.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 23.0,
+          "subtotal_euro": 23.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 125.0,
+          "subtotal_euro": 125.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 30.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 45.0,
+          "subtotal_euro": 45.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Konzertkarten",
       "url": "https://www.12gewinn.de/gewinnspiel/72799-gewinnspiel-2-karten-fur-das-sombr-konzert-bei-raiffeisen-niederosterreich-wien",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72799-gewinnspiel-2-karten-fur-das-sombr-konzert-bei-raiffeisen-niederosterreich-wien",
+      "archived": false,
+      "hauptpreis_euro": 200.0,
+      "gesamtwert_euro": 200.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Bau-Welt Gewinnspiel: 200-Euro-tado-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71023-bau-welt-gewinnspiel-200-euro-tado-gutschein-gewinnen",
-      "final_url": null,
-      "archived": null,
+      "final_url": "https://www.12gewinn.de/gewinnspiel/71023-bau-welt-gewinnspiel-200-euro-tado-gutschein-gewinnen",
+      "archived": false,
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
       "gewinnpositionen": [],
-      "parser_version": null
+      "parser_version": 7
     },
     {
       "title": "Notebook",
       "url": "https://www.12gewinn.de/gewinnspiel/70700-homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
-      "final_url": null,
-      "archived": null,
-      "hauptpreis_euro": null,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": [],
-      "parser_version": null
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70700-homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 1499.0,
+      "gesamtwert_euro": 1499.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1499.0,
+          "subtotal_euro": 1499.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
     },
     {
       "title": "Gewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72964-knax-weihnachtsgewinnspiel-carrera-rennbahn-und-lernspiele-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72964-knax-weihnachtsgewinnspiel-carrera-rennbahn-und-lernspiele-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 90.0,
+      "gesamtwert_euro": 1025.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 90.0,
+          "subtotal_euro": 450.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 30.0,
+          "subtotal_euro": 150.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 85.0,
+          "subtotal_euro": 425.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 479.0,
+      "gesamtwert_euro": 2395.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 479.0,
+          "subtotal_euro": 2395.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 1000.0,
+      "gesamtwert_euro": 1000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 1000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "BMW Winter Special 2026: BMW M Modell für sechs Monate gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73052-bmw-winter-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73052-bmw-winter-special-2026-bmw-m-modell-fur-sechs-monate-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 8000.0,
+      "gesamtwert_euro": 8000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 8000.0,
+          "subtotal_euro": 8000.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Lecker Gewinnspiel: Aufenthalt im Europa-Park gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73035-lecker-gewinnspiel-aufenthalt-im-europa-park-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73035-lecker-gewinnspiel-aufenthalt-im-europa-park-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 1650.0,
+      "gesamtwert_euro": 1650.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1650.0,
+          "subtotal_euro": 1650.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/72947-tortys-welt-de-adventskalender",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72947-tortys-welt-de-adventskalender",
+      "archived": false,
+      "hauptpreis_euro": 40.0,
+      "gesamtwert_euro": 75.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 40.0,
+          "subtotal_euro": 40.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 25.0,
+          "subtotal_euro": 25.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 10.0,
+          "subtotal_euro": 10.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Smartphone",
+      "url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [],
+      "parser_version": 7
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/73007-beyond-pixels-gewinnspiel-drei-smarte-ezviz-kameras-gewinnen",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/73007-beyond-pixels-gewinnspiel-drei-smarte-ezviz-kameras-gewinnen",
+      "archived": false,
+      "hauptpreis_euro": 200.0,
+      "gesamtwert_euro": 370.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 120.0,
+          "subtotal_euro": 120.0,
+          "value_status": "wertangabe"
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 50.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72985-funke-fun-verlost-funf-dm-gutscheine-zu-50-euro-plus-perlweiss-pakete",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72985-funke-fun-verlost-funf-dm-gutscheine-zu-50-euro-plus-perlweiss-pakete",
+      "archived": false,
+      "hauptpreis_euro": 50.0,
+      "gesamtwert_euro": 250.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0,
+          "value_status": "wertangabe"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72132-actu-padel-verlost-den-padelschlager-von-leo-augsburger",
+      "final_url": "https://www.12gewinn.de/gewinnspiel/72132-actu-padel-verlost-den-padelschlager-von-leo-augsburger",
+      "archived": false,
+      "hauptpreis_euro": 325.0,
+      "gesamtwert_euro": 325.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 325.0,
+          "subtotal_euro": 325.0,
+          "value_status": "einzelbetrag"
+        }
+      ],
+      "parser_version": 7
+    },
+    {
+      "title": "Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/71650-einenhabichnoch-adventskalender",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Rewe Gewinnspiel: Reise nach Disneyland Paris für 4 Personen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65158-rewe-gewinnspiel-reise-nach-disneyland-paris-fur-4-personen-gewinnen",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Tennis Magazin Große Verlosung 2026: Tennisreise und VIP-Tickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/64576-tennis-magazin-grosse-verlosung-2026-tennisreise-und-vip-tickets-gewinnen",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Gewinnspiel bei ARMBANDUHREN: Jacob Jensen Aekvator 1006 Uhr gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68679-gewinnspiel-bei-armbanduhren-jacob-jensen-aekvator-1006-uhr-gewinnen",
       "final_url": null,
       "archived": null,
       "hauptpreis_euro": null,
@@ -5386,7 +5882,7 @@
     },
     {
       "title": "Gewinnspiel",
-      "url": "https://www.12gewinn.de/gewinnspiel/72974-funke-fun-gewinnspiel-5x-fritz-box-5690-pro-gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/70159-gefako-gewinnspiel-2-tickets-fur-das-vfb-heimspiel-gegen-mainz-05",
       "final_url": null,
       "archived": null,
       "hauptpreis_euro": null,
@@ -5397,8 +5893,56 @@
       "parser_version": null
     },
     {
-      "title": "Flachau Tourismus: Skiurlaub im Salzburger Land gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/70837-flachau-tourismus-skiurlaub-im-salzburger-land-gewinnen",
+      "title": "SWR Deutscher Dokumentarfilmpreis: 20.000 Euro Preisgeld gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73061-swr-deutscher-dokumentarfilmpreis-20-000-euro-preisgeld-gewinnen",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Familyflair verlost zwei Exemplare des Buches Die Kunst stark zu bleiben",
+      "url": "https://www.12gewinn.de/gewinnspiel/73045-familyflair-verlost-zwei-exemplare-des-buches-die-kunst-stark-zu-bleiben",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/70038-rindchen-kreuzwortratsel-gewinnspiel-weinpaket-gewinnen",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Queer.de verlost fünf Gedichtbände „Jungsfriedhof\" von Lukas Röder",
+      "url": "https://www.12gewinn.de/gewinnspiel/72902-queer-de-verlost-funf-gedichtbande-jungsfriedhof-von-lukas-roder",
+      "final_url": null,
+      "archived": null,
+      "hauptpreis_euro": null,
+      "gesamtwert_euro": null,
+      "status": null,
+      "alle_einzelpreise_ab_50": null,
+      "gewinnpositionen": [],
+      "parser_version": null
+    },
+    {
+      "title": "Toni Kaiser Skiurlaub in Tux-Finkenberg gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/71102-toni-kaiser-skiurlaub-in-tux-finkenberg-gewinnen",
       "final_url": null,
       "archived": null,
       "hauptpreis_euro": null,
