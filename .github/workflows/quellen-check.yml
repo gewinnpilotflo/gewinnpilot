@@ -36,7 +36,7 @@ jobs:
           from datetime import datetime, timezone, date
           from urllib.parse import urljoin, urlparse
 
-          PARSER_VERSION = 4
+          PARSER_VERSION = 5
           MAX_CHECKS_PER_RUN = 20
 
           HEADERS = {
@@ -72,45 +72,56 @@ jobs:
           def get_page(url):
               try:
                   response = requests.get(
-                      url, headers=HEADERS, timeout=25,
+                      url,
+                      headers=HEADERS,
+                      timeout=25,
                       allow_redirects=True
                   )
                   response.raise_for_status()
 
                   if not response.url.startswith("https://"):
-                      return None
+                      return None, None
 
-                  return response.text
+                  return response.text, response.url
 
               except Exception as error:
                   print("Abruf fehlgeschlagen:", url, str(error))
-                  return None
+                  return None, None
 
           def clean_text(soup):
+              # Offensichtliche technische und werbliche Bereiche entfernen.
               for tag in soup([
                   "script", "style", "nav", "footer",
-                  "header", "aside", "noscript"
+                  "header", "aside", "noscript", "iframe"
               ]):
                   tag.decompose()
 
-              text = soup.get_text(" ", strip=True)
-
-              markers = [
-                  "Weitere Chancen",
-                  "Ähnliche Gewinnspiele",
-                  "Teilgenommene & uninteressante ausblenden"
+              remove_patterns = [
+                  "advert", "advertisement", "werbung",
+                  "recommend", "related", "similar",
+                  "sidebar", "banner", "sponsored"
               ]
 
-              positions = [
-                  text.lower().find(marker.lower())
-                  for marker in markers
-                  if text.lower().find(marker.lower()) >= 0
-              ]
+              for tag in list(soup.find_all(True)):
+                  identifier = " ".join([
+                      str(tag.get("id", "")),
+                      " ".join(tag.get("class", []))
+                  ]).lower()
 
-              if positions:
-                  text = text[:min(positions)]
+                  if any(word in identifier for word in remove_patterns):
+                      tag.decompose()
 
-              return re.sub(r"\s+", " ", text).strip()
+              # Zeilenumbrüche erhalten, damit einzelne Gewinnpositionen
+              # nicht zu einem einzigen unprüfbaren Textblock verschmelzen.
+              text = soup.get_text("\n", strip=True)
+
+              lines = []
+              for line in text.splitlines():
+                  line = re.sub(r"\s+", " ", line).strip()
+                  if line:
+                      lines.append(line)
+
+              return "\n".join(lines)
 
           def parse_german_number(value):
               value = value.strip().replace(".", "").replace(",", ".")
@@ -155,11 +166,12 @@ jobs:
                   r"Diese Preise gibt es",
                   r"Diese Gewinne erwarten Sie",
                   r"Zu gewinnen gibt es",
-                  r"Das können Sie gewinnen:",
                   r"Gewinne und Preise",
                   r"Die Gewinne",
                   r"Die Preise",
-                  r"Gewinn(e)? im Überblick"
+                  r"Gewinn(?:e)? im Überblick",
+                  r"Das war zu gewinnen",
+                  r"Das gab es zu gewinnen"
               ]
 
               endings = [
@@ -168,36 +180,82 @@ jobs:
                   r"So können Sie teilnehmen",
                   r"Jetzt teilnehmen",
                   r"Weitere Chancen",
-                  r"Ähnliche Gewinnspiele"
+                  r"Ähnliche Gewinnspiele",
+                  r"Beliebte Chancen",
+                  r"TOP-Gewinnspiele",
+                  r"Verwandte Gewinnspiele",
+                  r"Anzeige",
+                  r"Anzeigen"
               ]
 
-              for heading in headings:
-                  match = re.search(
-                      heading + r"(.*)",
-                      text,
-                      re.IGNORECASE
-                  )
+              lines = text.splitlines()
 
-                  if not match:
-                      continue
+              start_index = None
 
-                  section = match.group(1)
+              for index, line in enumerate(lines):
+                  if any(
+                      re.search(pattern, line, re.IGNORECASE)
+                      for pattern in headings
+                  ):
+                      start_index = index + 1
+                      break
 
-                  end_positions = [
-                      found.start()
-                      for ending in endings
-                      if (found := re.search(
-                          ending, section, re.IGNORECASE
-                      ))
-                  ]
+              if start_index is None:
+                  return ""
 
-                  if end_positions:
-                      section = section[:min(end_positions)]
+              section_lines = []
 
-                  if section.strip():
-                      return section.strip()
+              for line in lines[start_index:]:
+                  if any(
+                      re.search(pattern, line, re.IGNORECASE)
+                      for pattern in endings
+                  ):
+                      break
 
-              return ""
+                  section_lines.append(line)
+
+              return "\n".join(section_lines).strip()
+
+          def select_item_value(segment):
+              amounts = extract_amounts(segment)
+
+              if not amounts:
+                  return None, "kein_preis"
+
+              # Bei Preispaketen den ausdrücklich genannten Schätzwert
+              # oder Gesamtwert bevorzugen.
+              value_phrases = [
+                  r"geschätzten wert von",
+                  r"geschätztem wert von",
+                  r"geschätzter wert von",
+                  r"im gesamtwert von",
+                  r"gesamtwert von",
+                  r"im wert von",
+                  r"wert von"
+              ]
+
+              for phrase in value_phrases:
+                  matches = list(re.finditer(
+                      phrase, segment, re.IGNORECASE
+                  ))
+
+                  if matches:
+                      phrase_position = matches[-1].end()
+
+                      later_amounts = [
+                          amount for amount in amounts
+                          if amount["position"] >= phrase_position
+                      ]
+
+                      if later_amounts:
+                          return later_amounts[0]["value"], "wertangabe"
+
+              if len(amounts) == 1:
+                  return amounts[0]["value"], "einzelbetrag"
+
+              # Mehrere Beträge ohne eindeutige Gesamtwertangabe:
+              # nicht raten.
+              return None, "mehrere_betraege_unklar"
 
           def extract_prizes(text):
               section = extract_prize_section(text)
@@ -205,43 +263,40 @@ jobs:
               if not section:
                   return [], None, None, "kein_preisabschnitt"
 
-              amounts_in_section = extract_amounts(section)
-
+              # Eine Gewinnposition beginnt bevorzugt mit einer Menge,
+              # z. B. 34x, 1 x oder 2 ×.
               quantity_pattern = re.compile(
                   r"(?<![\w])(\d{1,3}(?:\.\d{3})*|\d+)\s*[x×]\s*",
                   re.IGNORECASE
               )
 
               starts = list(quantity_pattern.finditer(section))
+              segments = []
 
-              if not starts:
-                  if len(amounts_in_section) == 1:
-                      value = amounts_in_section[0]["value"]
+              if starts:
+                  for index, start in enumerate(starts):
+                      end = (
+                          starts[index + 1].start()
+                          if index + 1 < len(starts)
+                          else len(section)
+                      )
 
-                      return [{
-                          "quantity": 1,
-                          "unit_value_euro": value,
-                          "subtotal_euro": value
-                      }], value, value, "einzelpreis_menge_unbekannt"
-
-                  return [], None, None, "menge_oder_preis_unbekannt"
+                      segments.append((
+                          start.group(1),
+                          section[start.start():end]
+                      ))
+              else:
+                  # Ohne Mengenangaben nur einzelne Textzeilen auswerten.
+                  for line in section.splitlines():
+                      if extract_amounts(line):
+                          segments.append(("1", line))
 
               items = []
-              used_positions = set()
               ambiguous = False
 
-              for index, start in enumerate(starts):
-                  end = (
-                      starts[index + 1].start()
-                      if index + 1 < len(starts)
-                      else len(section)
-                  )
-
-                  segment = section[start.end():end]
-                  segment_amounts = extract_amounts(segment)
-
+              for raw_quantity, segment in segments:
                   try:
-                      quantity = int(start.group(1).replace(".", ""))
+                      quantity = int(raw_quantity.replace(".", ""))
                   except ValueError:
                       ambiguous = True
                       continue
@@ -250,43 +305,29 @@ jobs:
                       ambiguous = True
                       continue
 
-                  if len(segment_amounts) != 1:
+                  value, value_status = select_item_value(segment)
+
+                  if value is None:
                       ambiguous = True
-
-                  if not segment_amounts:
                       continue
-
-                  amount = segment_amounts[0]
-
-                  # Position relativ zum gesamten Gewinnabschnitt.
-                  absolute_position = start.end() + amount["position"]
-                  used_positions.add(absolute_position)
-
-                  unit_value = amount["value"]
 
                   items.append({
                       "quantity": quantity,
-                      "unit_value_euro": unit_value,
-                      "subtotal_euro": round(
-                          quantity * unit_value, 2
-                      )
+                      "unit_value_euro": value,
+                      "subtotal_euro": round(quantity * value, 2),
+                      "value_status": value_status
                   })
 
               if not items:
                   return [], None, None, "keine_preise_erkannt"
 
-              all_positions = {
-                  amount["position"] for amount in amounts_in_section
-              }
-
-              if all_positions != used_positions:
-                  ambiguous = True
-
               main_value = items[0]["unit_value_euro"]
 
-              if ambiguous or len(items) != len(starts):
+              if ambiguous:
                   return (
-                      items, main_value, None,
+                      items,
+                      main_value,
+                      None,
                       "unvollstaendig_oder_mehrdeutig"
                   )
 
@@ -295,7 +336,10 @@ jobs:
               )
 
               return (
-                  items, main_value, total, "vollstaendig_berechnet"
+                  items,
+                  main_value,
+                  total,
+                  "vollstaendig_berechnet"
               )
 
           def check_advertising_consent(text):
@@ -328,11 +372,11 @@ jobs:
                   for pattern in mandatory
               )
 
-              if has_no and not has_yes:
-                  return "keine_pflicht"
-
               if has_yes:
                   return "pflicht"
+
+              if has_no:
+                  return "keine_pflicht"
 
               return "unklar"
 
@@ -381,14 +425,11 @@ jobs:
                                   .replace("ä", "ae")
                               )
                               year = int(month_match.group(3))
-
                               month = MONTHS.get(month_name)
 
                               if month:
                                   try:
-                                      parsed = date(
-                                          year, month, day
-                                      )
+                                      parsed = date(year, month, day)
                                   except ValueError:
                                       pass
 
@@ -404,8 +445,6 @@ jobs:
               )
 
           def extract_deadline(text):
-              # Eine Datumsangabe wird nur akzeptiert,
-              # wenn sie in unmittelbarer Nähe einer Fristformulierung steht.
               terms = [
                   r"teilnahmeschluss",
                   r"einsendeschluss",
@@ -426,9 +465,11 @@ jobs:
                   for match in re.finditer(
                       term, text, re.IGNORECASE
                   ):
-                      start = match.start()
-                      end = min(len(text), match.end() + 100)
-                      context = text[start:end]
+                      # Die Frist kann direkt hinter dem Begriff stehen.
+                      # Ein begrenzter Rückblick deckt auch Formulierungen
+                      # wie "10.01.2027 ist Einsendeschluss" ab.
+                      start = max(0, match.start() - 45)
+                      end = min(len(text), match.end() + 180)
 
                       context_dates = [
                           item for item in dates
@@ -436,13 +477,17 @@ jobs:
                       ]
 
                       if context_dates:
-                          candidates.append(context_dates[0])
+                          nearest = min(
+                              context_dates,
+                              key=lambda item: abs(
+                                  item["position"] - match.start()
+                              )
+                          )
+                          candidates.append(nearest)
 
               if not candidates:
                   return None
 
-              # Bei mehreren unterschiedlichen Fristen keine
-              # automatische Auswahl treffen.
               unique_dates = {
                   item["date"] for item in candidates
               }
@@ -467,6 +512,25 @@ jobs:
                   return "abgelaufen"
 
               return "aktuell"
+
+          def is_archived(final_url, text):
+              path = urlparse(final_url or "").path.lower()
+              lower = text.lower()
+
+              archive_path = (
+                  "/archiv/" in path
+                  or path.startswith("/archiv")
+              )
+
+              archive_text = any(phrase in lower for phrase in [
+                  "dieses gewinnspiel ist beendet",
+                  "dieses gewinnspiel ist bereits beendet",
+                  "gewinnspiel ist beendet",
+                  "das gewinnspiel ist beendet",
+                  "dieses gewinnspiel ist abgelaufen"
+              ])
+
+              return archive_path or archive_text
 
           def check_participation_area(text):
               lower = text.lower()
@@ -510,8 +574,6 @@ jobs:
               ):
                   return "regional_beschraenkt"
 
-              # Keine automatische Bestätigung der bundesweiten
-              # Teilnahme aufgrund fehlender Einschränkung.
               return "nicht_bestaetigt"
 
           def valid_detail_url(url, source_url):
@@ -632,7 +694,7 @@ jobs:
               if not source_url:
                   continue
 
-              html = get_page(source_url)
+              html, final_source_url = get_page(source_url)
 
               if not html:
                   continue
@@ -640,9 +702,9 @@ jobs:
               soup = BeautifulSoup(html, "html.parser")
 
               for link in soup.find_all("a", href=True):
-                  href = urljoin(source_url, link["href"])
+                  href = urljoin(final_source_url, link["href"])
 
-                  if not valid_detail_url(href, source_url):
+                  if not valid_detail_url(href, final_source_url):
                       continue
 
                   if href in known_urls:
@@ -714,13 +776,15 @@ jobs:
                   int(item.get("detail_check_attempts", 0)) + 1
               )
 
-              html = get_page(url)
+              html, final_url = get_page(url)
               item["last_checked_at"] = NOW
 
               if not html:
                   item["detail_checked"] = False
                   item["review_status"] = "abruf_fehler"
                   continue
+
+              item["final_url"] = final_url
 
               soup = BeautifulSoup(html, "html.parser")
               title_tag = soup.find("title")
@@ -732,6 +796,9 @@ jobs:
 
               text = clean_text(soup)
               item["detail_text"] = text[:12000]
+
+              archived = is_archived(final_url, text)
+              item["archived"] = archived
 
               all_amounts = extract_amounts(text)
 
@@ -769,12 +836,16 @@ jobs:
                       p["unit_value_euro"] >= 50
                       for p in prize_items
                   )
+                  and total_status == "vollstaendig_berechnet"
               )
 
               item["deadline"] = extract_deadline(text)
               item["deadline_status"] = deadline_status(
                   item["deadline"]
               )
+
+              if archived:
+                  item["deadline_status"] = "abgelaufen"
 
               item["teilnahmegebiet_status"] = (
                   check_participation_area(text)
@@ -783,7 +854,10 @@ jobs:
               consent = check_advertising_consent(text)
               item["werbeeinwilligung"] = consent
 
-              if consent == "pflicht":
+              if archived:
+                  item["review_status"] = "ausgeschlossen_archiviert"
+
+              elif consent == "pflicht":
                   item["review_status"] = "ausgeschlossen_werbung"
 
               elif item["deadline_status"] == "abgelaufen":
@@ -807,6 +881,7 @@ jobs:
 
               elif (
                   prize_items
+                  and total_status == "vollstaendig_berechnet"
                   and not item["all_individual_prizes_at_least_50"]
               ):
                   item["review_status"] = (
@@ -816,7 +891,7 @@ jobs:
               else:
                   item["review_status"] = "manuell_pruefen"
 
-              candidates = find_organizer_links(soup, url)
+              candidates = find_organizer_links(soup, final_url)
               item["organizer_link_candidates"] = candidates
 
               if candidates:
@@ -838,6 +913,7 @@ jobs:
                   "| Hauptpreis:", main_value,
                   "| Gesamt:", total_value,
                   "| Preisstatus:", total_status,
+                  "| Archiviert:", archived,
                   "| Einzelpreise >= 50:",
                   item["all_individual_prizes_at_least_50"],
                   "| Frist:", item["deadline_status"],
@@ -862,6 +938,8 @@ jobs:
               price_report.append({
                   "title": item.get("title"),
                   "url": item.get("url"),
+                  "final_url": item.get("final_url"),
+                  "archived": item.get("archived"),
                   "hauptpreis_euro": item.get("prize_value_euro"),
                   "gesamtwert_euro": item.get(
                       "total_prize_value_euro"
@@ -886,19 +964,20 @@ jobs:
               "korrekturen": price_report
           })
 
-          # Qualitätsbericht mit Versionsabdeckung
+          # Qualitätsbericht
           quality_report = []
 
           statistics = {
               "gesamt": 0,
-              "mit_parser_version_4_geprueft": 0,
-              "noch_nicht_mit_version_4_geprueft": 0,
+              "mit_parser_version_5_geprueft": 0,
+              "noch_nicht_mit_version_5_geprueft": 0,
               "alle_einzelpreise_ab_50": 0,
               "mindestens_ein_einzelpreis_unter_50": 0,
               "preis_unbekannt": 0,
               "frist_aktuell": 0,
               "abgelaufen": 0,
               "frist_unbekannt": 0,
+              "archiviert": 0,
               "regional_beschraenkt": 0,
               "ausserhalb_deutschland": 0,
               "teilnahmegebiet_unbestaetigt": 0,
@@ -919,30 +998,34 @@ jobs:
               )
 
               if current:
-                  statistics["mit_parser_version_4_geprueft"] += 1
+                  statistics["mit_parser_version_5_geprueft"] += 1
               else:
                   statistics[
-                      "noch_nicht_mit_version_4_geprueft"
+                      "noch_nicht_mit_version_5_geprueft"
                   ] += 1
 
-              # Alte Prüfergebnisse nicht als aktuelle Ergebnisse zählen.
-              if not current:
                   quality_report.append({
                       "title": item.get("title"),
                       "url": item.get("url"),
-                      "pruefstatus": "version_4_ausstehend",
+                      "pruefstatus": "version_5_ausstehend",
                       "bisherige_parser_version": item.get(
                           "parser_version"
                       )
                   })
                   continue
 
+              if item.get("archived"):
+                  statistics["archiviert"] += 1
+
               prizes = item.get("prize_items", [])
               price_status = item.get(
                   "total_prize_value_status"
               )
 
-              if not prizes or price_status != "vollstaendig_berechnet":
+              if (
+                  not prizes
+                  or price_status != "vollstaendig_berechnet"
+              ):
                   status = "preis_unbekannt"
                   statistics["preis_unbekannt"] += 1
 
@@ -988,7 +1071,8 @@ jobs:
               quality_report.append({
                   "title": item.get("title"),
                   "url": item.get("url"),
-                  "pruefstatus": "version_4_geprueft",
+                  "final_url": item.get("final_url"),
+                  "pruefstatus": "version_5_geprueft",
                   "status": status,
                   "preis_euro": item.get("prize_value_euro"),
                   "gesamtwert_euro": item.get(
@@ -998,6 +1082,7 @@ jobs:
                   "alle_einzelpreise_ab_50": item.get(
                       "all_individual_prizes_at_least_50"
                   ),
+                  "archiviert": item.get("archived"),
                   "deadline": item.get("deadline"),
                   "deadline_status": item.get("deadline_status"),
                   "teilnahmegebiet_status": area,
@@ -1042,11 +1127,13 @@ jobs:
               if not item:
                   continue
 
-              # Nur mit der aktuellen Version geprüfte Einträge.
               if item.get("parser_version") != PARSER_VERSION:
                   continue
 
               if item.get("detail_checked") is not True:
+                  continue
+
+              if item.get("archived") is True:
                   continue
 
               prizes = item.get("prize_items", [])
@@ -1068,9 +1155,6 @@ jobs:
               if item.get("deadline_status") != "aktuell":
                   continue
 
-              # Nicht bestätigt bedeutet ausdrücklich NICHT,
-              # dass bundesweite Teilnahme nachgewiesen ist.
-              # Dafür ist die separate manuelle Freigabe nötig.
               if item.get("teilnahmegebiet_status") != (
                   "nicht_bestaetigt"
               ):
@@ -1120,12 +1204,13 @@ jobs:
 
           print("Gesamtprüfung abgeschlossen.")
           print("Fundstellen:", len(entries))
-          print("Version 4 geprüft:", statistics[
-              "mit_parser_version_4_geprueft"
+          print("Version 5 geprüft:", statistics[
+              "mit_parser_version_5_geprueft"
           ])
-          print("Version 4 noch ausstehend:", statistics[
-              "noch_nicht_mit_version_4_geprueft"
+          print("Version 5 noch ausstehend:", statistics[
+              "noch_nicht_mit_version_5_geprueft"
           ])
+          print("Archivierte Einträge:", statistics["archiviert"])
           print("Veröffentlichte Gewinnspiele:", len(published))
           print("Statistik:", statistics)
           PY
@@ -1140,6 +1225,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "GewinnPilot: Prüfparser Version 4"
+            git commit -m "GewinnPilot: Prüfparser Version 5"
             git push
           fi
