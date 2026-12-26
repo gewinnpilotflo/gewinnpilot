@@ -13,6 +13,8 @@ BOILERPLATE_MARKERS = [
     "Beliebte Chancen",
     "TOP-Gewinnspiele",
     "Die besten Gewinnspiele des Tages",
+    "Ähnliche Gewinnspiele",
+    "Weitere Gewinnspiele",
 ]
 
 DATE_PATTERNS = [
@@ -36,6 +38,22 @@ WERBUNG_FREIWILLIG_PATTERNS = [
     r"ohne\s+(?:werbung|newsletter|abo|kosten)",
 ]
 
+ADVENT_PATTERNS = [
+    r"\badventskalender\b",
+    r"\btürchen\s*\d{1,2}\b",
+    r"\btuerchen\s*\d{1,2}\b",
+]
+
+
+def resolve_input_path(preferred: Path, fallback_names: list[str]) -> Path:
+    if preferred.exists():
+        return preferred
+    for name in fallback_names:
+        candidate = preferred.parent / name
+        if candidate.exists():
+            return candidate
+    return preferred
+
 
 def load_json_tolerant(path: Path) -> Any:
     raw = path.read_text(encoding="utf-8")
@@ -44,7 +62,6 @@ def load_json_tolerant(path: Path) -> Any:
     except json.JSONDecodeError:
         pass
 
-    # Falls am Ende abgeschnitten: bis zum letzten vollständigen Objekt "}," im Array kürzen
     array_match = re.search(r'"fundstellen"\s*:\s*\[', raw)
     if not array_match:
         raise ValueError(f"Konnte JSON in {path} nicht reparieren (kein 'fundstellen'-Array gefunden).")
@@ -135,7 +152,6 @@ def extract_prize_values(item: dict[str, Any], cleaned_text: str) -> tuple[float
     if max_single is None and total_val is not None:
         max_single = total_val
 
-    # Plausibilitätscheck für offensichtliche Parser-Ausreißer aus alten Läufen
     primary = item.get("primary_prize_value")
     if isinstance(primary, (int, float)) and primary > 0:
         title_lower = (item.get("title") or "").lower()
@@ -183,6 +199,18 @@ def process_items(
         deadline = extract_deadline(entry, cleaned_text)
         entry["deadline_parsed"] = deadline.isoformat() if deadline else None
         is_expired = bool(deadline and deadline < ref_date)
+
+        # Adventskalender nach dem 24.12. nur behalten, wenn Rest-/Zusatzverlosung genannt wird
+        is_advent = any(re.search(p, text_lower) for p in ADVENT_PATTERNS)
+        has_extra_draw = bool(re.search(r"(rest|zusatz|nach)-?verlosung", text_lower))
+        advent_expired = bool(
+            is_advent
+            and (ref_date.month, ref_date.day) > (12, 24)
+            and not has_extra_draw
+        )
+        if advent_expired:
+            is_expired = True
+
         entry["status_zeit"] = "beendet" if is_expired else ("laufend_oder_offen" if deadline else "unbekannt")
 
         werbung = infer_werbeeinwilligung(entry, text_lower)
@@ -194,7 +222,7 @@ def process_items(
 
         reasons: list[str] = []
         if is_expired:
-            reasons.append(f"beendet_vor_{ref_date.isoformat()}")
+            reasons.append("adventskalender_abgelaufen" if advent_expired and not deadline else f"beendet_vor_{ref_date.isoformat()}")
         if forbid_werbung and werbung == "pflicht":
             reasons.append("werbeeinwilligung_pflicht")
         if forbid_newsletter and re.search(r"\bnewsletter[- ]?pflicht\b", text_lower):
@@ -230,22 +258,25 @@ def process_items(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Bereinigt und filtert Fundstellen.json anhand von Quellen.json.")
-    parser.add_argument("--fundstellen", type=Path, default=Path("Fundstellen.json"))
-    parser.add_argument("--quellen", type=Path, default=Path("Quellen.json"))
-    parser.add_argument("--output", type=Path, default=Path("Fundstellen_bereinigt.json"))
-    parser.add_argument("--ref-date", type=str, default="2026-12-26")
+    parser = argparse.ArgumentParser(description="Bereinigt und filtert fundstellen.json anhand von Quellen.json.")
+    parser.add_argument("--fundstellen", type=Path, default=Path("fundstellen.json"))
+    parser.add_argument("--quellen", type=Path, default=Path("quellen.json"))
+    parser.add_argument("--output", type=Path, default=Path("fundstellen_bereinigt.json"))
+    parser.add_argument("--ref-date", type=str, default=None, help="ISO-Datum (Standard: heutiges Datum)")
     args = parser.parse_args()
 
-    ref_date = date.fromisoformat(args.ref_date)
-    quellen_data = json.loads(args.quellen.read_text(encoding="utf-8"))
+    ref_date = date.fromisoformat(args.ref_date) if args.ref_date else date.today()
+    quellen_path = resolve_input_path(args.quellen, ["Quellen.json"])
+    fundstellen_path = resolve_input_path(args.fundstellen, ["Fundstellen.json"])
+
+    quellen_data = json.loads(quellen_path.read_text(encoding="utf-8"))
     rules = quellen_data.get("suchregeln") or {}
     quellen_liste = quellen_data.get("quellen") or []
 
-    fundstellen_data = load_json_tolerant(args.fundstellen)
+    fundstellen_data = load_json_tolerant(fundstellen_path)
     raw_items = fundstellen_data.get("fundstellen") if isinstance(fundstellen_data, dict) else fundstellen_data
     if not isinstance(raw_items, list):
-        raise ValueError("Ungültiges Format in Fundstellen.json.")
+        raise ValueError(f"Ungültiges Format in {fundstellen_path}.")
 
     processed = process_items(raw_items, rules, ref_date)
 
