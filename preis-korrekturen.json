@@ -1,5 +1,6 @@
 {
-  "erstellt": "2026-12-26T08:53:41.041778+00:00",
+  "erstellt": "2026-12-26T08:59:49.416301+00:00",
+  "parser_version": 4,
   "hinweis": "Automatisch ausgelesen. Einzelpreise und Bedingungen manuell kontrollieren.",
   "korrekturen": [
     {
@@ -9,7 +10,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "20.000 € Bargeld gewinnen",
@@ -18,7 +20,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Samsung Galaxy S25 gewinnen",
@@ -27,7 +30,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Ferrero Adventskalender: BMW 330e xDrive Touring gewinnen",
@@ -36,7 +40,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "tesa Adventskalender: iPhone 18 Pro Max und Überraschungsboxen gewinnen",
@@ -45,7 +50,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Interliving Gewinnspiel: 10.000 Euro Einkaufsgutschein gewinnen",
@@ -54,7 +60,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Guinness Adventskalender: OLED-Fernseher und Guinness-Fanartikel gewinnen",
@@ -63,7 +70,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "ERGO Gewinnspiel 2026: 20 iPhone 18 Pro Max gewinnen",
@@ -72,7 +80,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Handyhase Adventskalender 2026: iPhone 18 Pro Max gewinnen",
@@ -81,7 +90,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Sonnenklar.TV Adventskalender: Indienreise und drei weitere Reisen gewinnen",
@@ -90,7 +100,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Lidl Weihnachtsgewinnspiel 2026: BMW X3 gewinnen",
@@ -99,7 +110,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Ferrero Gewinnspiel: VW T-Roc und Schokopakete gewinnen",
@@ -108,7 +120,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EWE Gewinnspiel: iPhone 18 Pro mit 256 GB gewinnen",
@@ -117,7 +130,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "congstar Wintergewinnspiel: Google Pixel 11 Pro und Technikgewinne",
@@ -126,7 +140,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "REWE Reisen Gewinnspiel: 1.000 Euro Reisegutschein gewinnen",
@@ -135,7 +150,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "BRISANT Adventskalender-Gewinnspiel: Überraschungspakete gewinnen",
@@ -144,7 +160,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Velomotion Weihnachtsverlosung: Santa Cruz Vala AL E-Bike gewinnen",
@@ -153,7 +170,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "HÖRZU Adventskalender 2026",
@@ -162,7 +180,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "GQ Adventskalender Türchen 17: Gardasee-Reise gewinnen",
@@ -171,7 +190,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "WDR 4 Gewinnspiel: 15 Geldgewinne im Wert von rund 50.000 Euro",
@@ -180,7 +200,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "famila Gewinnspiel: Rudergerät, iPhones und FIBO-Tickets gewinnen",
@@ -189,7 +210,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Constantin Entertainment Comedy Adventskalender: 75.000 Euro Geldgewinn gewinnen",
@@ -198,7 +220,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Deutschland macht Rente: 15-mal 10.000 Euro gewinnen",
@@ -207,7 +230,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "WetterOnline Wintergewinnspiel: Reise im Wert von 5.000 Euro gewinnen",
@@ -216,7 +240,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Melitta X-Mas-Gewinnspiel: Kaffeevollautomaten gewinnen",
@@ -225,7 +250,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "AUTO BILD Markencheck: zwei Neuwagen im Wert von fast 70.000 Euro gewinnen",
@@ -234,7 +260,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "BNN News-App Gewinnspiel: Apple iPhone duo gewinnen",
@@ -243,7 +270,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Bonita Adventsgewinnspiel: Einkaufsgutschein über 500 Euro gewinnen",
@@ -252,7 +280,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "CannaZen Adventskalender: PlayStation 5 mit GTA 6 und iPhone gewinnen",
@@ -261,7 +290,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "GaultMillau Adventskalender 2026: Reise und Gourmet-Dinner gewinnen",
@@ -270,7 +300,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Adventskalender vom BT Verlag: Espressomaschine gewinnen",
@@ -279,7 +310,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Penny verlost Eishockey-Tickets für die PENNY DEL",
@@ -288,7 +320,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Sport Conrad Gewinnspiel: Freeride-Reise nach Kanada für zwei",
@@ -297,7 +330,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "RENNSTEIG Adventskalender 2026: 4 Werkzeugpakete gewinnen",
@@ -306,7 +340,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen",
@@ -315,7 +350,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "MediMax Adventsgewinnspiel: 55-Zoll-QLED-Fernseher gewinnen",
@@ -324,7 +360,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EscapeGame München verlost iPhone 18 Pro Max und weitere Apple-Preise",
@@ -333,7 +370,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Lecker-Gewinnspiel: Wellness-Reise im Hotel Lindenwirt gewinnen",
@@ -342,7 +380,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Gigasport verlost Winterurlaub in Osttirol mit Skitourenfestival",
@@ -351,7 +390,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "TUI MAGIC LIFE Adventskalender: Clubreise und Merchandise-Pakete gewinnen",
@@ -360,7 +400,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Freikarten für die CMT 2027 bei Reisemobil International",
@@ -375,7 +416,8 @@
           "unit_value_euro": 31.0,
           "subtotal_euro": 155.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Sebamed Adventskalender 2026: 15 Wohlfühl-Pakete gewinnen",
@@ -395,7 +437,8 @@
           "unit_value_euro": 17.0,
           "subtotal_euro": 170.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "N-JOY Gewinnspiel: iPhone 17 oder Galaxy S26 Ultra gewinnen",
@@ -410,7 +453,8 @@
           "unit_value_euro": 1000.0,
           "subtotal_euro": 1000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Kaufhaus Stolz Gewinnspiel: iPhone 18 Pro und PS5 gewinnen",
@@ -419,7 +463,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "DBN Wintergewinnspiel: Aral-Tankgutscheine zu 500 Euro gewinnen",
@@ -434,7 +479,8 @@
           "unit_value_euro": 500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Frag Mutti Adventsgewinnspiel: Allesschneider MYtiny von GRAEF gewinnen",
@@ -449,7 +495,8 @@
           "unit_value_euro": 280.0,
           "subtotal_euro": 560.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Ameropa Adventskalender 2026: Hotelgutschein für Berlin gewinnen",
@@ -458,7 +505,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Schrot&Korn Weihnachtsrätsel: Hotelurlaub in den Dolomiten gewinnen",
@@ -483,7 +531,8 @@
           "unit_value_euro": 50.0,
           "subtotal_euro": 450.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Bergwelten verlost einen CamperDays-Reisegutschein im Wert von 300 Euro",
@@ -492,7 +541,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Beat Adventskalender 2026: Plattenspieler und Gear gewinnen",
@@ -602,7 +652,8 @@
           "unit_value_euro": 649.0,
           "subtotal_euro": 649.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "AUDIO+stereoplay Leserwahl 2027: Verstärker gewinnen",
@@ -682,7 +733,8 @@
           "unit_value_euro": 1500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Wohnmobil-Gewinnspiel bei Crabstone: Luxus-Wohnmobil gewinnen",
@@ -691,7 +743,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Sport Conrad Gewinnspiel: Salomon Skischuh mit Bootfitting gewinnen",
@@ -700,7 +753,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "GÜMA verlost einen fabrikneuen Dethleffs Wohnwagen",
@@ -715,7 +769,8 @@
           "unit_value_euro": 24877.0,
           "subtotal_euro": 24877.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Best Western Weihnachtsgewinnspiel: Hotelgutschein für zwei Personen gewinnen",
@@ -724,7 +779,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Auto Motor Sport Adventskalender 2026 mit täglichen Gewinnen",
@@ -733,7 +789,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Fender Gewinnspiel: American Professional Bundle mit E-Gitarre",
@@ -748,7 +805,8 @@
           "unit_value_euro": 2249.0,
           "subtotal_euro": 2249.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Lecker Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
@@ -763,7 +821,8 @@
           "unit_value_euro": 459.0,
           "subtotal_euro": 459.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "ADAC Reisen Adventskalender 2026: Mittelmeer-Kreuzfahrt und Reisegutscheine gewinnen",
@@ -778,7 +837,8 @@
           "unit_value_euro": 599.0,
           "subtotal_euro": 599.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MEDIMAX Adventsgewinnspiel 4. Advent: Lenovo Tablet gewinnen",
@@ -793,7 +853,8 @@
           "unit_value_euro": 429.0,
           "subtotal_euro": 429.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "wisotel Wintergewinnspiel: Aral-Tankgutscheine im Wert von 500 Euro gewinnen",
@@ -808,7 +869,8 @@
           "unit_value_euro": 500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "OP Online Adventskalender 2026/27 – 37 Türchen, 37 Gewinne",
@@ -817,7 +879,8 @@
       "gesamtwert_euro": null,
       "status": "menge_oder_preis_unbekannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "TestingBuddies Gaming-Adventskalender 2026: 31 Türchen mit Gaming-Preisen",
@@ -892,7 +955,8 @@
           "unit_value_euro": 60.0,
           "subtotal_euro": 120.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "HANSA-FLEX Gewinnspiel: 5 Media-Markt-Gutscheine zu je 200 Euro",
@@ -907,7 +971,8 @@
           "unit_value_euro": 200.0,
           "subtotal_euro": 1000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Antenne Brandenburg Adventskalender: Glöckchenspiel mit Kaffeevollautomat und 24 Gewinnen",
@@ -1002,7 +1067,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 100.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "SWR3 Gewinnspiel: Ungeliebtes Weihnachtsgeschenk gegen 1.000-Euro-LEGO-Paket tauschen",
@@ -1017,7 +1083,8 @@
           "unit_value_euro": 1000.0,
           "subtotal_euro": 20000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Ahoi-Schiff Adventskalender 2026: Kreuzfahrt für zwei gewinnen",
@@ -1026,7 +1093,8 @@
       "gesamtwert_euro": null,
       "status": "menge_oder_preis_unbekannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
@@ -1041,7 +1109,8 @@
           "unit_value_euro": 4.0,
           "subtotal_euro": 20.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Caravaning Gewinnspiel: Wohnmobil gewinnen",
@@ -1050,7 +1119,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "sôltē Studios verlost Hochzeitslocation im Wert von 6.930 Euro",
@@ -1065,7 +1135,8 @@
           "unit_value_euro": 6930.0,
           "subtotal_euro": 6930.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Scheck-in Center Adventskalender: 300-Euro-Einkaufsgutschein gewinnen",
@@ -1080,7 +1151,8 @@
           "unit_value_euro": 300.0,
           "subtotal_euro": 300.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "BikeX Adventskalender 2026: ABUS Bügelschloss und Fahrradpreise gewinnen",
@@ -1120,7 +1192,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 100.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "TV Movie Adventskalender 2026: täglich Technik-, Genuss- und Reisepreise gewinnen",
@@ -1135,7 +1208,8 @@
           "unit_value_euro": 83.0,
           "subtotal_euro": 332.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Who's Perfect Gewinnspiel: 1.000-Euro-Gutschein für Designermöbel gewinnen",
@@ -1150,7 +1224,8 @@
           "unit_value_euro": 1000.0,
           "subtotal_euro": 4000.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Astrowoche Gewinnspiel: 3 Übernachtungen im Wellnesshotel Lindenwirt",
@@ -1165,7 +1240,8 @@
           "unit_value_euro": 1360.0,
           "subtotal_euro": 1360.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "AW Magazin: Aufenthalt im Designer Motel glockna gewinnen",
@@ -1180,7 +1256,8 @@
           "unit_value_euro": 1500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Tesdorpf Gewinnspiel: Sammlerbox Château Les Carmes Haut-Brion gewinnen",
@@ -1195,7 +1272,8 @@
           "unit_value_euro": 4700.0,
           "subtotal_euro": 4700.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Crabstone Gewinnspiel: Tesla Model 3 Performance gewinnen",
@@ -1210,7 +1288,8 @@
           "unit_value_euro": 63490.0,
           "subtotal_euro": 63490.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Nordkurier verlost Mercedes-Benz CLA 200 Shooting Brake",
@@ -1225,7 +1304,8 @@
           "unit_value_euro": 54000.0,
           "subtotal_euro": 54000.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "COMPUTER BILD Adventskalender: Smart Ring gewinnen",
@@ -1240,7 +1320,8 @@
           "unit_value_euro": 349.0,
           "subtotal_euro": 349.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Hiphop.de Awards Voting: PlayStation 5 mit GTA VI gewinnen",
@@ -1255,7 +1336,8 @@
           "unit_value_euro": 680.0,
           "subtotal_euro": 680.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos Elektroauto fahren",
@@ -1270,7 +1352,8 @@
           "unit_value_euro": 2400.0,
           "subtotal_euro": 2400.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "GQ Magazin Adventskalender 2026: täglich hochwertige Preise gewinnen",
@@ -1300,7 +1383,8 @@
           "unit_value_euro": 360.0,
           "subtotal_euro": 1080.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "SWR Ticketgewinnspiel: Benjamin von Stuckrad-Barre liest „Udo Fröhliche“",
@@ -1315,7 +1399,8 @@
           "unit_value_euro": 90.0,
           "subtotal_euro": 810.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "FAZEmag Adventskalender 2026: DJ-Set und Festival-Tickets gewinnen",
@@ -1324,7 +1409,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": false,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": 3
     },
     {
       "title": "Vogue Adventskalender 2026: Türchen öffnen und Gewinne entdecken",
@@ -1344,7 +1430,8 @@
           "unit_value_euro": 480.0,
           "subtotal_euro": 960.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Thüringer Allgemeine Adventskalender: VIP-Pakete gewinnen",
@@ -1353,7 +1440,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": false,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": 3
     },
     {
       "title": "LandIDEE-Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
@@ -1373,7 +1461,8 @@
           "unit_value_euro": 15.0,
           "subtotal_euro": 15.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Kraut und Rüben Adventskalender 2026 mit Gartenpreisen gewinnen",
@@ -1382,7 +1471,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": false,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": 3
     },
     {
       "title": "Spieletester.de verlost das JBL Quantum 250 Gaming-Headset",
@@ -1397,7 +1487,8 @@
           "unit_value_euro": 55.0,
           "subtotal_euro": 55.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Astrowoche Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
@@ -1412,7 +1503,8 @@
           "unit_value_euro": 559.98,
           "subtotal_euro": 559.98
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "Bayern Digital Radio verlost 111 DAB+-Radios",
@@ -1427,7 +1519,8 @@
           "unit_value_euro": 99.0,
           "subtotal_euro": 10989.0
         }
-      ]
+      ],
+      "parser_version": 3
     },
     {
       "title": "EP Gewinnspiel: JURA A8 Kaffeevollautomat gewinnen",
@@ -1436,187 +1529,459 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": false,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": 3
     },
     {
       "title": "Sweet Stories Adventskalender Gewinnspiel: iPhone und Kaugummiautomaten gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/63957-sweet-stories-adventskalender-gewinnspiel-iphone-und-kaugummiautomaten-gewinnen",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [],
+      "parser_version": 4
     },
     {
       "title": "Auto Motor Sport Leserwahl BEST CARS 2027: Drei Elektroautos gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/64001-auto-motor-sport-leserwahl-best-cars-2027-drei-elektroautos-gewinnen",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [],
+      "parser_version": 4
     },
     {
       "title": "Biowein Lenhart Adventskalender: 12 Flaschen Bio-Wein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70019-biowein-lenhart-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [],
+      "parser_version": 4
     },
     {
       "title": "H@LL9000 Adventskalender 2026: Brettspiele gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71651-h-ll9000-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 50000.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50000.0,
+          "subtotal_euro": 50000.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 600.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20000.0,
+          "subtotal_euro": 20000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 959.0,
+          "subtotal_euro": 959.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Personalshop Gewinnspiel: Rodel-WM-Reise für zwei Personen gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72321-personalshop-gewinnspiel-rodel-wm-reise-fur-zwei-personen-gewinnen",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 1960.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1960.0,
+          "subtotal_euro": 1960.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 500.0,
+          "subtotal_euro": 500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 300.0,
+          "subtotal_euro": 300.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Rot-Weiss Essen Adventskalender: Spirituosen-Paket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69885-rot-weiss-essen-adventskalender",
-      "hauptpreis_euro": 50.0,
+      "hauptpreis_euro": 50000.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50000.0,
+          "subtotal_euro": 50000.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 600.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20000.0,
+          "subtotal_euro": 20000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 959.0,
+          "subtotal_euro": 959.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "AIDA Adventskalender 2026: Reisegutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71124-aida-cruises-adventskalender",
       "hauptpreis_euro": 1000.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 37000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 34,
+          "unit_value_euro": 1000.0,
+          "subtotal_euro": 34000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 3000.0,
+          "subtotal_euro": 3000.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "SalzburgerLand Via-Culinaria-Gewinnspiel: Gourmetmenüs und Wellness gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71979-salzburgerland-via-culinaria-gewinnspiel-gourmetmenus-und-wellness-gewinnen",
-      "hauptpreis_euro": 50.0,
+      "hauptpreis_euro": 80.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 2,
+          "unit_value_euro": 80.0,
+          "subtotal_euro": 160.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 150.0,
+          "subtotal_euro": 150.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 100.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 240.0,
+          "subtotal_euro": 240.0
+        },
+        {
+          "quantity": 5,
+          "unit_value_euro": 50.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 60.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 206.0,
+          "subtotal_euro": 618.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 60.0,
+          "subtotal_euro": 60.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Beyond Pixels verlost großes Yu-Gi-Oh!-Paket im Weihnachtsgewinnspiel",
       "url": "https://www.12gewinn.de/gewinnspiel/72476-beyond-pixels-verlost-grosses-yu-gi-oh-paket-im-weihnachtsgewinnspiel",
       "hauptpreis_euro": 95.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 95.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 95.0,
+          "subtotal_euro": 95.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "TV Movie verlost Aufenthalt im Europa-Park für 4 Personen",
       "url": "https://www.12gewinn.de/gewinnspiel/72847-tv-movie-verlost-aufenthalt-im-europa-park-fur-4-personen",
       "hauptpreis_euro": 1650.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 1650.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1650.0,
+          "subtotal_euro": 1650.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Spielbanken Bayern Adventskalender 2026: GoPro-Zubehör und Dinner gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69795-spielbanken-bayern-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 50000.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50000.0,
+          "subtotal_euro": 50000.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 600.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20000.0,
+          "subtotal_euro": 20000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 959.0,
+          "subtotal_euro": 959.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Weinviertel verlost 10 Ticket-Paare für die Ferien-Messe Wien",
       "url": "https://www.12gewinn.de/gewinnspiel/72702-weinviertel-verlost-10-ticket-paare-fur-die-ferien-messe-wien",
       "hauptpreis_euro": 24.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 240.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [
+        {
+          "quantity": 10,
+          "unit_value_euro": 24.0,
+          "subtotal_euro": 240.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Bosch-Gewinnspiel Live & Blau: Schlaghammer und Akku-Werkzeuge gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72354-bosch-gewinnspiel-live-blau-schlaghammer-und-akku-werkzeuge-gewinnen",
       "hauptpreis_euro": 700.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 980.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 700.0,
+          "subtotal_euro": 700.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 200.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 80.0,
+          "subtotal_euro": 80.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Astrowoche Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72511-astrowoche-gewinnspiel-vier-medisana-warme-wohlfuhlpakete-gewinnen",
       "hauptpreis_euro": 64.9,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 259.6,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 4,
+          "unit_value_euro": 64.9,
+          "subtotal_euro": 259.6
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Finkbeiner Gewinnspiel: Kofferraumladung Dietenbronner Mineralwasser gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/72926-finkbeiner-gewinnspiel-kofferraumladung-dietenbronner-mineralwasser-gewinnen",
       "hauptpreis_euro": 100.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 300.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 3,
+          "unit_value_euro": 100.0,
+          "subtotal_euro": 300.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Weilimdorfer Reisebüro Gewinnspiel: Ägyptenreise und Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71729-weilimdorfer-reiseburo-gewinnspiel-agyptenreise-und-reisegutschein-gewinnen",
-      "hauptpreis_euro": 250.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "hauptpreis_euro": 1500.0,
+      "gesamtwert_euro": 1750.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 1500.0,
+          "subtotal_euro": 1500.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "VR-Bank Ellwangen Adventskalender: iPad Air gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71636-vr-bank-ellwangen-adventskalender-ipad-air-gewinnen",
       "hauptpreis_euro": 699.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 699.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 699.0,
+          "subtotal_euro": 699.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "Wiha-Gewinnspiel: wöchentlich Werkzeug-Sets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71357-wiha-gewinnspiel-wochentlich-werkzeug-sets-gewinnen",
       "hauptpreis_euro": 250.0,
-      "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gesamtwert_euro": 1000.0,
+      "status": "vollstaendig_berechnet",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 250.0,
+          "subtotal_euro": 250.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "SpieleVZ.de Adventskalender 2026 – täglich Gaming-Gewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/70360-spielevz-de-adventskalender",
-      "hauptpreis_euro": null,
+      "hauptpreis_euro": 50000.0,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "unvollstaendig_oder_mehrdeutig",
+      "alle_einzelpreise_ab_50": true,
+      "gewinnpositionen": [
+        {
+          "quantity": 1,
+          "unit_value_euro": 50000.0,
+          "subtotal_euro": 50000.0
+        },
+        {
+          "quantity": 3,
+          "unit_value_euro": 200.0,
+          "subtotal_euro": 600.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 20000.0,
+          "subtotal_euro": 20000.0
+        },
+        {
+          "quantity": 1,
+          "unit_value_euro": 959.0,
+          "subtotal_euro": 959.0
+        }
+      ],
+      "parser_version": 4
     },
     {
       "title": "seriesly AWESOME Adventskalender: Comic-Sets, Funko-Pops und Spielzeugpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/69112-seriesly-awesome-adventskalender",
       "hauptpreis_euro": null,
       "gesamtwert_euro": null,
-      "status": null,
-      "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "status": "keine_preise_erkannt",
+      "alle_einzelpreise_ab_50": false,
+      "gewinnpositionen": [],
+      "parser_version": 4
     },
     {
       "title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen",
@@ -1625,7 +1990,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "AIDA Gewinnspiel: VIP-Tickets für die Handball-WM 2027",
@@ -1634,7 +2000,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Home Company Gewinnspiel: Städtereise nach Sevilla und Möbelgutscheine gewinnen",
@@ -1643,7 +2010,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Paulaner verlost signierten Bortoleto-Helm mit Kunstdruck",
@@ -1652,7 +2020,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "TOUR-Leserumfrage-Gewinnspiel: Mountainbike und Rad gewinnen",
@@ -1661,7 +2030,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "TUI BLUE Gewinnspiel: 7 Nächte Sardinien All Inclusive für zwei gewinnen",
@@ -1670,7 +2040,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Lecker Gewinnspiel: Molinari Kaffee-Sets mit Tchibo Zubehör gewinnen",
@@ -1679,7 +2050,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Bergsteiger Wintergewinnspiel 2026: Skiurlaub für zwei gewinnen",
@@ -1688,7 +2060,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Sagasser Weihnachtsgewinnspiel: Gasgrill, PS5 und Gutscheine gewinnen",
@@ -1697,7 +2070,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "TAG24 Gewinnspiel: Veganes 4-Gänge-Menü für zwei im HECK-ART Chemnitz",
@@ -1706,7 +2080,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Tour verlost 5 x 2 Tageskarten für die CMT Stuttgart",
@@ -1715,7 +2090,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "bienen&natur Adventskalender 2026: Gartengeräte-Set und mehr gewinnen",
@@ -1724,7 +2100,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Dein Franz Kurzurlaub Gewinnspiel",
@@ -1733,7 +2110,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "SplashGames Weihnachtsgewinnspiel: LEGO Strandhaus und Disney-Preise gewinnen",
@@ -1742,7 +2120,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "REWE Gewinnspiel: VIP-Tickets für Preußen Münster gewinnen",
@@ -1751,7 +2130,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "famila Gewinnspiel: zehn Marathon-Startplätze für Hamburg gewinnen",
@@ -1760,7 +2140,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "NN.de Gewinnspiel: Tageskarten für die Franken-Therme",
@@ -1769,7 +2150,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Billabong verlost 500 € Gutschein für Adventure Division",
@@ -1778,7 +2160,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Land und Forst Gewinnspiel: JCB Teleskoplader jetzt gewinnen",
@@ -1787,7 +2170,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "LizzyNet Adventskalender 2026: Bücherkiste und täglich Preise gewinnen",
@@ -1796,7 +2180,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "BMW M Special 2026: BMW M Modell für sechs Monate gewinnen",
@@ -1805,7 +2190,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EWE hallo nachbar: iPhone 17 beim Kreuzworträtsel-Gewinnspiel gewinnen",
@@ -1814,7 +2200,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: Nintendo Switch 2 mit Zelda gewinnen",
@@ -1823,7 +2210,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Lindt Gewinnspiel: Europa-Park Familienreise für 4 Personen gewinnen",
@@ -1832,7 +2220,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Wärmewende Burgenland verlost Wärmepumpe im Wert von 20.000 Euro",
@@ -1841,7 +2230,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "AIDA Adventskalender 2026: 34 Reisegutscheine zu 1.000 Euro gewinnen",
@@ -1850,7 +2240,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
@@ -1859,7 +2250,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Bild der Wissenschaft Neujahrsrätsel: Erlebnisgutschein und Musical-Tickets gewinnen",
@@ -1868,7 +2260,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
@@ -1877,7 +2270,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Buchszene Adventskalender 2026: 450 Gewinne hinter 24 Türchen",
@@ -1886,7 +2280,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Penninger Gewinnspiel: Wellnesswochenende und Genießer-Preise gewinnen",
@@ -1895,7 +2290,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Fischer Sports Gewinnspiel: Ski-Paket und Zillertal-Skiurlaub",
@@ -1904,7 +2300,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Geocaching Magazin Adventskalender 2026: Reise gewinnen",
@@ -1913,7 +2310,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "ingame Adventskalender 2026: täglich Gaming-Preise gewinnen",
@@ -1922,7 +2320,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "aunts & uncles Weihnachtsgewinnspiel: 100-Euro-Gutschein gewinnen",
@@ -1931,7 +2330,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Grazia Magazin verlost 2 PERLWEISS Sets mit 50-Euro-dm-Gutschein",
@@ -1940,7 +2340,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
@@ -1949,7 +2350,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Finkbeiner Dezember-Gewinnspiel: Warengutscheine für den Getränkeeinkauf gewinnen",
@@ -1958,7 +2360,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Vebego Adventskalender 2026: Erlebnisgutscheine gewinnen",
@@ -1967,7 +2370,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "AIDA Gewinnspiel: 5.000-Euro-Reisegutschein für die Karibik gewinnen",
@@ -1976,7 +2380,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Andechser Natur Gewinnspiel: 15 Genusspakete gewinnen",
@@ -1985,7 +2390,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
@@ -1994,7 +2400,8 @@
       "gesamtwert_euro": null,
       "status": null,
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Leipzig Gewinnspiel: Reise mit Weinwanderung gewinnen",
@@ -2019,7 +2426,8 @@
           "unit_value_euro": 68.0,
           "subtotal_euro": 68.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Stilpalast Adventskalender 2026: täglich gewinnen, Reise zum Auftakt",
@@ -2028,7 +2436,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
@@ -2053,7 +2462,8 @@
           "unit_value_euro": 670.0,
           "subtotal_euro": 6700.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gameswelt verlost eine GeForce RTX 5080 im Fortnite-Design",
@@ -2068,7 +2478,8 @@
           "unit_value_euro": 1500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MeteoNews Adventskalender-Gewinnspiel: Reisegutschein gewinnen",
@@ -2077,7 +2488,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Adventskalender 2026: Bei der Frankfurter Rundschau die Atari 2600+ Pac-Man Edition gewinnen",
@@ -2092,7 +2504,8 @@
           "unit_value_euro": 150.0,
           "subtotal_euro": 150.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos E-Auto fahren",
@@ -2107,7 +2520,8 @@
           "unit_value_euro": 2000.0,
           "subtotal_euro": 2000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Cosmopolitan verlost Nintendo Switch 2 mit Zelda Ocarina of Time",
@@ -2122,7 +2536,8 @@
           "unit_value_euro": 559.98,
           "subtotal_euro": 559.98
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "YogaWorld Adventskalender 2026: Los-Pakete für Traumhausverlosung gewinnen",
@@ -2131,7 +2546,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "ARMBANDUHREN-Gewinnspiel: Viribus Unitis Triest Armbanduhr gewinnen",
@@ -2146,7 +2562,8 @@
           "unit_value_euro": 2049.0,
           "subtotal_euro": 2049.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gesund ist bunt Gewinnspiel: Tropical-Islands-Reise gewinnen",
@@ -2155,7 +2572,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "SOKRATIV Gewinnspiel: Costa-Rica-Reise für zwei Personen zu JUMANJI: OPEN WORLD",
@@ -2185,7 +2603,8 @@
           "unit_value_euro": 26.0,
           "subtotal_euro": 1430.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Express-Gewinnspiel: 10 × 2 Tickets für China Lights im Kölner Zoo",
@@ -2200,7 +2619,8 @@
           "unit_value_euro": 50.0,
           "subtotal_euro": 500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Urlaub Tipps Gewinnspiel: Wellnessurlaub im Haslinger Hof gewinnen",
@@ -2209,7 +2629,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Müller verlost eine Reise für bis zu 4 Personen nach Disneyland Paris",
@@ -2218,7 +2639,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Homeplaza Gewinnspiel: Apple iPhone 18 Pro gewinnen",
@@ -2233,7 +2655,8 @@
           "unit_value_euro": 1449.0,
           "subtotal_euro": 1449.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Queer Gewinnspiel: Jumanji-Freikarten und Fanpakete gewinnen",
@@ -2242,7 +2665,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Duracell Gewinnspiel: Fußballtrikots von Real Madrid und FC Barcelona gewinnen",
@@ -2262,7 +2686,8 @@
           "unit_value_euro": 124.99,
           "subtotal_euro": 3124.75
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Beyondpixels verlost ein Tray mit 24 Dosen Radlberger",
@@ -2271,7 +2696,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Speedlink CONUX Gaming-Headset bei NextGenGamersNet gewinnen",
@@ -2286,7 +2712,8 @@
           "unit_value_euro": 25.0,
           "subtotal_euro": 25.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Hallo München Gewinnspiel: Tickets für König der Löwen und Mamma Mia!",
@@ -2306,7 +2733,8 @@
           "unit_value_euro": 110.0,
           "subtotal_euro": 220.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MySelf verlost 5 Pukka Wohlfühl-Sets mit Bio-Tee und Matcha",
@@ -2321,7 +2749,8 @@
           "unit_value_euro": 60.0,
           "subtotal_euro": 300.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Autozeitung Gewinnspiel: vier medisana Wärme-Wohlfühlpakete gewinnen",
@@ -2336,7 +2765,8 @@
           "unit_value_euro": 64.9,
           "subtotal_euro": 259.6
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "EMP-Gewinnspiel: 2×2 Tickets für Rock im Park 2027",
@@ -2351,7 +2781,8 @@
           "unit_value_euro": 762.0,
           "subtotal_euro": 1524.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Rossmann Gewinnspiel: Wellnessurlaub in Bad Füssing gewinnen",
@@ -2366,7 +2797,8 @@
           "unit_value_euro": 1500.0,
           "subtotal_euro": 1500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: dm-Gutscheine und PERLWEISS-Pakete gewinnen",
@@ -2381,7 +2813,8 @@
           "unit_value_euro": 50.0,
           "subtotal_euro": 250.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Entertainment-Base verlost 2 DVDs von WASTEMAN",
@@ -2390,7 +2823,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EatSmarter verlost 13 Weinpakete mit deutschen Weinen",
@@ -2405,7 +2839,8 @@
           "unit_value_euro": 60.0,
           "subtotal_euro": 780.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Spieletester.de Gewinnspiel: Turtle Beach MC7 Gaming-Maus gewinnen",
@@ -2420,7 +2855,8 @@
           "unit_value_euro": 160.0,
           "subtotal_euro": 160.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Hardwareluxx XXL-Adventskalender 2026: täglich Hardware gewinnen",
@@ -2429,7 +2865,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Faber-Castell Malwettbewerb: Künstlerpaket, Familienurlaub und mehr gewinnen",
@@ -2459,7 +2896,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 300.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Wellnessfinder verlost Wellnessurlaub im Hotel Fürstenhof",
@@ -2474,7 +2912,8 @@
           "unit_value_euro": 450.0,
           "subtotal_euro": 450.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Auto Motor Sport verlost zweiwöchige Wohnmobilreise mit Frankia",
@@ -2489,7 +2928,8 @@
           "unit_value_euro": 3000.0,
           "subtotal_euro": 3000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "TV Movie verlost Hotelurlaub im Bayerischen Wald",
@@ -2504,7 +2944,8 @@
           "unit_value_euro": 1360.0,
           "subtotal_euro": 1360.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen",
@@ -2519,7 +2960,8 @@
           "unit_value_euro": 180.0,
           "subtotal_euro": 180.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: zwei Schweppes Genusspakete gewinnen",
@@ -2534,7 +2976,8 @@
           "unit_value_euro": 140.0,
           "subtotal_euro": 840.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Hapag-Lloyd Cruises Gewinnspiel: 5.000-Euro-Reisegutschein für eine Kreuzfahrt gewinnen",
@@ -2549,7 +2992,8 @@
           "unit_value_euro": 5000.0,
           "subtotal_euro": 5000.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Autozeitung Gewinnspiel: Donkey Kong Bananza und Pro Controller gewinnen",
@@ -2564,7 +3008,8 @@
           "unit_value_euro": 159.98,
           "subtotal_euro": 319.96
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "The Watchmaker Neujahrsgewinnspiel: Sicura-Taucheruhr gewinnen",
@@ -2579,7 +3024,8 @@
           "unit_value_euro": 1450.0,
           "subtotal_euro": 1450.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Crabstone Gewinnspiel: VW Golf R-Line gewinnen",
@@ -2588,7 +3034,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "radio3 verlost die CD „Winter Tales“ vom RIAS Kammerchor",
@@ -2603,7 +3050,8 @@
           "unit_value_euro": 24.0,
           "subtotal_euro": 24.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
@@ -2643,7 +3091,8 @@
           "unit_value_euro": 125.0,
           "subtotal_euro": 1125.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MySelf: HONOR Watch 6 Pro Smartwatch gewinnen",
@@ -2658,7 +3107,8 @@
           "unit_value_euro": 250.0,
           "subtotal_euro": 250.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Essen & Trinken Gewinnspiel: Weinpaket vom Winzerverein Hagnau",
@@ -2673,7 +3123,8 @@
           "unit_value_euro": 49.0,
           "subtotal_euro": 147.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
@@ -2688,7 +3139,8 @@
           "unit_value_euro": 40.0,
           "subtotal_euro": 80.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Daily Media Adventskalender 2026: Videospiele und Brettspiele gewinnen",
@@ -2708,7 +3160,8 @@
           "unit_value_euro": 49.99,
           "subtotal_euro": 49.99
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "ADAC verlost Tickets für den Hallen-Trial Ingolstadt 2027",
@@ -2723,7 +3176,8 @@
           "unit_value_euro": 42.85,
           "subtotal_euro": 214.25
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "AGRAVIS Adventskalender 2026: Gasgrill, Hochdruckreiniger und Tickets gewinnen",
@@ -2732,7 +3186,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Nordseekrimiwelt Adventskalender-Gewinnspiel: Übernachtung in Emden gewinnen",
@@ -2752,7 +3207,8 @@
           "unit_value_euro": 25.0,
           "subtotal_euro": 25.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Krone verlost Tickets für das Galakonzert zum Neujahr im Musikverein",
@@ -2772,7 +3228,8 @@
           "unit_value_euro": 128.0,
           "subtotal_euro": 768.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
@@ -2787,7 +3244,8 @@
           "unit_value_euro": 738.98,
           "subtotal_euro": 2216.94
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Audi Gewinnspiel: Ski-WM Erlebnisreise nach Crans-Montana gewinnen",
@@ -2796,7 +3254,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "PISA Adventskalender 2026: täglich Gewinne mit Games, Spielsachen und Filmpaketen",
@@ -2891,7 +3350,8 @@
           "unit_value_euro": 17.99,
           "subtotal_euro": 53.97
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Turismo de Canarias: kanarische Geschenkkörbe gewinnen",
@@ -2911,7 +3371,8 @@
           "unit_value_euro": 45.0,
           "subtotal_euro": 3375.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gewinnspiel bei Beyondpixels: Cozyla Calendar Plus 2 Familienkalender",
@@ -2926,7 +3387,8 @@
           "unit_value_euro": 420.0,
           "subtotal_euro": 420.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "SCM Verlagsgruppe Bestseller-Verlosung: monatlich ein Buch gewinnen",
@@ -2941,7 +3403,8 @@
           "unit_value_euro": 20.0,
           "subtotal_euro": 20.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Thule Aeroe Gewinnspiel: Fahrradträger und Kinderfahrradanhänger gewinnen",
@@ -2966,7 +3429,8 @@
           "unit_value_euro": 970.0,
           "subtotal_euro": 970.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Crabstone Gewinnspiel – Makita-Werkzeugpaket gewinnen",
@@ -2975,7 +3439,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Wochenspiegel verlost: Gewinnen Sie 2 × 2 Tickets für die Show „Beat it!\"",
@@ -2984,7 +3449,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "RADFAHREN-Leserumfrage 2026: Fahrräder und weitere Gewinne gewinnen",
@@ -3004,7 +3470,8 @@
           "unit_value_euro": 11600.0,
           "subtotal_euro": 11600.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Argon Weihnachts-Gewinnspiel: signierte Hörbuch-CDs gewinnen",
@@ -3019,7 +3486,8 @@
           "unit_value_euro": 25.0,
           "subtotal_euro": 50.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "The Newchurch Summit Gewinnspiel: Wochenende für zwei gewinnen",
@@ -3028,7 +3496,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Hitchecker verlost zweimal das Notizbuch „Mein Filmplaner“",
@@ -3037,7 +3506,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "MEINE LIEBLINGE verlost Familienurlaub im Familotel",
@@ -3046,7 +3516,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "ETO-Gewinnspiel: Balkonkraftwerk gewinnen",
@@ -3061,7 +3532,8 @@
           "unit_value_euro": 499.0,
           "subtotal_euro": 499.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Re:think München Adventskalender 2026 – Fairphone Smartphone gewinnen",
@@ -3091,7 +3563,8 @@
           "unit_value_euro": 30.0,
           "subtotal_euro": 90.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Staatsschauspiel Dresden Adventskalender: Theaterkarten und Theatercard gewinnen",
@@ -3100,7 +3573,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EatSmarter Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
@@ -3120,7 +3594,8 @@
           "unit_value_euro": 45.0,
           "subtotal_euro": 135.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Blick Adventskalender: täglich Gewinne, Hauptpreis Tickets fürs Rennwochenende",
@@ -3145,7 +3620,8 @@
           "unit_value_euro": 2044.0,
           "subtotal_euro": 2044.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gameswelt Most Wanted 2027: Kopfhörer, RC-Car und Figuren gewinnen",
@@ -3170,7 +3646,8 @@
           "unit_value_euro": 15.0,
           "subtotal_euro": 75.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "MySelf Gewinnspiel: KitchenAid Küchenmaschine gewinnen",
@@ -3185,7 +3662,8 @@
           "unit_value_euro": 459.0,
           "subtotal_euro": 459.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Literaturcafe Gewinnspiel: Eurotrash-Buchpakete mit Kinokarten",
@@ -3200,7 +3678,8 @@
           "unit_value_euro": 38.0,
           "subtotal_euro": 114.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "CAVALLO Adventskalender 2026: Heubedampfer, Decken und Reitartikel gewinnen",
@@ -3325,7 +3804,8 @@
           "unit_value_euro": 109.0,
           "subtotal_euro": 109.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Medical Beauty for Cosmetics Gewinnspiel: 2 Wertgutscheine zu je 100 EUR gewinnen",
@@ -3340,7 +3820,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 200.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Tante Fanny Adventskalender: Kontaktgrill, Raclette und WellCard gewinnen",
@@ -3349,7 +3830,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "EatSmarter verlost 5 Ahornsirup-Genusspakete im Wert von 850 Euro",
@@ -3364,7 +3846,8 @@
           "unit_value_euro": 170.0,
           "subtotal_euro": 340.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Messe Gewinnspielseite",
@@ -3373,7 +3856,8 @@
       "gesamtwert_euro": null,
       "status": "kein_preisabschnitt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Gutschein",
@@ -3388,7 +3872,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 100.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Notebook",
@@ -3408,7 +3893,8 @@
           "unit_value_euro": 110.0,
           "subtotal_euro": 330.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "FUNKE FUN Gewinnspiel: Nikon Z5IIC Kamera-Kit gewinnen",
@@ -3423,7 +3909,8 @@
           "unit_value_euro": 1978.0,
           "subtotal_euro": 1978.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gewinnspiel",
@@ -3438,7 +3925,8 @@
           "unit_value_euro": 560.0,
           "subtotal_euro": 560.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Adventskalender",
@@ -3468,7 +3956,8 @@
           "unit_value_euro": 3500.0,
           "subtotal_euro": 3500.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gewinnspiel",
@@ -3488,7 +3977,8 @@
           "unit_value_euro": 102.0,
           "subtotal_euro": 408.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Gutschein",
@@ -3503,7 +3993,8 @@
           "unit_value_euro": 100.0,
           "subtotal_euro": 100.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Kurier Gewinnspiel: Luxusurlaub in den Alpen gewinnen",
@@ -3512,7 +4003,8 @@
       "gesamtwert_euro": null,
       "status": "keine_preise_erkannt",
       "alle_einzelpreise_ab_50": null,
-      "gewinnpositionen": []
+      "gewinnpositionen": [],
+      "parser_version": null
     },
     {
       "title": "Mountainbike",
@@ -3537,7 +4029,8 @@
           "unit_value_euro": 69.9,
           "subtotal_euro": 6990.0
         }
-      ]
+      ],
+      "parser_version": null
     },
     {
       "title": "Auto · Smartphone",
@@ -3627,7 +4120,8 @@
           "unit_value_euro": 300.0,
           "subtotal_euro": 300.0
         }
-      ]
+      ],
+      "parser_version": null
     }
   ]
 }
