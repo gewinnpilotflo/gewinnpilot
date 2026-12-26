@@ -1,0 +1,165 @@
+
+name: GewinnPilot - Preisprüfung
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 */8 * * *"
+  push:
+    paths:
+      - "fundstellen.json"
+      - ".github/workflows/preis-korrektur.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v4
+
+      - name: Gewinnwerte neu auslesen
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          source = Path("fundstellen.json")
+          target = Path("preis-korrekturen.json")
+
+          data = json.loads(source.read_text(encoding="utf-8"))
+
+          if isinstance(data, list):
+              entries = data
+          elif isinstance(data, dict):
+              entries = next(
+                  (data[k] for k in ("fundstellen", "entries")
+                   if isinstance(data.get(k), list)),
+                  []
+              )
+          else:
+              entries = []
+
+          def euro_number(raw):
+              raw = raw.strip().replace(" ", "")
+              if "," in raw:
+                  raw = raw.replace(".", "").replace(",", ".")
+              else:
+                  raw = raw.replace(".", "")
+              return float(raw)
+
+          pattern = re.compile(
+              r"(?P<count>\d+)\s*x\s*"
+              r"(?P<description>.*?)"
+              r"(?:geschätzten Wert|geschätztem Wert|Wert von|im Wert von)"
+              r"\s*(?P<amount>\d[\d.,]*)\s*€",
+              re.IGNORECASE | re.DOTALL
+          )
+
+          corrections = []
+
+          for item in entries:
+              if not isinstance(item, dict):
+                  continue
+
+              text = str(item.get("detail_text", ""))
+              start = re.search(
+                  r"Das können Sie gewinnen",
+                  text,
+                  re.IGNORECASE
+              )
+
+              if not start:
+                  continue
+
+              section = text[start.end():]
+              end = re.search(
+                  r"Wichtig vor der Teilnahme|Teilnahmebedingungen",
+                  section,
+                  re.IGNORECASE
+              )
+
+              if end:
+                  section = section[:end.start()]
+
+              prizes = []
+
+              for match in pattern.finditer(section):
+                  try:
+                      count = int(match.group("count"))
+                      value = euro_number(match.group("amount"))
+                  except (ValueError, TypeError):
+                      continue
+
+                  if count < 1 or value <= 0:
+                      continue
+
+                  prizes.append({
+                      "anzahl": count,
+                      "beschreibung": " ".join(
+                          match.group("description").split()
+                      )[:250],
+                      "einzelwert_euro": value,
+                      "gesamtwert_euro": count * value
+                  })
+
+              if not prizes:
+                  continue
+
+              corrections.append({
+                  "title": item.get("title", ""),
+                  "url": item.get("url", ""),
+                  "alter_hauptpreis_euro": item.get("prize_value_euro"),
+                  "neuer_hauptpreis_euro": prizes[0]["einzelwert_euro"],
+                  "neuer_gesamtwert_euro": sum(
+                      p["gesamtwert_euro"] for p in prizes
+                  ),
+                  "gewinnpositionen": prizes,
+                  "status": "automatisch_ausgelesen_manuell_pruefen"
+              })
+
+          output = {
+              "erstellt": datetime.now(timezone.utc).isoformat(),
+              "hinweis": (
+                  "Automatische Preisauslesung. "
+                  "Vor Veröffentlichung manuell kontrollieren."
+              ),
+              "anzahl_korrigierbarer_eintraege": len(corrections),
+              "korrekturen": corrections
+          }
+
+          target.write_text(
+              json.dumps(output, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+
+          print("Preisprüfung abgeschlossen.")
+          print("Einträge mit erkannten Gewinnpositionen:", len(corrections))
+
+          for entry in corrections:
+              print(
+                  entry["title"],
+                  "| Hauptpreis:",
+                  entry["neuer_hauptpreis_euro"],
+                  "€ | Gesamt:",
+                  entry["neuer_gesamtwert_euro"],
+                  "€"
+              )
+          PY
+
+      - name: Preisbericht speichern
+        run: |
+          git config user.name "GewinnPilot Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add preis-korrekturen.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Gewinnwerte genauer auslesen"
+            git push
+          fi
