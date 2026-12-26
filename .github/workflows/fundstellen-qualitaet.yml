@@ -1,10 +1,14 @@
 
-name: GewinnPilot - Fundstellen-Qualität
+name: GewinnPilot - Sichere Qualitätsprüfung
 
 on:
   workflow_dispatch:
   schedule:
     - cron: "35 */8 * * *"
+  push:
+    paths:
+      - "fundstellen.json"
+      - ".github/workflows/fundstellen-qualitaet.yml"
 
 permissions:
   contents: write
@@ -17,39 +21,38 @@ jobs:
       - name: Repository laden
         uses: actions/checkout@v4
 
-      - name: Fundstellen bereinigen
+      - name: Fundstellen sicher analysieren
         run: |
           python - <<'PY'
           import json
           import re
           from pathlib import Path
           from urllib.parse import urlparse
+          from datetime import datetime, timezone
 
-          path = Path("fundstellen.json")
+          source = Path("fundstellen.json")
+          target = Path("qualitaetsbericht.json")
 
-          if not path.exists():
-              raise SystemExit("fundstellen.json wurde nicht gefunden.")
+          if not source.exists():
+              raise SystemExit("fundstellen.json fehlt.")
 
-          data = json.loads(path.read_text(encoding="utf-8"))
+          data = json.loads(source.read_text(encoding="utf-8"))
 
           if isinstance(data, list):
               entries = data
-              container_key = None
           elif isinstance(data, dict):
-              container_key = next(
-                  (key for key in ("fundstellen", "entries")
-                   if isinstance(data.get(key), list)),
+              entries = next(
+                  (data[k] for k in ("fundstellen", "entries", "gewinnspiele")
+                   if isinstance(data.get(k), list)),
                   None
               )
-              if container_key is None:
-                  raise SystemExit(
-                      "Keine Fundstellen-Liste in fundstellen.json gefunden."
-                  )
-              entries = data[container_key]
           else:
-              raise SystemExit("Unbekanntes JSON-Format.")
+              entries = None
 
-          navigation_terms = (
+          if entries is None:
+              raise SystemExit("Fundstellen-Liste nicht gefunden.")
+
+          junk_terms = (
               "zum hauptinhalt springen",
               "zur suche springen",
               "social media gewinnspielseite",
@@ -57,94 +60,111 @@ jobs:
               "messe gewinnspielseite"
           )
 
-          valid_12gewinn_path = re.compile(
+          valid_path = re.compile(
               r"^/gewinnspiel/\d+-[a-z0-9-]+/?$",
               re.IGNORECASE
           )
 
-          cleaned = []
-          removed = 0
-          low_value = 0
-          manual = 0
+          report = []
+          counts = {
+              "ungeeignet": 0,
+              "preis_unter_50": 0,
+              "preis_unbekannt": 0,
+              "preis_ab_50": 0,
+              "gesamt": 0
+          }
 
           for item in entries:
               if not isinstance(item, dict):
-                  removed += 1
                   continue
 
-              title = str(item.get("title", "")).strip().lower()
+              counts["gesamt"] += 1
+              title = str(item.get("title", "")).strip()
               url = str(item.get("url", "")).strip()
 
-              if not title or not url:
-                  removed += 1
-                  continue
-
-              if any(term in title for term in navigation_terms):
-                  removed += 1
-                  print("Entfernt: Navigationslink:", title)
-                  continue
+              reason = []
+              status = "manuell_pruefen"
 
               parsed = urlparse(url)
 
-              if parsed.scheme != "https" or not parsed.netloc:
-                  removed += 1
-                  print("Entfernt: Ungültige URL:", url)
-                  continue
-
-              host = parsed.netloc.lower().split(":")[0]
-
-              if host == "www.12gewinn.de" or host == "12gewinn.de":
-                  if not valid_12gewinn_path.match(parsed.path):
-                      removed += 1
-                      print("Entfernt: Ungültiger Gewinnspielpfad:", url)
-                      continue
-
-              value = item.get("prize_value_euro")
-
-              try:
-                  value = float(value)
-              except (TypeError, ValueError):
-                  value = None
-
-              if value is not None and value < 50:
-                  if item.get("review_status") != "geprüft":
-                      item["review_status"] = "ausgeschlossen_unter_mindestwert"
-                  item["quality_status"] = "unter_mindestwert"
-                  low_value += 1
-              elif value is None:
-                  item["quality_status"] = "preis_manuell_pruefen"
-                  manual += 1
+              if not title or not url:
+                  reason.append("Titel oder URL fehlt")
+              elif any(term in title.lower() for term in junk_terms):
+                  status = "ungeeignet"
+                  reason.append("Navigationslink statt Gewinnspiel")
+              elif parsed.scheme != "https" or not parsed.netloc:
+                  status = "ungeeignet"
+                  reason.append("Ungültige oder unsichere URL")
+              elif parsed.netloc.lower().split(":")[0] in (
+                  "12gewinn.de", "www.12gewinn.de"
+              ) and not valid_path.match(parsed.path):
+                  status = "ungeeignet"
+                  reason.append("Kein gültiger Gewinnspielpfad")
               else:
-                  item["quality_status"] = "preis_erkannt"
+                  try:
+                      value = float(item.get("prize_value_euro"))
+                  except (TypeError, ValueError):
+                      value = None
 
-              cleaned.append(item)
+                  if value is None:
+                      reason.append("Gewinnwert konnte nicht erkannt werden")
+                      counts["preis_unbekannt"] += 1
+                  elif value < 50:
+                      reason.append(
+                          "Erkannter Wert unter 50 Euro – Preisangabe prüfen"
+                      )
+                      counts["preis_unter_50"] += 1
+                  else:
+                      status = "preis_ab_50"
+                      reason.append(
+                          "Preis mindestens 50 Euro – Bedingungen noch prüfen"
+                      )
+                      counts["preis_ab_50"] += 1
 
-          if container_key is None:
-              output = cleaned
-          else:
-              data[container_key] = cleaned
-              output = data
+              if status == "ungeeignet":
+                  counts["ungeeignet"] += 1
 
-          path.write_text(
+              report.append({
+                  "title": title,
+                  "url": url,
+                  "status": status,
+                  "hinweise": reason,
+                  "erkannter_wert_euro": item.get("prize_value_euro"),
+                  "review_status": item.get("review_status"),
+                  "werbeeinwilligung": item.get("werbeeinwilligung"),
+                  "organizer_link_status": item.get(
+                      "organizer_link_status"
+                  )
+              })
+
+          output = {
+              "erstellt": datetime.now(timezone.utc).isoformat(),
+              "hinweis": (
+                  "Dieser Bericht ist keine endgültige Freigabe. "
+                  "Fundstellen wurden nicht verändert."
+              ),
+              "statistik": counts,
+              "pruefungen": report
+          }
+
+          target.write_text(
               json.dumps(output, ensure_ascii=False, indent=2) + "\n",
               encoding="utf-8"
           )
 
-          print("Qualitätsprüfung abgeschlossen.")
-          print("Entfernte ungültige Fundstellen:", removed)
-          print("Unter 50 Euro:", low_value)
-          print("Preis manuell prüfen:", manual)
-          print("Verbleibende Fundstellen:", len(cleaned))
+          print("Sichere Qualitätsprüfung abgeschlossen.")
+          print(json.dumps(counts, ensure_ascii=False, indent=2))
+          print("Originaldatei fundstellen.json wurde nicht verändert.")
           PY
 
-      - name: Bereinigte Daten speichern
+      - name: Prüfbericht speichern
         run: |
           git config user.name "GewinnPilot Bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add fundstellen.json
+          git add qualitaetsbericht.json
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Fundstellen automatisch bereinigen"
+            git commit -m "Qualitätsbericht aktualisieren"
             git push
           fi
